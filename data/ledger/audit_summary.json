@@ -1,0 +1,913 @@
+{
+  "global_comparison": {
+    "lollolong_chinese_rel_count": 63383,
+    "lollolong_chinesesimp_rel_count": 63390,
+    "lollolong_american_rel_count": 63382,
+    "cndub_cn_global_count": 54825,
+    "cndub_cnsim_global_count": 54887,
+    "cndub_en_global_count": 54878,
+    "intersection_count": 54743,
+    "only_in_lollolong_count": 8640,
+    "only_in_cndub_count": 82,
+    "same_hash_diff_text_count": 1253,
+    "only_in_lollolong_samples": [
+      {
+        "hash": "0x000093BE",
+        "tw": "苔蘚棕噴漆",
+        "en": "Moss Brown Paint",
+        "sc": "青苔棕喷漆"
+      },
+      {
+        "hash": "0x000C90F2",
+        "tw": "麥唐尼盜竊任務",
+        "en": "THE MCTONY ROBBERY",
+        "sc": "麦托尼抢劫"
+      },
+      {
+        "hash": "0x000E30EE",
+        "tw": "奇美拉",
+        "en": "Chimera",
+        "sc": "奇美拉"
+      },
+      {
+        "hash": "0x0014346B",
+        "tw": "對幽浮拍照並把照片傳送給歐米伽，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵。",
+        "en": "Photograph the UFOs and send them to Omega to earn cash and RP. Photograph them all to unlock a bonus reward.",
+        "sc": "拍摄µUFOµ并将照片发给欧米加来获得现金和声望值。拍摄所有µUFOµ以解锁一份额外奖励。"
+      },
+      {
+        "hash": "0x001726B6",
+        "tw": "您已摧毀貨物。",
+        "en": "You destroyed Cargo.",
+        "sc": "您摧毁了货物。"
+      },
+      {
+        "hash": "0x00180450",
+        "tw": "支付補給品的費用",
+        "en": "Pay For Supplies",
+        "sc": "购买原材料"
+      },
+      {
+        "hash": "0x001AEB52",
+        "tw": "取得~HUD_COLOUR_BLUE~迷幻劑~s~。",
+        "en": "Collect ~HUD_COLOUR_BLUE~Acid.~s~",
+        "sc": "取得~HUD_COLOUR_BLUE~致幻剂~s~。"
+      },
+      {
+        "hash": "0x001C0605",
+        "tw": "協助將~a~~s~運送給~HUD_COLOUR_YELLOW~客戶~s~。",
+        "en": "Help deliver the ~a~~s~ to the ~HUD_COLOUR_YELLOW~customer.~s~",
+        "sc": "协助将~a~~s~运送给~HUD_COLOUR_YELLOW~顾客~s~。"
+      },
+      {
+        "hash": "0x00225F14",
+        "tw": "登入或註冊",
+        "en": "LOG IN OR SIGN UP",
+        "sc": "登录或注册"
+      },
+      {
+        "hash": "0x0023A40F",
+        "tw": "直線競速系列賽",
+        "en": "Drag Race Series",
+        "sc": "直线竞速系列"
+      }
+    ],
+    "only_in_cndub_samples": [
+      {
+        "hash": "0x031363EE",
+        "tw": "按µ~INPUT_FRONTEND_ACCEPT~µ使用夜總會管理應用程式。~n~按µ~INPUT_FRONTEND_X~µ觀賞µDJµ即時串流。~n~按µ~INPUT_SCRIPT_RRIGHT~µ站起來。",
+        "en": "Press ~INPUT_FRONTEND_ACCEPT~ to access the Nightclub Management app.~n~Press ~INPUT_FRONTEND_X~ to watch DJ live stream.~n~Press ~INPUT_SCRIPT_RRIGHT~ to stand up.",
+        "sc": "按µ~INPUT_FRONTEND_ACCEPT~µ使用夜总会管理应用程序。~n~按µ~INPUT_FRONTEND_X~µ观看µDJµ直播。~n~按µ~INPUT_SCRIPT_RRIGHT~µ起身。"
+      },
+      {
+        "hash": "0x042070C0",
+        "tw": "您今日已支付夜總會的員工薪資與水電費用，共µ~1~µ元。",
+        "en": "You paid your Nightclub Staff and Utility charges totaling $~1~ for the day.",
+        "sc": "您已支付夜总会当天的员工及设施费用µ$~1~。"
+      },
+      {
+        "hash": "0x0D6C9F2A",
+        "tw": "按µ~INPUT_ATTACK~µ叫小查離開。~n~按µ~INPUT_JUMP~µ要小查幫您搜尋撿拾物。~n~按µ~INPUT_COVER~µ命令小查坐下。~n~按µ~INPUT_RELOAD~µ要小查握手。~n~小查如果不開心的話，牠就不會執行小特技。用µiFruitµ應用程式可以改善牠的心情。",
+        "en": "Press ~INPUT_ATTACK~ to dismiss Chop.~n~Press ~INPUT_JUMP~ to make Chop hunt for pickups.~n~Press ~INPUT_COVER~ to make Chop sit.~n~Press ~INPUT_RELOAD~ to make Chop give paw.~n~Chop won't perform tricks if he is unhappy. Use the iFruit app to increase his happiness.",
+        "sc": "按µ~INPUT_ATTACK~µ让小查离开。~n~按µ~INPUT_JUMP~µ让小查搜寻可拾取物品。~n~按µ~INPUT_COVER~µ让小查坐下。~n~按µ~INPUT_RELOAD~µ让小查伸爪。~n~心情不好时，小查不会表演把戏。使用µiFruitµ应用让它高兴起来。"
+      },
+      {
+        "hash": "0x0E8F1898",
+        "tw": "~BLIP_INFO_ICON~µ試試我們的µiFruitµ應用程式。將車子改裝到完美狀態，然後馬上送進您的車庫，一回家勁車就在等著您！",
+        "en": "~BLIP_INFO_ICON~ Check out our iFruit app. Customize your ride to perfection and have it waiting in your Garage when you get home!",
+        "sc": "~BLIP_INFO_ICON~µ瞧瞧我们的µiFruitµ应用吧。以至臻完美为目标改装您的座驾，让它在车库里守候，等您回家！"
+      },
+      {
+        "hash": "0x19605684",
+        "tw": "按µ~INPUT_SCRIPT_RB~µ叫小查離開。~n~按µ~INPUT_SCRIPT_RT~µ要小查幫您搜尋撿拾物。~n~按µ~INPUT_SCRIPT_RLEFT~µ命令小查坐下。~n~按µ~INPUT_SCRIPT_RRIGHT~µ要小查握手。~n~按µ~INPUT_SCRIPT_RDOWN~µ命令小查裝可憐乞求。~n~小查如果不開心的話，牠就不會執行小特技。用µiFruitµ應用程式可以改善牠的心情。",
+        "en": "Press ~INPUT_SCRIPT_RB~ to dismiss Chop.~n~Press ~INPUT_SCRIPT_RT~ to make Chop hunt for pickups.~n~Press ~INPUT_SCRIPT_RLEFT~ to make Chop sit.~n~Press ~INPUT_SCRIPT_RRIGHT~ to make Chop give paw.~n~Press ~INPUT_SCRIPT_RDOWN~ to make Chop beg.~n~Chop won't perform tricks if he is unhappy. Use the iFruit app to increase his happiness.",
+        "sc": "按µ~INPUT_SCRIPT_RB~µ让小查离开。~n~按µ~INPUT_SCRIPT_RT~µ让小查搜寻可拾取物品。~n~按µ~INPUT_SCRIPT_RLEFT~µ让小查坐下。~n~按µ~INPUT_SCRIPT_RRIGHT~µ让小查伸爪。~n~按µ~INPUT_SCRIPT_RDOWN~µ让小查作揖。~n~心情不好时，小查不会表演把戏。使用µiFruitµ应用提升其愉悦度。"
+      },
+      {
+        "hash": "0x1BE9154C",
+        "tw": "選擇媒體播放機的混音作品。",
+        "en": "Select your Media Player mix.",
+        "sc": "选择您的媒体播放器混音。"
+      },
+      {
+        "hash": "0x1F7E8E0E",
+        "tw": "您可以下載µiFruitµ應用程式到您個人的智慧型手機裝置或是平板電腦，於不在線的時候改裝您的車和創建特製車牌。詳細情形請上µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/V/downloads/~s~。",
+        "en": "You can download the iFruit app to your personal smartphone device or tablet to modify your vehicle when offline and create customized license plates. Visit ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/V/downloads/~s~ for details.",
+        "sc": "您可以将µiFruitµ应用下载到您的个人智能手机或平板电脑上，以便在离线时改装您的载具并定制个性化车牌。访问µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/V/downloads/~s~µ了解详细信息。"
+      },
+      {
+        "hash": "0x20A004CF",
+        "tw": "車輛資訊已傳送到µiFruitµ應用程式",
+        "en": "Vehicle sent to iFruit app",
+        "sc": "载具已发送到µiFruitµ应用"
+      },
+      {
+        "hash": "0x23AF5076",
+        "tw": "您可以在這裡取回特殊載具。請造訪µXboxµ市集看看有什麼新的可下載內容。",
+        "en": "Special vehicles can be collected here. Visit the Xbox Store to find new downloadable content.",
+        "sc": "可在此处收集特殊载具。访问µXboxµ商店探索新的可下载内容。"
+      },
+      {
+        "hash": "0x2A24B1C3",
+        "tw": "選擇µWWFMµ播放清單。",
+        "en": "Select the WWFM playlist.",
+        "sc": "选择µWWFMµ歌单。"
+      }
+    ],
+    "same_hash_diff_text_samples": [
+      {
+        "hash": "0x0016F7A3",
+        "lollolong_tw": "剛剛分享了這首歌去µ~HUD_COLOUR_SOCIAL_CLUB~RockstarµGames~s~！",
+        "cndub_tw": "剛剛分享了這首歌去~HUD_COLOUR_SOCIAL_CLUB~Social Club~s~!",
+        "en": "Track Shared to ~HUD_COLOUR_SOCIAL_CLUB~Rockstar Games~s~!"
+      },
+      {
+        "hash": "0x001875DE",
+        "lollolong_tw": "您的新載具將很快送達您的會所。",
+        "cndub_tw": "您的新載具很快將送往您的會所。",
+        "en": "Your new vehicle will be delivered to your Clubhouse shortly."
+      },
+      {
+        "hash": "0x002C81D7",
+        "lollolong_tw": "您的「~a~」將很快送達您的夜總會車庫。",
+        "cndub_tw": "您的~a~將很快送達您的夜總會車庫。",
+        "en": "Your ~a~ will be delivered to your Nightclub Garage shortly."
+      },
+      {
+        "hash": "0x0049578C",
+        "lollolong_tw": "每日挑戰",
+        "cndub_tw": "每日任務",
+        "en": "DAILY CHALLENGES"
+      },
+      {
+        "hash": "0x00975A0C",
+        "lollolong_tw": "目前無法使用µRockstarµGamesµ線上服務。請稍後再試。",
+        "cndub_tw": "目前無法使用µRockstarµ遊戲服務。請稍後再試。",
+        "en": "Rockstar Games Online Services are unavailable right now. Please try again later."
+      },
+      {
+        "hash": "0x00C5BCD9",
+        "lollolong_tw": "您的 Rockstar Games 帳戶已連結，您現已登入。~n~~n~登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~µ以瀏覽您的設定檔頁面、追蹤您與好友的狀態資料、管理您的帳戶、變更隱私權設定、連結其他帳戶，以及使用更多的功能！",
+        "cndub_tw": "您的 Social Club 帳戶已連接，您現已登入。~n~~n~登入 ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/socialclub~s~ 以瀏覽您的設定檔頁面、追蹤您與好友的狀態資料、管理您的帳戶，變更隱私權設定、連接其他帳戶，以及使用更多的功能！",
+        "en": "Your Rockstar Games account has been linked and you are now logged in.~n~~n~Log in to ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~ to view your profile page, track stats, view friend stats, manage your account, change privacy settings, link additional accounts, and access many more features!"
+      },
+      {
+        "hash": "0x00D7D6CC",
+        "lollolong_tw": "檢視洛聖都車聚競速的排行榜。",
+        "cndub_tw": "查看街頭競速系列賽和追緝系列賽的排行榜。",
+        "en": "View leaderboards for the LS Car Meet races."
+      },
+      {
+        "hash": "0x00F129C3",
+        "lollolong_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~。",
+        "cndub_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µwww.rockstargames.com/support。",
+        "en": "The Character Transfer option is unavailable right now, please try again later.  For information about scheduled maintenance and known issues, please go to ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~."
+      },
+      {
+        "hash": "0x015CBAC5",
+        "lollolong_tw": "使用µ~INPUT_SCRIPT_RUP~µ施放特殊武器。",
+        "cndub_tw": "使用µ~INPUT_SCRIPT_RUP~µ部署特殊武器。",
+        "en": "Use ~INPUT_SCRIPT_RUP~ to deploy your special weapon."
+      },
+      {
+        "hash": "0x01D5BF98",
+        "lollolong_tw": "您的救生艇已經在附近了。",
+        "cndub_tw": "您的救生艇已經在附近。",
+        "en": "Your Dinghy is already nearby."
+      },
+      {
+        "hash": "0x020B0A82",
+        "lollolong_tw": "您在為倉庫取得載具時，無法進入夜總會。",
+        "cndub_tw": "您在為倉庫取得載具時，無法進入此夜總會。",
+        "en": "You can't enter the Nightclub while acquiring a vehicle for a warehouse."
+      },
+      {
+        "hash": "0x0216B6F9",
+        "lollolong_tw": "精選",
+        "cndub_tw": "獨家提供",
+        "en": "Featured"
+      },
+      {
+        "hash": "0x0232E42C",
+        "lollolong_tw": "您確定要使用快速加入嗎？",
+        "cndub_tw": "您確定要開始快速差事嗎？",
+        "en": "Are you sure you want to Quick Join?"
+      },
+      {
+        "hash": "0x024A506C",
+        "lollolong_tw": "讓您的光點對其他玩家閃爍一小段時間。",
+        "cndub_tw": "讓你的角色光點閃爍一陣子，讓其他玩家知道你的位置。",
+        "en": "Make your blip flash to other players for a short time."
+      },
+      {
+        "hash": "0x0283915F",
+        "lollolong_tw": "線上服務政策已更新。如要使用遊玩清單，請按µ~INPUT_FRONTEND_ACCEPT~µ登入並接受更新的服務政策。",
+        "cndub_tw": "~HUD_COLOUR_SOCIAL_CLUB~SocialµClub~s~µ服務政策已更新。如要使用遊玩清單，請按µ~INPUT_FRONTEND_ACCEPT~µ登入並接受更新的服務政策。",
+        "en": "Online Policies have been updated. To access Playlists, press ~INPUT_FRONTEND_ACCEPT~ to log in and accept the updated policies."
+      }
+    ]
+  },
+  "corpus_totals": {
+    "total_files": 609,
+    "total_entries": 264065,
+    "cjk_entries": 148205,
+    "non_cjk_metadata_or_ascii_entries": 115860,
+    "empty_entries": 0
+  },
+  "trailing_period_audit": {
+    "total_cjk_ending_with_period_candidate": 68503,
+    "breakdown": {
+      "bare_period": 68444,
+      "period_before_」": 58,
+      "period_before_)": 1
+    },
+    "samples_by_kind": {
+      "bare_period": [
+        {
+          "file": "global.gxt2",
+          "hash": "0x000003F7",
+          "tw": "您獲得了適用於µ~a~µ的下列塗裝：~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~請前往適當的改裝商店或載具工坊套用這些塗裝。",
+          "en": "You have been awarded the following liveries for the ~a~:~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~Visit an appropriate mod shop or vehicle workshop to apply these liveries."
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x0000AFEF",
+          "tw": "悄悄地幹掉~a~~s~。",
+          "en": "Quietly take out the ~a~."
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x000780D0",
+          "tw": "射擊到靶場以外的區域會中止該回合，且會引起警察的注意。",
+          "en": "Misfiring in the Shooting Range caused the round to end and the Cops to be alerted."
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x0008EC5C",
+          "tw": "您的錢不夠，無法購買此內部裝潢。",
+          "en": "You do not have enough money to purchase this interior."
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x000E7C17",
+          "tw": "接近地面時打開降落傘。",
+          "en": "Deploy your parachute near the ground"
+        }
+      ],
+      "period_before_」": [
+        {
+          "file": "global.gxt2",
+          "hash": "0x353D50C9",
+          "tw": "這艘海灘巡航車是這類商品中的休閒首選。美國製造，所以價錢才會是外國製海灘巡航車的六倍。但是當你在陽光普照的好天氣出門，而且想去前女友家刮花她的車子時，你當然希望自己看起來輕鬆休閒而不引人注目。<BR>本商品最適合會說這種話的人：「我真他媽的好放鬆，我才不在乎花了好幾千塊大洋，買了台在海灘平坦小徑上龜速慢行、甚至沒有煞車的單車。」",
+          "en": "This beach cruiser is top of the line relaxation. Made in America, which explains why you're paying 6 times the price of foreign made beach cruisers. But when you're out for a beautiful day in the sunshine and feel like stopping by your ex-girlfriend's house to key her car, you want to look relaxed and inconspicuous.<BR>It's for the guy who says \"I'm so god damn relaxed, I just don't care that I'm paying several grand for a bike that goes slowly on flat paths by the beach and doesn't even have brakes.\""
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x58C5FBAD",
+          "tw": "「從我有記憶以來，我對大海、船隻跟水上活動一直充滿著熱情。我從µ2008µ年開始，便著手向更多有錢人家推廣我的豪華船隻。我想，既然我能在網路上把到我第三任老婆，那也可以在網路上販賣遊艇才是。」",
+          "en": "\"For as long as I can remember, I've always had a passion for water, boats, and buoys. I started this business in 2008 to make luxury watercraft accessible to a broader spectrum of rich people. I figured if I can order my third wife online I should be able to order a yacht online.\""
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x67562923",
+          "tw": "「這是我做過最棒的決定，而我也確實做過一些很好的決定。當我參加那個座談會時，我們做了那種你要矇住眼睛往後倒，你的隊友應該要接住你的活動，我學到很多，尤其是在隊友沒有接住我，害我摔成腦震盪的時候，我學會永遠不要相信任何人，只能信任自己。說到底，自私和適者生存才是王道。」",
+          "en": "\"It's the best decision I've ever made, and I've made some real good ones. When I attended that seminar and we did the thing where you are blindfolded and have to fall backwards and your teammates are supposed to catch you, I learned a lot – especially when they didn't catch me and I got a concussion and learned to never trust anyone, only myself. Finally selfishness and social Darwinism is a virtue.\""
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x6841C018",
+          "tw": "儘管雷茲羅最近麻煩不斷，機特音樂網仍然和他重新簽訂合約：「他跟我們一樣，很便宜。」",
+          "en": "Zit re-signs Lazlow as spokesman despite his recent troubles: \"he's cheap, like us.\""
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x71465211",
+          "tw": "「實力旺讓我度過健身的撞牆期，這種純粹的強度和效果真是令人震驚。」",
+          "en": "\"THE EGOCHASER BAR HELPS ME THROW DOWN BITCHING WATTS WHEN I'M WORKING ON MY TRANSITIONS. IT'S A SICK CLEAN BURN AND GETS YOU RIGHT THERE.\""
+        }
+      ],
+      "period_before_)": [
+        {
+          "file": "lfi_f.oxt",
+          "hash": "0xF710DD05",
+          "tw": "羅頓總統今天早上私下打電話給我尋求對經濟的建議。這有些不同，因為通常會打給我的都是他太太。)",
+          "en": "President Lawton called me personally this morning for advice on the economy. Makes a change, normally it's his wife calling me ;)"
+        }
+      ]
+    },
+    "multi_sentence_samples": [
+      {
+        "file": "global.gxt2",
+        "hash": "0x0014346B",
+        "tw": "對幽浮拍照並把照片傳送給歐米伽，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x001FB14C",
+        "tw": "神經毒劑已釋放，已經驚動保全人員。儘速離開金庫。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x00207B16",
+        "tw": "看來你拿到了屬於我的白粉。交還給我，我們就一筆勾消，懂嗎？我可能還會給你一點好處。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x00239087",
+        "tw": "釋放一波爆炸動能。攜帶量µ3。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x005AC627",
+        "tw": "完成保養檢修後，您可將機車送回給客戶以收取報酬。您可以不按照要求改裝，但這可能會影響客戶滿意度，進而影響獎金的多寡。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x005E2D03",
+        "tw": "高強度碳纖維車架、超級穩定的龍頭以及合金輪圈，這架公路車能清楚地告訴人們，對於這個好多年前就被內燃機淘汰的運動，你可是認真的。<BR>現在就花大錢購買配備，認真地開始健身吧。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x006E1882",
+        "tw": "萊斯特就說了你可以辨到的。我很感謝你。儘快來我的店。我有些有錢也買不到的東西要送你。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x0082AC2C",
+        "tw": "獵殺野獸即將開始，按µ~INPUT_CONTEXT~µ可隨機成為「野獸」。如果您或您的首領變成「野獸」，您將會被摩托幫除名。"
+      }
+    ],
+    "newline_samples": [
+      {
+        "file": "global.gxt2",
+        "hash": "0x000003F7",
+        "tw": "您獲得了適用於µ~a~µ的下列塗裝：~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~請前往適當的改裝商店或載具工坊套用這些塗裝。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x00BE6404",
+        "tw": "若要購買此載具，您必須符合以下條件：~n~-µ擁有一間機庫。~n~"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x00C056A0",
+        "tw": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計畫有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x017619E7",
+        "tw": "~BLIP_INFO_ICON~µ如果您編輯片段中的音樂強度，則任何附加的背景音樂強度在播放時均會動態變更。~n~這不會影響到電台曲目。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x01838D99",
+        "tw": "復仇者停放在基地時無法使用這個武器塔。~n~按µ~INPUT_CONTEXT~µ站起來。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x018B5880",
+        "tw": "1µ個生命之符！~n~您贏得了µ~1~µ籌碼。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x01A5B74A",
+        "tw": "完成「死神」白金獎章。~n~在死鬥遊戲中擊殺µ500µ次。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x01D4F211",
+        "tw": "使用µ~INPUT_SCRIPT_LEFT_AXIS_X~µ控制面對方向。~n~按µ~INPUT_FRONTEND_RIGHT~µ站起來。"
+      }
+    ],
+    "quoted_or_bracketed_samples": [
+      {
+        "file": "global.gxt2",
+        "hash": "0x353D50C9",
+        "tw": "這艘海灘巡航車是這類商品中的休閒首選。美國製造，所以價錢才會是外國製海灘巡航車的六倍。但是當你在陽光普照的好天氣出門，而且想去前女友家刮花她的車子時，你當然希望自己看起來輕鬆休閒而不引人注目。<BR>本商品最適合會說這種話的人：「我真他媽的好放鬆，我才不在乎花了好幾千塊大洋，買了台在海灘平坦小徑上龜速慢行、甚至沒有煞車的單車。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x58C5FBAD",
+        "tw": "「從我有記憶以來，我對大海、船隻跟水上活動一直充滿著熱情。我從µ2008µ年開始，便著手向更多有錢人家推廣我的豪華船隻。我想，既然我能在網路上把到我第三任老婆，那也可以在網路上販賣遊艇才是。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x67562923",
+        "tw": "「這是我做過最棒的決定，而我也確實做過一些很好的決定。當我參加那個座談會時，我們做了那種你要矇住眼睛往後倒，你的隊友應該要接住你的活動，我學到很多，尤其是在隊友沒有接住我，害我摔成腦震盪的時候，我學會永遠不要相信任何人，只能信任自己。說到底，自私和適者生存才是王道。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x6841C018",
+        "tw": "儘管雷茲羅最近麻煩不斷，機特音樂網仍然和他重新簽訂合約：「他跟我們一樣，很便宜。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x71465211",
+        "tw": "「實力旺讓我度過健身的撞牆期，這種純粹的強度和效果真是令人震驚。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0xA1800CBC",
+        "tw": "這台加百力跑車是最高檔最奢華的車款，不只優雅，性能也屬上乘。甲說：「我不只有錢，而且我有脫俗的品味。」乙說：「我不擔心這筆價值µ18.5µ萬沒有防護機制的網路交易目標不明。」丙說：「老爸，您從來不肯認我，但是您看看我現在有多屌。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0xCE8FE758",
+        "tw": "客來亭電信股東致µCEO：「你糟透了。」"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0xF088B05D",
+        "tw": "~s~按µ~INPUT_CONTEXT~µ離開。~n~「寶藏使我妻離子散~n~它已經不在這了~n~我把它移走了~n~你們這群混蛋永遠也別想找到。」"
+      }
+    ],
+    "ellipsis_samples": [
+      {
+        "file": "global.gxt2",
+        "hash": "0x021E00AA",
+        "tw": "......做了極端的決定並且面臨後果。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x02A03A6D",
+        "tw": "小心有追兵，我們幫忙清運垃圾，弄得對方很不開心......"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x038ACC15",
+        "tw": "現在是在等什麼？快把員工搞定，然後從「犧牲祭典」那邊「借走」音響系統。細節都在夜總會的電腦裡面......去看一下，我們快點讓「私房洛聖都」動起來吧。µ-µ東尼"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x044C620B",
+        "tw": "好吧，大塊頭......過來啊。"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x04F90AD5",
+        "tw": "嘿，注意！看來路上有埋伏，我想我們惹毛對方了......"
+      },
+      {
+        "file": "global.gxt2",
+        "hash": "0x05E4C8A0",
+        "tw": "親愛的麥可，聽著。我知道你對我之前的舉動可能覺得不太高興，我也不能說我對自己的表現感到自豪。~nrt~不過事實上，我主持了一個新的電視節目，還有一個廣播特別節目，我可以幫助更多人了......對了，你聽說過我的節目嗎？我收到很多粉絲寄來的信，今晚我就要跟一個聽眾去約會。不過，她的年紀對我來說可能稍微小了點。總之，我只是想要告訴你，我真的很重視我們彼此之間的合作關係，而我寫的書還有我主持的節目就是最好的證明。你真的應該對自己感到驕傲。你真的幫了我很多，而我知道我也幫了你不少。你的朋友。~nrt~"
+      }
+    ]
+  },
+  "control_codes_and_symbols": {
+    "micro_sign_u00b5_count": 40084,
+    "unique_tilde_tags_count": 692,
+    "top_60_tilde_tags": [
+      [
+        "~z~",
+        66234
+      ],
+      [
+        "~s~",
+        11481
+      ],
+      [
+        "~a~",
+        7423
+      ],
+      [
+        "~n~",
+        7312
+      ],
+      [
+        "~1~",
+        2832
+      ],
+      [
+        "~INPUT_CONTEXT~",
+        1295
+      ],
+      [
+        "~HUD_COLOUR_YELLOW~",
+        1031
+      ],
+      [
+        "~b~",
+        866
+      ],
+      [
+        "~nrt~",
+        768
+      ],
+      [
+        "~y~",
+        765
+      ],
+      [
+        "~HUD_COLOUR_BLUE~",
+        634
+      ],
+      [
+        "~HUD_COLOUR_WHITE~",
+        517
+      ],
+      [
+        "~HUD_COLOUR_RED~",
+        467
+      ],
+      [
+        "~HUD_COLOUR_GREEN~",
+        434
+      ],
+      [
+        "~r~",
+        401
+      ],
+      [
+        "~t~",
+        329
+      ],
+      [
+        "~g~",
+        246
+      ],
+      [
+        "~INPUT_FRONTEND_ACCEPT~",
+        232
+      ],
+      [
+        "~BLIP_INFO_ICON~",
+        219
+      ],
+      [
+        "~c~",
+        219
+      ],
+      [
+        "~HUD_COLOUR_SOCIAL_CLUB~",
+        194
+      ],
+      [
+        "~INPUT_SCRIPT_RRIGHT~",
+        181
+      ],
+      [
+        "~INPUT_VEH_CIN_CAM~",
+        141
+      ],
+      [
+        "~INPUT_SCRIPT_RDOWN~",
+        131
+      ],
+      [
+        "~INPUT_ATTACK~",
+        123
+      ],
+      [
+        "~w~",
+        110
+      ],
+      [
+        "~INPUT_SCRIPT_RLEFT~",
+        107
+      ],
+      [
+        "~BLIP_OBJECTIVE~",
+        93
+      ],
+      [
+        "~INPUT_FRONTEND_CANCEL~",
+        91
+      ],
+      [
+        "~INPUT_FRONTEND_X~",
+        86
+      ],
+      [
+        "~u~",
+        85
+      ],
+      [
+        "~a_1~",
+        77
+      ],
+      [
+        "~a_0~",
+        77
+      ],
+      [
+        "~INPUT_SCRIPT_RT~",
+        75
+      ],
+      [
+        "~INPUT_SCRIPT_RUP~",
+        74
+      ],
+      [
+        "~INPUT_VEH_HORN~",
+        73
+      ],
+      [
+        "~INPUT_FRONTEND_RIGHT~",
+        71
+      ],
+      [
+        "~INPUT_CONTEXT_SECONDARY~",
+        70
+      ],
+      [
+        "~INPUTGROUP_LOOK~",
+        67
+      ],
+      [
+        "~BLIP_TEMP_4~",
+        66
+      ],
+      [
+        "~INPUT_VEH_EXIT~",
+        66
+      ],
+      [
+        "~INPUTGROUP_MOVE~",
+        65
+      ],
+      [
+        "~INPUT_SNIPER_ZOOM~",
+        64
+      ],
+      [
+        "~INPUT_SCRIPT_RB~",
+        64
+      ],
+      [
+        "~INPUT_SPRINT~",
+        62
+      ],
+      [
+        "~INPUT_JUMP~",
+        55
+      ],
+      [
+        "~HUD_COLOUR_BLUEDARK~",
+        54
+      ],
+      [
+        "~INPUT_AIM~",
+        48
+      ],
+      [
+        "~BLIP_BAT_CARGO~",
+        47
+      ],
+      [
+        "~INPUT_VEH_AIM~",
+        44
+      ],
+      [
+        "~INPUT_CURSOR_ACCEPT~",
+        43
+      ],
+      [
+        "~INPUT_FRONTEND_LB~",
+        42
+      ],
+      [
+        "~BLIP_GANG_VEHICLE~",
+        40
+      ],
+      [
+        "~INPUT_ENTER~",
+        40
+      ],
+      [
+        "~INPUT_SCRIPT_PAD_RIGHT~",
+        40
+      ],
+      [
+        "~INPUT_SCRIPT_LEFT_AXIS_X~",
+        39
+      ],
+      [
+        "~p~",
+        39
+      ],
+      [
+        "~BLIP_SM_CARGO~",
+        38
+      ],
+      [
+        "~o~",
+        37
+      ],
+      [
+        "~INPUT_CELLPHONE_SELECT~",
+        37
+      ]
+    ],
+    "unique_angle_tags_count": 318,
+    "top_40_angle_tags": [
+      [
+        "<br>",
+        414
+      ],
+      [
+        "<BR>",
+        115
+      ],
+      [
+        "<img src='img://CELLPHONE_BADGER/t' height=\"32\" width=\"32\" vspace='-10'/>",
+        64
+      ],
+      [
+        "<img src='img://CELLPHONE_BADGER/u' height=\"32\" width=\"32\" vspace='-10'/>",
+        64
+      ],
+      [
+        "<u>",
+        47
+      ],
+      [
+        "</u>",
+        47
+      ],
+      [
+        "</br>",
+        34
+      ],
+      [
+        "<p>",
+        8
+      ],
+      [
+        "<img src='WarningTriangle' vspace='-13' height='18' width='19'/>",
+        7
+      ],
+      [
+        "<img src='img://NHP_PHOTO_19/NHP_PHOTO_19' vspace='0' width='320' height='200'/>",
+        5
+      ],
+      [
+        "<font size=\"18\">",
+        5
+      ],
+      [
+        "<FONT FACE='$Font2_cond_NOT_GAMERNAME' SIZE='15'>",
+        3
+      ],
+      [
+        "<img src='img://05_b_sext_stripperJuliet/05_b_sext_stripperJuliet' vspace='0' width='252' height='150'/>",
+        3
+      ],
+      [
+        "<img src='img://Epsilon_Cars/Eps3Vacca' vspace='0' height='128' width='244'/>",
+        2
+      ],
+      [
+        "<img src='img://VC_TC_CASINOCCTV/VC_TC_CASINOCCTV_1' vspace='0' width='252' height='150'/>",
+        2
+      ],
+      [
+        "<img src='img://Epsilon_Cars/Eps3Surano' vspace='0' height='128' width='244'/>",
+        2
+      ],
+      [
+        "<img src='img://VC_TC_CASINOCCTV/VC_TC_CASINOCCTV_0' vspace='0' width='252' height='150'/>",
+        2
+      ],
+      [
+        "<img src='img://Email_HoboCamp_Bail_Bond/Location_HoboCamp' height=\"190\" width=\"322\" hspace='5' />",
+        2
+      ],
+      [
+        "<img src='img://Epsilon_Cars/Eps3Tornado2' vspace='0' height='128' width='244'/>",
+        2
+      ],
+      [
+        "<img src='img://VC_TC_CASINOCCTV/VC_TC_CASINOCCTV_3' vspace='0' width='252' height='150'/>",
+        2
+      ],
+      [
+        "<img src='img://email_mountain_bail_bond/Location_Mountains' height=\"190\" width=\"322\" hspace='5' />",
+        2
+      ],
+      [
+        "<img src='img://Email_Quarry_Bail_Bond/Location_Quarry' height=\"190\" width=\"322\" hspace='5' />",
+        2
+      ],
+      [
+        "<img src='img://Epsilon_Cars/Eps3SuperD' vspace='0' height='128' width='244'/>",
+        2
+      ],
+      [
+        "<img src='img://Epsilon_Cars/Eps3Carbon' vspace='0' height='128' width='244'/>",
+        2
+      ],
+      [
+        "<img src='img://Email_AbandonedFarm_Bail_Bond/Location_AbandonedFarm' height=\"190\" width=\"322\" hspace='5' />",
+        2
+      ],
+      [
+        "<img src='img://SCLUB_3/VINEWOOD_RACETRACK_3_9' vspace='0' width='252' height='252'/>",
+        1
+      ],
+      [
+        "<img src='img://UPDT1_2023_TEXT_IMG_4/UPDT1_2023_TEXT_IMG_4' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_96/IE_TEXTVECH_96' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://TUNER_TEXT_IMG_VIRUS_02/TUNER_TEXT_IMG_VIRUS_02' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<imgµsrc='img://hush_trevor/hush_trevor'µhspace=\"70\"µvspace='0'µwidth='190'µheight='190'/>",
+        1
+      ],
+      [
+        "<img src='img://MP_SND_TARGET_18/MP_SND_TARGET_18' vspace='0' width='256' height='128'/>",
+        1
+      ],
+      [
+        "<img src='img://heist3_cashier2/heist3_cashier2' vspace='0' width='256' height='352'/>",
+        1
+      ],
+      [
+        "<img src='img://04_c_sext_stripperInfernus/04_c_sext_stripperInfernus' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_89/IE_TEXTVECH_89' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_13/IE_TEXTVECH_13' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://NHP_prep_autosalvage/NHP_prep_autosalvage' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_78/IE_TEXTVECH_78' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_82/IE_TEXTVECH_82' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_79/IE_TEXTVECH_79' vspace='0' width='252' height='150'/>",
+        1
+      ],
+      [
+        "<img src='img://IE_TEXTVECH_81/IE_TEXTVECH_81' vspace='0' width='252' height='150'/>",
+        1
+      ]
+    ]
+  },
+  "glyph_summary": {
+    "total_unique_chars": 3902,
+    "total_unique_cjk_chars": 3768,
+    "watchlist_checked": 286,
+    "watchlist_present": 268,
+    "watchlist_missing": 18,
+    "missing_watchlist_chars": [
+      "掣",
+      "邨",
+      "嘅",
+      "咗",
+      "咁",
+      "啲",
+      "喺",
+      "嘢",
+      "佢",
+      "哋",
+      "冇",
+      "畀",
+      "嚟",
+      "睇",
+      "諗",
+      "搵",
+      "軚",
+      "幀"
+    ]
+  }
+}

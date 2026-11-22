@@ -1,0 +1,7 @@
+{
+  "description": "句段最尾句號去除規則：刪除整個句段最尾的句號（包括位於結尾引號、括號及尾隨 GTA 格式標籤之前的句末句號），保留句段中間及換行前的句中句號，以及問號、感嘆號與省略號。",
+  "trailing_tag_pattern": "(?:~(?:s|n|nrt|w|r|b|g|y|p|o|c|t|u|m|h|l|d|v|q|z|f|HUD_COLOUR_[^~]+)~|<br\\s*/?>|</br>|\\s)+$",
+  "closing_wrappers": ["」", "』", "）", "］", ")", "]", "\"", "”", "’"],
+  "preserve_tokens": ["？", "！", "……", "......", "...", "："],
+  "require_cjk": true
+}

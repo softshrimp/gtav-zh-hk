@@ -1,0 +1,20 @@
+{
+  "files_processed": 609,
+  "totals": {
+    "total": 264065,
+    "cjk": 148205,
+    "non_cjk": 115860,
+    "changed": 79028,
+    "changed_content": 25103,
+    "changed_punct_only": 53925,
+    "unchanged": 185037
+  },
+  "rule_applications": {
+    "trailing_period_removed": 68459,
+    "terms": 6974,
+    "names": 9740,
+    "orthography": 12751,
+    "manual_override": 47
+  },
+  "manual_overrides_configured": 47
+}

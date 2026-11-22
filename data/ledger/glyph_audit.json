@@ -1,0 +1,54 @@
+{
+  "tier_a_official_char_count": 3902,
+  "tier_b_big5_l1_new_chars_count": 2,
+  "tier_b_big5_l1_details": [
+    {
+      "char": "茨",
+      "codepoint": "U+8328",
+      "big5": "AFFD",
+      "count": 22,
+      "samples": [
+        {
+          "file": "ah3baud.gxt2",
+          "hash": "0xF8897515",
+          "hk": "~z~是啊，我看到了。跟我在科茨中心會合，我要跟你談談"
+        },
+        {
+          "file": "ah3baud.gxt2",
+          "hash": "0xFABE5C22",
+          "hk": "~z~真的嗎？行行行。我會到科茨中心。操！"
+        },
+        {
+          "file": "anaud.gxt2",
+          "hash": "0xE27C8580",
+          "hk": "~z~您已轉接到莫莉．舒爾茨的語音信箱"
+        }
+      ]
+    },
+    {
+      "char": "掣",
+      "codepoint": "U+63A3",
+      "big5": "B477",
+      "count": 29,
+      "samples": [
+        {
+          "file": "global.gxt2",
+          "hash": "0x05F2BCCC",
+          "hk": "手掣校準"
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x0F743653",
+          "hk": "調校手掣的設置有所更改。要儲存或取消這些更改嗎？"
+        },
+        {
+          "file": "global.gxt2",
+          "hash": "0x96A6BFFC",
+          "hk": "當您越接近隱藏的包裹，您手上的手掣將震動得越厲害"
+        }
+      ]
+    }
+  ],
+  "unsafe_outside_tier_a_and_big5_l1_count": 0,
+  "unsafe_details": []
+}

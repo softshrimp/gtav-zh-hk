@@ -1,0 +1,428 @@
+{
+  "description": "英中語義精修、官方錯字／重複字修訂與生硬台式表達重寫清單（均已核對英文原意並保留全部控制碼）。",
+  "entries": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x005CAC81",
+      "en": "Sensational press coverage attracted intense public attention to the case, with a few lunatics confessing to the crime just to get their picture in the papers.",
+      "orig_tw": "轟動的媒體報道吸引了大眾對此案件的的注意力，有些腦筋不清楚的傢伙為搏報紙版面，甚至自爆自己就是兇手。",
+      "hk": "轟動的媒體報道引起公眾對此案的關注，有些糊塗蟲為搏見報，甚至自認是兇手",
+      "category": "typo_and_style",
+      "reason": "修正原譯重複助詞「的的」，並將「腦筋不清楚的傢伙」「自爆」改為自然香港書面語"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x006E1882",
+      "en": "Lester said u could get it done. I am so so grateful. Stop by the store asap. I got something money cant buy to give u.",
+      "orig_tw": "萊斯特就說了你可以辨到的。我很感謝你。儘快來我的店。我有些有錢也買不到的東西要送你。",
+      "hk": "李斯特就說過你可以辦到的。我真的很感激你。盡快來我的店一趟，我有份金錢也買不到的禮物送給你",
+      "category": "typo_and_style",
+      "reason": "修正錯字「辨到」→「辦到」、台式「儘快」→「盡快」，並依香港譯音改「李斯特」及自然表達"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00F129C3",
+      "en": "The Character Transfer option is unavailable right now, please try again later.  For information about scheduled maintenance and known issues, please go to ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~.",
+      "orig_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~。",
+      "hk": "「轉移角色」選項目前無法使用，請稍後重試。如需了解定期維修及已知問題的詳情，請瀏覽µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~",
+      "category": "typo_and_term",
+      "reason": "修正重複「的的」，並將「請訪問」改為港式「請瀏覽」及刪除句末句號"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02B8CF01",
+      "en": "Select your Dad's Mother.",
+      "orig_tw": "選擇您的奶奶。",
+      "hk": "選擇您的祖母",
+      "category": "hk_kinship",
+      "reason": "香港語境中「奶奶」指丈夫之母，Dad's Mother 應譯為「祖母」以防誤解"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0AB49C23",
+      "en": "You are nearing the location pictured in the email. Search the area to find the treasure.",
+      "orig_tw": "您已經接近電子郵件相片中的的位置。在這區域裡搜索寶藏所在。",
+      "hk": "您已接近電郵相片所示位置。請在該區搜尋寶藏所在",
+      "category": "typo_and_term",
+      "reason": "修正重複「的的」、電子郵件→電郵、裡→裏，令提示更簡潔"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x28311228",
+      "en": "Your name has been forwarded to us as someone who is eligible for our VIP Protection Program – but why stop there? Log on to dynasty8realestate.com and take a look at our office suites for the full CEO experience, including access to the SecuroServ Special Cargo Network.",
+      "orig_tw": "您是符合我們老大保護計劃資格的人選，但何必安於此呢？前往µdynasty8realestate.comµ並參考一下我們提供的的辦公室，擁有後即可享有全套的µCEOµ體驗，包括使用保鏢事務所特種貨物交易網路的權限。",
+      "hk": "有人推薦您參加我們的保鑣保護計劃，但又何必止步於此？請瀏覽µdynasty8realestate.comµ查看我們提供的辦公室，購入後即可享有全套µCEOµ體驗，包括使用保鑣事務所特種貨物交易網絡的權限",
+      "category": "typo_and_term",
+      "reason": "修正重複「的的」、網路→網絡，並將「老大保護計劃」（VIP Protection）改為更自然的保鑣保護計劃"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x92538CBE",
+      "en": "General purpose machine gun that combines rugged design with dependable performance. Long range penetrative power. Very effective against large groups.",
+      "orig_tw": "常見的機關槍類型，擁有堅固的的設計以及可靠的性能。具備長距離的穿透能力。可應付大量目標。",
+      "hk": "通用機槍，設計堅固、性能可靠，具備遠距離穿透力，對付大群目標尤其有效",
+      "category": "typo_and_semantic",
+      "reason": "修正重複「的的」，並按英文 General purpose machine gun 修正為「通用機槍」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x940AAC89",
+      "en": "@terriplaya_undies Ok it's official that last fart wasn't a fart. It'll be a miracle if this goes to a second date.",
+      "orig_tw": "*terriplaya_undies @開襠玩咖泰瑞 好啦，這下確定了，如果有第二次約會的的話，上次放的就不是屁，而是奇蹟了。",
+      "hk": "*terriplaya_undies @開襠玩咖泰瑞 好，這下確定了，如果還有第二次約會，上次放的就不是屁而是奇蹟",
+      "category": "typo_and_style",
+      "reason": "修正重複字「的的」，並調整為自然口吻"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xB7C74E26",
+      "en": "Grotti might have alienated their Old Money consumers by releasing a hybrid sports car, but 'fuel efficient' is relative when you're talking about 799hp, 0-60 in under 3 seconds and a top speed of 210mph.",
+      "orig_tw": "古羅帝也許因為推出油電混合跑車而不再受富家公子哥們的歡迎了，但是這款跑車足足有µ799µ匹馬力，0-100µ公里加速時間只要短短µ3µ秒，最高時速可達µ350µ公里，真正是所謂的的「低油耗」。",
+      "hk": "古羅帝推出油電混合跑車，或許令傳統富豪顧客卻步；但講到這部擁有µ799µ匹馬力、0-100µ公里加速只需不到µ3µ秒、極速達µ350µ公里的超跑，「省油」只是相對說法",
+      "category": "typo_and_semantic",
+      "reason": "修正重複「的的」，並按英文 Old Money（傳統富豪）及 fuel efficient is relative 補回原意"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x735663A5",
+      "en": "Time to get up close and friendly with these assholes. Get a bar fight going, fuck them up and get the Supplies.",
+      "orig_tw": "該好好好拜訪一下這些王八蛋了。去那邊的酒吧搧風點火、大幹一場，然後把原物料帶走。",
+      "hk": "是時候近距離「招呼」這班混蛋了。去酒吧挑起打鬥，痛扁他們一頓，然後取走原材料",
+      "category": "typo_and_term",
+      "reason": "修正官方三連錯字「好好好」，並將原物料改為原材料、王八蛋改為混蛋"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x280C6210",
+      "en": "Taking out players wearing expensive clothing and accessories will give you a higher score. You will not be rewarded for harming citizens of Los Santos and Blaine County.",
+      "orig_tw": "殺掉穿著名貴服裝和首飾的玩家會獲得更多的分數。殺害洛聖都和布雷恩郡的市民並不會獲得分數。",
+      "hk": "殺掉穿着名貴服裝及首飾的玩家可獲得更高分數。傷害洛聖都和布連郡市民不會獲得任何分數",
+      "category": "orthography_and_place",
+      "reason": "修正「穿著名貴」為「穿着名貴」（非「著名」），並將布雷恩郡改為香港譯音布連郡"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0FBE9E64",
+      "en": "Delivery secured. Now get out of the area before you attract any more attention.",
+      "orig_tw": "貨物到手。現在在你引來更多注意之前快離開那區域。",
+      "hk": "貨物已到手。趁尚未引來更多注意前，盡快離開該區",
+      "category": "translationese_fix",
+      "reason": "清除「現在在你...之前」生硬歐化翻譯腔"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x1E2E0999",
+      "en": "For more information, please visit ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support.~s~",
+      "orig_tw": "欲知詳情，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~。",
+      "hk": "欲知詳情，請瀏覽µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~",
+      "category": "hk_term",
+      "reason": "「訪問」改為香港慣用「瀏覽」，移除句末句號並保留 µ 與色彩標籤"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x605A8925",
+      "en": "You are now in a Free-aim session.",
+      "orig_tw": "您現在在一個使用自由瞄準模式的戰局。",
+      "hk": "您現正身處自由瞄準戰局",
+      "category": "translationese_fix",
+      "reason": "清除「現在在一個」翻譯腔，令系統通知簡潔自然"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x851386E8",
+      "en": "This vehicle cannot be stored in your Garage - it has been stolen and has a tracker. Visit the websites in the Travel and Transport section to purchase vehicles.",
+      "orig_tw": "這輛裝有追蹤器的贓車不能放在您的車庫中，請訪問旅遊與交通的網站來購買載具。",
+      "hk": "這輛賊車裝有追蹤器，無法停放進您的車庫。請瀏覽旅遊與交通分類內的網站購買載具",
+      "category": "hk_term",
+      "reason": "「贓車」改為自然港式「賊車」，「訪問」改為「瀏覽」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01FBC278",
+      "en": "View information about your weapons.",
+      "orig_tw": "看看您的武器資訊。",
+      "hk": "檢視您的武器資料",
+      "category": "hk_term",
+      "reason": "選單說明「看看……資訊」改為標準香港書面語「檢視……資料」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x06120DB4",
+      "en": "Well-made basic from Downtown LS's Universal Uniform.",
+      "orig_tw": "於洛聖都市中心的制服控，專門提供品質優良的基本穿搭款。",
+      "hk": "來自洛聖都市中心 Universal Uniform，專營造工紮實的基本款服飾",
+      "category": "hk_term",
+      "reason": "「品質優良」改為港式「造工紮實」／「質素優良」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x14F163AF",
+      "en": "Low-quality clothing at low prices. Where fashion's rejects come to die.",
+      "orig_tw": "這裡賣的是品質低劣、價格低廉的服裝。也就是不受時尚青睞的收容所。",
+      "hk": "這裏專賣質素低劣、價錢低廉的服裝，可說是過氣時裝的收容所",
+      "category": "hk_term",
+      "reason": "「這裡」「品質」改為「這裏」「質素」，提升地道感"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x1F03844A",
+      "en": "The automobile manufacturer that pioneered the great American business model of low-quality mass production.",
+      "orig_tw": "這家汽車製造商是大美國商業模式的先驅：大量生產，品質低劣。",
+      "hk": "這間汽車製造商開創了美國式商業模式先河：大量生產，質素低劣",
+      "category": "hk_term",
+      "reason": "「這家」「品質」改為港式「這間」「質素」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xF84B169F",
+      "en": "Distance Scaling",
+      "orig_tw": "視野調整",
+      "hk": "視距縮放",
+      "category": "ui_semantic",
+      "reason": "影像設定中 Distance Scaling 控制景物細節距離縮放，原譯「視野調整」與 FOV 混淆"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x05F2BCCC",
+      "en": "Gamepad Calibration",
+      "orig_tw": "控制器調校",
+      "hk": "手掣校準",
+      "category": "ui_term",
+      "reason": "港式介面用語：Gamepad Calibration → 手掣校準"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xFE0D5D8B",
+      "en": "~INPUT_CONTEXT~ Hold and release to save gamepad calibration changes.",
+      "orig_tw": "按住再放開µ~INPUT_CONTEXT~µ以儲存控制器校正變更。",
+      "hk": "按住並放開µ~INPUT_CONTEXT~µ以儲存手掣校準變更",
+      "category": "ui_term",
+      "reason": "統一控制器→手掣、校正→校準並保留 µ 與按鍵代碼"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0E847395",
+      "en": "~INPUT_CONTEXT~ Hold and release to discard gamepad calibration changes.",
+      "orig_tw": "按住再放開µ~INPUT_CONTEXT~µ以放棄控制器校正變更。",
+      "hk": "按住並放開µ~INPUT_CONTEXT~µ以捨棄手掣校準變更",
+      "category": "ui_term",
+      "reason": "統一控制器→手掣、校正→校準及捨棄變更"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x2A31A06F",
+      "en": "Access the touchscreen terminal ~BLIP_LAPTOP~ to view and launch available Mobile Operations for Agent 14.",
+      "orig_tw": "使用觸控螢幕電腦µ~BLIP_LAPTOP~µ查看和開始探員µ14µ的任務。",
+      "hk": "使用輕觸式屏幕終端機µ~BLIP_LAPTOP~µ查看並展開探員µ14µ的機動作戰任務",
+      "category": "ui_semantic",
+      "reason": "touchscreen terminal 為輕觸式屏幕終端機，補回 Mobile Operations 語意並保留 µ 與標籤"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x82EC0CA9",
+      "en": "Jobs that have been created by Rockstar and automatically bookmarked on your map.",
+      "orig_tw": "由µRockstarµ製作并自動收藏至您的地圖上的差事。",
+      "hk": "由µRockstarµ製作並自動收藏至您地圖上的差事",
+      "category": "sc_typo_fix",
+      "reason": "修正原繁中檔內「製作并」簡體錯字為「製作並」，並刪除句末句號"
+    },
+    {
+      "file": "reborau.oxt",
+      "hash": "0xBC82B933",
+      "en": "~z~Habla ingles motherfucker?",
+      "orig_tw": "~z~ 識唔識英文啊王八蛋？",
+      "hk": "~z~懂不懂英文啊，混蛋？",
+      "category": "hk_written_register",
+      "reason": "將原譯夾雜的廣東話口語字「識唔識」與「王八蛋」改為香港書面語"
+    },
+    {
+      "file": "fcmjau.oxt",
+      "hash": "0x76B1CE26",
+      "en": "~z~Hmmm. Well, they do. Can I get my name changed, legally?",
+      "orig_tw": "~z~唔。嗯，他們真的這麼叫。我可以去改名嗎，我是說依法改名？",
+      "hk": "~z~嗯，他們真的這麼叫。我可以去改名嗎，我是說依法改名？",
+      "category": "hk_written_register",
+      "reason": "將擬聲「唔。嗯」統一為書面「嗯」"
+    },
+    {
+      "file": "lfi_f.oxt",
+      "hash": "0xF710DD05",
+      "en": "President Lawton called me personally this morning for advice on the economy. Makes a change, normally it's his wife calling me ;)",
+      "orig_tw": "羅頓總統今天早上私下打電話給我尋求對經濟的建議。這有些不同，因為通常會打給我的都是他太太。)",
+      "hk": "羅頓總統今早親自致電向我徵詢經濟意見。總算有點新鮮感，平時都是他太太打給我的 ;)",
+      "category": "punctuation_and_semantic",
+      "reason": "原譯將英文眨眼表情符號 ;) 誤拆成「。)」，並按 personally 修正「親自致電」"
+    },
+    {
+      "file": "lfi_f.oxt",
+      "hash": "0x5DF2EA0B",
+      "en": "Damn I am looking fine as all hell today!!!",
+      "orig_tw": "靠邀咧，老娘今天看起來真他媽的美！",
+      "hk": "該死，本小姐今天簡直美得不像話！！！",
+      "category": "tw_slang_fix",
+      "reason": "清除台灣閩南語「靠邀咧」及「老娘」，保留語氣強度"
+    },
+    {
+      "file": "lfi_f.oxt",
+      "hash": "0x07402057",
+      "en": "Make sure that what you do in your car, stays in your car. Blacked out windows - $700",
+      "orig_tw": "你在車裡幹的好事，車外的世界絕對無法得知。黑漆漆的車窗µ700µ搞定",
+      "hk": "確保你在車裏做過的好事，外人一律無從得知。全黑車窗僅售µ$700µ",
+      "category": "missing_currency_and_hk",
+      "reason": "補回原譯漏掉的貨幣符號「$」並修正「車裡」→「車裏」，保留 µ 數量"
+    },
+    {
+      "file": "lfi_f.oxt",
+      "hash": "0x035AA34F",
+      "en": "U sent us into a war dog!!! I thought you said shit was straight with the ballas???",
+      "orig_tw": "老兄，你竟然把我們丟進一場戰爭裡！你不是跟我說他媽的跟巴勒幫已經講和了嗎？？？",
+      "hk": "兄弟，你竟把我們送進火線裏！！！你不是說已跟巴拉斯幫談妥了嗎？？？",
+      "category": "place_org_and_style",
+      "reason": "巴勒幫→香港譯音巴拉斯幫、裡→裏，令街頭貼文語氣更貼近原文"
+    },
+    {
+      "file": "lfi_f.oxt",
+      "hash": "0x7D661214",
+      "en": "FFS - will you PLEASE ban all the Ballas from this page?",
+      "orig_tw": "他媽的，你能不能禁止所有的巴勒幫進入這一頁啊？",
+      "hk": "看在老天份上，你能不能封鎖所有巴拉斯幫成員瀏覽這一頁？",
+      "category": "place_org_and_style",
+      "reason": "巴勒幫→巴拉斯幫，ban from this page 為封鎖帳號瀏覽此頁"
+    },
+    {
+      "file": "txm4aud.oxt",
+      "hash": "0xCF76FAB0",
+      "en": "~z~I thought this was a reputable car service!",
+      "orig_tw": "~z~我還以為這是口碑良好的出租車服務呢！",
+      "hk": "~z~我還以為這是一間信譽良好的專車服務公司！",
+      "category": "semantic_and_hk",
+      "reason": "car service 在此指專車接送服務而非租車或的士"
+    },
+    {
+      "file": "arm1aud.oxt",
+      "hash": "0x2DAB8969",
+      "en": "~z~Shit, I dunno. They both look hard.",
+      "orig_tw": "~z~媽的，我不知道。兩邊都不是啊。",
+      "hk": "~z~該死，我不知道，兩部車都很有型",
+      "category": "semantic_mistranslation",
+      "reason": "修正嚴重錯譯：They both look hard 指兩部跑車外觀都很帥氣，原譯「兩邊都不是」完全失真"
+    },
+    {
+      "file": "arm1aud.oxt",
+      "hash": "0x4B05ABE9",
+      "en": "~z~If you such a motherfuckin beast, you need to try some of that street racin Hao be hookin up.",
+      "orig_tw": "~z~媽的，如果你真他媽的強的話，你真的要去試一下阿浩搞的那些什麼鬼街頭競速的啦。",
+      "hk": "~z~如果你自認那麼厲害，就該去試試阿浩安排的那些街頭競速",
+      "category": "tw_particle_cleanup",
+      "reason": "清除台式句尾「的啦」及過多冗詞，保留街頭語氣"
+    },
+    {
+      "file": "arm1aud.oxt",
+      "hash": "0x8F45D632",
+      "en": "~z~That super-bank? Motherfucker, you an idiot.",
+      "orig_tw": "~z~那間超級銀行喔？混蛋，你腦筋壞掉了嗎。",
+      "hk": "~z~那間超級銀行？混蛋，你是白癡嗎",
+      "category": "tw_particle_cleanup",
+      "reason": "清除台式語氣詞「喔」及問句後多餘句號"
+    },
+    {
+      "file": "arm1aud.oxt",
+      "hash": "0x7D9D46F1",
+      "en": "~z~Existing damages, motherfucker.",
+      "orig_tw": "~z~這些痕跡本來就有了好嗎，操你媽的。",
+      "hk": "~z~這些刮痕本來就有的，混蛋",
+      "category": "tw_particle_cleanup",
+      "reason": "清除台式口頭禪「好嗎」"
+    },
+    {
+      "file": "arm1aud.oxt",
+      "hash": "0x2FF0CB4C",
+      "en": "~z~Take me round to your spot, fool.",
+      "orig_tw": "~z~蠢豬，帶我去你的家。",
+      "hk": "~z~帶我去你的地盤，傻瓜",
+      "category": "semantic_refinement",
+      "reason": "your spot 在幫派語境指地盤或住處，不必硬譯成「你的家」"
+    },
+    {
+      "file": "fam1aud.oxt",
+      "hash": "0x0A4C50FC",
+      "en": "~z~Whoa! Crap!",
+      "orig_tw": "~z~哇噢！靠北啊！",
+      "hk": "~z~哇！見鬼！",
+      "category": "tw_slang_fix",
+      "reason": "清除台灣閩南語「靠北啊」"
+    },
+    {
+      "file": "fam1aud.oxt",
+      "hash": "0x2BAE41C3",
+      "en": "~z~I'm coming for your ass.",
+      "orig_tw": "~z~我來救你這個混蛋的。",
+      "hk": "~z~我這就過來救你",
+      "category": "semantic_refinement",
+      "reason": "原文為米高急追遊艇救兒子占美，不應自行加上「這個混蛋」"
+    },
+    {
+      "file": "proaud.oxt",
+      "hash": "0x002C23FD",
+      "en": "~z~What the fuck is this!?",
+      "orig_tw": "~z~這是在搞什麼鬼！？",
+      "hk": "~z~這究竟是甚麼鬼！？",
+      "category": "orthography_and_style",
+      "reason": "修正「什麼」→「甚麼」，保留感嘆與問號"
+    },
+    {
+      "file": "proaud.oxt",
+      "hash": "0x00B938BB",
+      "en": "~z~T, get in cover. B, set the charge.",
+      "orig_tw": "~z~老崔，快進掩護。小布，準備引爆炸彈。",
+      "hk": "~z~老杜，快找掩護。阿畢，準備引爆炸彈",
+      "category": "name_transliteration",
+      "reason": "套用香港譯音綽號老杜、阿畢，並刪去句末句號、保留句中句號"
+    },
+    {
+      "file": "proaud.oxt",
+      "hash": "0x07D96F31",
+      "en": "~z~You gotta go, T! I'm not gonna make it. I'm gonna bleed out. Aw, fuck.",
+      "orig_tw": "~z~你得離開，老崔！我撐不過去的，我會流血而死。啊，幹。",
+      "hk": "~z~你必須走，老杜！我撐不過去的，我會失血而死。啊，該死",
+      "category": "name_transliteration",
+      "reason": "套用香港譯音「老杜」，保留句中句號並刪除最後一個句號"
+    },
+    {
+      "file": "proaud.oxt",
+      "hash": "0x1D1FDC93",
+      "en": "~z~This is fucked, man. The thing is blown.",
+      "orig_tw": "~z~我們完了，老兄。沒戲唱了。",
+      "hk": "~z~這下糟了，老兄。計劃已經敗露",
+      "category": "semantic_refinement",
+      "reason": "The thing is blown 指行動敗露，較「沒戲唱了」更貼切香港書面語"
+    },
+    {
+      "file": "prolog.oxt",
+      "hash": "0x4E9A9C33",
+      "en": "~s~Wait for the ~b~crew~s~ to get in the car.~s~",
+      "orig_tw": "~s~等~b~幫會成員~s~上車。~s~",
+      "hk": "~s~等候~b~同夥~s~上車~s~",
+      "category": "semantic_mistranslation",
+      "reason": "序幕為劫案同夥而非 GTA 線上模式「幫會」，修正為「同夥」並刪句末句號"
+    },
+    {
+      "file": "prolog.oxt",
+      "hash": "0x63ACF4C2",
+      "en": "~s~Go to the ~y~security~s~ room.~s~",
+      "orig_tw": "~s~前去~y~保全~s~室。~s~",
+      "hk": "~s~前往~y~保安~s~室~s~",
+      "category": "hk_term",
+      "reason": "台式「保全室」改為香港慣用「保安室」，保留色彩標籤並刪句末句號"
+    },
+    {
+      "file": "prolog.oxt",
+      "hash": "0x13205B4C",
+      "en": "~s~You can SWITCH between playable characters.~s~",
+      "orig_tw": "~s~您可以在可供選擇的角色之間切換。~s~",
+      "hk": "~s~您可以在可操作的角色之間切換~s~",
+      "category": "semantic_refinement",
+      "reason": "playable characters 為可操作角色，而非「可供選擇的角色」"
+    }
+  ]
+}

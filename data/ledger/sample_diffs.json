@@ -1,0 +1,1454 @@
+{
+  "manual_override": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x005CAC81",
+      "en": "Sensational press coverage attracted intense public attention to the case, with a few lunatics confessing to the crime just to get their picture in the papers.",
+      "orig_tw": "轟動的媒體報道吸引了大眾對此案件的的注意力，有些腦筋不清楚的傢伙為搏報紙版面，甚至自爆自己就是兇手。",
+      "hk": "轟動的媒體報道引起公眾對此案的關注，有些糊塗蟲為搏見報，甚至自認是兇手",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_style"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x006E1882",
+      "en": "Lester said u could get it done. I am so so grateful. Stop by the store asap. I got something money cant buy to give u.",
+      "orig_tw": "萊斯特就說了你可以辨到的。我很感謝你。儘快來我的店。我有些有錢也買不到的東西要送你。",
+      "hk": "李斯特就說過你可以辦到的。我真的很感激你。盡快來我的店一趟，我有份金錢也買不到的禮物送給你",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_style"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00F129C3",
+      "en": "The Character Transfer option is unavailable right now, please try again later.  For information about scheduled maintenance and known issues, please go to ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~.",
+      "orig_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~。",
+      "hk": "「轉移角色」選項目前無法使用，請稍後重試。如需了解定期維修及已知問題的詳情，請瀏覽µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01FBC278",
+      "en": "View information about your weapons.",
+      "orig_tw": "看看您的武器資訊。",
+      "hk": "檢視您的武器資料",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02B8CF01",
+      "en": "Select your Dad's Mother.",
+      "orig_tw": "選擇您的奶奶。",
+      "hk": "選擇您的祖母",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_kinship"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x05F2BCCC",
+      "en": "Gamepad Calibration",
+      "orig_tw": "控制器調校",
+      "hk": "手掣校準",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "ui_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x06120DB4",
+      "en": "Well-made basic from Downtown LS's Universal Uniform.",
+      "orig_tw": "於洛聖都市中心的制服控，專門提供品質優良的基本穿搭款。",
+      "hk": "來自洛聖都市中心 Universal Uniform，專營造工紮實的基本款服飾",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0AB49C23",
+      "en": "You are nearing the location pictured in the email. Search the area to find the treasure.",
+      "orig_tw": "您已經接近電子郵件相片中的的位置。在這區域裡搜索寶藏所在。",
+      "hk": "您已接近電郵相片所示位置。請在該區搜尋寶藏所在",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0E847395",
+      "en": "~INPUT_CONTEXT~ Hold and release to discard gamepad calibration changes.",
+      "orig_tw": "按住再放開µ~INPUT_CONTEXT~µ以放棄控制器校正變更。",
+      "hk": "按住並放開µ~INPUT_CONTEXT~µ以捨棄手掣校準變更",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "ui_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0FBE9E64",
+      "en": "Delivery secured. Now get out of the area before you attract any more attention.",
+      "orig_tw": "貨物到手。現在在你引來更多注意之前快離開那區域。",
+      "hk": "貨物已到手。趁尚未引來更多注意前，盡快離開該區",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "translationese_fix"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x14F163AF",
+      "en": "Low-quality clothing at low prices. Where fashion's rejects come to die.",
+      "orig_tw": "這裡賣的是品質低劣、價格低廉的服裝。也就是不受時尚青睞的收容所。",
+      "hk": "這裏專賣質素低劣、價錢低廉的服裝，可說是過氣時裝的收容所",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x1E2E0999",
+      "en": "For more information, please visit ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support.~s~",
+      "orig_tw": "欲知詳情，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~。",
+      "hk": "欲知詳情，請瀏覽µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support~s~",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x1F03844A",
+      "en": "The automobile manufacturer that pioneered the great American business model of low-quality mass production.",
+      "orig_tw": "這家汽車製造商是大美國商業模式的先驅：大量生產，品質低劣。",
+      "hk": "這間汽車製造商開創了美國式商業模式先河：大量生產，質素低劣",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x280C6210",
+      "en": "Taking out players wearing expensive clothing and accessories will give you a higher score. You will not be rewarded for harming citizens of Los Santos and Blaine County.",
+      "orig_tw": "殺掉穿著名貴服裝和首飾的玩家會獲得更多的分數。殺害洛聖都和布雷恩郡的市民並不會獲得分數。",
+      "hk": "殺掉穿着名貴服裝及首飾的玩家可獲得更高分數。傷害洛聖都和布連郡市民不會獲得任何分數",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "orthography_and_place"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x28311228",
+      "en": "Your name has been forwarded to us as someone who is eligible for our VIP Protection Program – but why stop there? Log on to dynasty8realestate.com and take a look at our office suites for the full CEO experience, including access to the SecuroServ Special Cargo Network.",
+      "orig_tw": "您是符合我們老大保護計劃資格的人選，但何必安於此呢？前往µdynasty8realestate.comµ並參考一下我們提供的的辦公室，擁有後即可享有全套的µCEOµ體驗，包括使用保鏢事務所特種貨物交易網路的權限。",
+      "hk": "有人推薦您參加我們的保鑣保護計劃，但又何必止步於此？請瀏覽µdynasty8realestate.comµ查看我們提供的辦公室，購入後即可享有全套µCEOµ體驗，包括使用保鑣事務所特種貨物交易網絡的權限",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x2A31A06F",
+      "en": "Access the touchscreen terminal ~BLIP_LAPTOP~ to view and launch available Mobile Operations for Agent 14.",
+      "orig_tw": "使用觸控螢幕電腦µ~BLIP_LAPTOP~µ查看和開始探員µ14µ的任務。",
+      "hk": "使用輕觸式屏幕終端機µ~BLIP_LAPTOP~µ查看並展開探員µ14µ的機動作戰任務",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "ui_semantic"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x605A8925",
+      "en": "You are now in a Free-aim session.",
+      "orig_tw": "您現在在一個使用自由瞄準模式的戰局。",
+      "hk": "您現正身處自由瞄準戰局",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "translationese_fix"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x735663A5",
+      "en": "Time to get up close and friendly with these assholes. Get a bar fight going, fuck them up and get the Supplies.",
+      "orig_tw": "該好好好拜訪一下這些王八蛋了。去那邊的酒吧搧風點火、大幹一場，然後把原物料帶走。",
+      "hk": "是時候近距離「招呼」這班混蛋了。去酒吧挑起打鬥，痛扁他們一頓，然後取走原材料",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x82EC0CA9",
+      "en": "Jobs that have been created by Rockstar and automatically bookmarked onto your Map.",
+      "orig_tw": "由µRockstarµ製作并自動收藏至您的地圖上的差事。",
+      "hk": "由µRockstarµ製作並自動收藏至您地圖上的差事",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "sc_typo_fix"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x851386E8",
+      "en": "This vehicle cannot be stored in your Garage - it has been stolen and has a tracker. Visit the websites in the Travel and Transport section to purchase vehicles.",
+      "orig_tw": "這輛裝有追蹤器的贓車不能放在您的車庫中，請訪問旅遊與交通的網站來購買載具。",
+      "hk": "這輛賊車裝有追蹤器，無法停放進您的車庫。請瀏覽旅遊與交通分類內的網站購買載具",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x92538CBE",
+      "en": "General purpose machine gun that combines rugged design with dependable performance. Long range penetrative power. Very effective against large groups.",
+      "orig_tw": "常見的機關槍類型，擁有堅固的的設計以及可靠的性能。具備長距離的穿透能力。可應付大量目標。",
+      "hk": "通用機槍，設計堅固、性能可靠，具備遠距離穿透力，對付大群目標尤其有效",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_semantic"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x940AAC89",
+      "en": "@terriplaya_undies Ok it's official that last fart wasn't a fart. It'll be a miracle if this goes to a second date.",
+      "orig_tw": "*terriplaya_undies @開襠玩咖泰瑞 好啦，這下確定了，如果有第二次約會的的話，上次放的就不是屁，而是奇蹟了。",
+      "hk": "*terriplaya_undies @開襠玩咖泰瑞 好，這下確定了，如果還有第二次約會，上次放的就不是屁而是奇蹟",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_style"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xB7C74E26",
+      "en": "Grotti might have alienated their Old Money consumers by releasing a hybrid sports car, but 'fuel efficient' is relative when you're talking about 799hp, 0-60 in under 3 seconds and a top speed of 210mph.",
+      "orig_tw": "古羅帝也許因為推出油電混合跑車而不再受富家公子哥們的歡迎了，但是這款跑車足足有µ799µ匹馬力，0-100µ公里加速時間只要短短µ3µ秒，最高時速可達µ350µ公里，真正是所謂的的「低油耗」。",
+      "hk": "古羅帝推出油電混合跑車，或許令傳統富豪顧客卻步；但講到這部擁有µ799µ匹馬力、0-100µ公里加速只需不到µ3µ秒、極速達µ350µ公里的超跑，「省油」只是相對說法",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "typo_and_semantic"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xF84B169F",
+      "en": "Distance Scaling",
+      "orig_tw": "視野調整",
+      "hk": "視距縮放",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "ui_semantic"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xFE0D5D8B",
+      "en": "~INPUT_CONTEXT~ Hold and release to save gamepad calibration changes.",
+      "orig_tw": "按住再放開µ~INPUT_CONTEXT~µ以儲存控制器校正變更。",
+      "hk": "按住並放開µ~INPUT_CONTEXT~µ以儲存手掣校準變更",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "ui_term"
+    },
+    {
+      "file": "arm1aud.gxt2",
+      "hash": "0x2DAB8969",
+      "en": "~z~Shit, I dunno. They both look hard.",
+      "orig_tw": "~z~媽的，我不知道。兩邊都不是啊。",
+      "hk": "~z~該死，我不知道，兩部車都很有型",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_mistranslation"
+    },
+    {
+      "file": "arm1aud.gxt2",
+      "hash": "0x2FF0CB4C",
+      "en": "~z~Take me round to your spot, fool.",
+      "orig_tw": "~z~蠢豬，帶我去你的家。",
+      "hk": "~z~帶我去你的地盤，傻瓜",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_refinement"
+    },
+    {
+      "file": "arm1aud.gxt2",
+      "hash": "0x4B05ABE9",
+      "en": "~z~If you such a motherfuckin beast, you need to try some of that street racin Hao be hookin up.",
+      "orig_tw": "~z~媽的，如果你真他媽的強的話，你真的要去試一下阿浩搞的那些什麼鬼街頭競速的啦。",
+      "hk": "~z~如果你自認那麼厲害，就該去試試阿浩安排的那些街頭競速",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "tw_particle_cleanup"
+    },
+    {
+      "file": "arm1aud.gxt2",
+      "hash": "0x7D9D46F1",
+      "en": "~z~Existing damages, motherfucker.",
+      "orig_tw": "~z~這些痕跡本來就有了好嗎，操你媽的。",
+      "hk": "~z~這些刮痕本來就有的，混蛋",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "tw_particle_cleanup"
+    },
+    {
+      "file": "arm1aud.gxt2",
+      "hash": "0x8F45D632",
+      "en": "~z~That super-bank? Motherfucker, you an idiot.",
+      "orig_tw": "~z~那間超級銀行喔？混蛋，你腦筋壞掉了嗎。",
+      "hk": "~z~那間超級銀行？混蛋，你是白癡嗎",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "tw_particle_cleanup"
+    },
+    {
+      "file": "fam1aud.gxt2",
+      "hash": "0x0A4C50FC",
+      "en": "~z~Whoa! Crap!",
+      "orig_tw": "~z~哇噢！靠北啊！",
+      "hk": "~z~哇！見鬼！",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "tw_slang_fix"
+    },
+    {
+      "file": "fam1aud.gxt2",
+      "hash": "0x2BAE41C3",
+      "en": "~z~I'm coming for your ass.",
+      "orig_tw": "~z~我來救你這個混蛋的。",
+      "hk": "~z~我這就過來救你",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_refinement"
+    },
+    {
+      "file": "fcmjau.gxt2",
+      "hash": "0x76B1CE26",
+      "en": "~z~Hmmm. Well, they do. Can I get my name changed, legally?",
+      "orig_tw": "~z~唔。嗯，他們真的這麼叫。我可以去改名嗎，我是說依法改名？",
+      "hk": "~z~嗯，他們真的這麼叫。我可以去改名嗎，我是說依法改名？",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_written_register"
+    },
+    {
+      "file": "lfi_f.gxt2",
+      "hash": "0x035AA34F",
+      "en": "U sent us into a war dog!!! I thought you said shit was straight with the ballas???",
+      "orig_tw": "老兄，你竟然把我們丟進一場戰爭裡！你不是跟我說他媽的跟巴勒幫已經講和了嗎？？？",
+      "hk": "兄弟，你竟把我們送進火線裏！！！你不是說已跟巴拉斯幫談妥了嗎？？？",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "place_org_and_style"
+    },
+    {
+      "file": "lfi_f.gxt2",
+      "hash": "0x07402057",
+      "en": "Make sure that what you do in your car, stays in your car. Blacked out windows - $700",
+      "orig_tw": "你在車裡幹的好事，車外的世界絕對無法得知。黑漆漆的車窗µ700µ搞定",
+      "hk": "確保你在車裏做過的好事，外人一律無從得知。全黑車窗僅售µ$700µ",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "missing_currency_and_hk"
+    },
+    {
+      "file": "lfi_f.gxt2",
+      "hash": "0x5DF2EA0B",
+      "en": "Damn I am looking fine as all hell today!!!",
+      "orig_tw": "靠邀咧，老娘今天看起來真他媽的美！",
+      "hk": "該死，本小姐今天簡直美得不像話！！！",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "tw_slang_fix"
+    },
+    {
+      "file": "lfi_f.gxt2",
+      "hash": "0x7D661214",
+      "en": "FFS - will you PLEASE ban all the Ballas from this page?",
+      "orig_tw": "他媽的，你能不能禁止所有的巴勒幫進入這一頁啊？",
+      "hk": "看在老天份上，你能不能封鎖所有巴拉斯幫成員瀏覽這一頁？",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "place_org_and_style"
+    },
+    {
+      "file": "lfi_f.gxt2",
+      "hash": "0xF710DD05",
+      "en": "President Lawton called me personally this morning for advice on the economy. Makes a change, normally it's his wife calling me ;)",
+      "orig_tw": "羅頓總統今天早上私下打電話給我尋求對經濟的建議。這有些不同，因為通常會打給我的都是他太太。)",
+      "hk": "羅頓總統今早親自致電向我徵詢經濟意見。總算有點新鮮感，平時都是他太太打給我的 ;)",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "punctuation_and_semantic"
+    },
+    {
+      "file": "proaud.gxt2",
+      "hash": "0x002C23FD",
+      "en": "~z~What the fuck is this!?",
+      "orig_tw": "~z~這是在搞什麼鬼！？",
+      "hk": "~z~這究竟是甚麼鬼！？",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "orthography_and_style"
+    },
+    {
+      "file": "proaud.gxt2",
+      "hash": "0x00B938BB",
+      "en": "~z~T, get in cover. B, set the charge.",
+      "orig_tw": "~z~老崔，快進掩護。小布，準備引爆炸彈。",
+      "hk": "~z~老杜，快找掩護。阿畢，準備引爆炸彈",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "name_transliteration"
+    },
+    {
+      "file": "proaud.gxt2",
+      "hash": "0x07D96F31",
+      "en": "~z~You gotta go, T! I'm not gonna make it. I'm gonna bleed out. Aw, fuck.",
+      "orig_tw": "~z~你得離開，老崔！我撐不過去的，我會流血而死。啊，幹。",
+      "hk": "~z~你必須走，老杜！我撐不過去的，我會失血而死。啊，該死",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "name_transliteration"
+    },
+    {
+      "file": "proaud.gxt2",
+      "hash": "0x1D1FDC93",
+      "en": "~z~This is fucked, man. The thing is blown.",
+      "orig_tw": "~z~我們完了，老兄。沒戲唱了。",
+      "hk": "~z~這下糟了，老兄。計劃已經敗露",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_refinement"
+    },
+    {
+      "file": "prolog.gxt2",
+      "hash": "0x4E9A9C33",
+      "en": "~s~Wait for the ~b~crew~s~ to get in the car.~s~",
+      "orig_tw": "~s~等~b~幫會成員~s~上車。~s~",
+      "hk": "~s~等候~b~同夥~s~上車~s~",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_mistranslation"
+    },
+    {
+      "file": "prolog.gxt2",
+      "hash": "0x63ACF4C2",
+      "en": "~s~Go to the ~y~security~s~ room.~s~",
+      "orig_tw": "~s~前去~y~保全~s~室。~s~",
+      "hk": "~s~前往~y~保安~s~室~s~",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "hk_term"
+    },
+    {
+      "file": "prolog.gxt2",
+      "hash": "0x13205B4C",
+      "en": "~s~You can SWITCH between playable characters.~s~",
+      "orig_tw": "~s~您可以在可供選擇的角色之間切換。~s~",
+      "hk": "~s~您可以在可操作的角色之間切換~s~",
+      "rules": {
+        "manual_override": 1
+      },
+      "override_category": "semantic_refinement"
+    }
+  ],
+  "name_or_place": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x00089FF9",
+      "en": "Lamar",
+      "orig_tw": "拉瑪",
+      "hk": "拉馬",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x001154C4",
+      "en": "LSPD helicopter units have lost sight of wanted suspect ~a~ in the ~a~ area. Police have appealed for information.",
+      "orig_tw": "洛聖都警局警方直升機已於~a_1~地區失去通緝嫌犯µ~a_0~µ的蹤跡，並呼籲民眾協助提供相關資訊。",
+      "hk": "洛聖都警署警方直升機已於~a_1~地區失去通緝疑犯µ~a_0~µ的蹤跡，並呼籲民眾協助提供相關資料",
+      "rules": {
+        "names": 1,
+        "terms": 2,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0014346B",
+      "en": "Photograph the UFOs and send them to Omega to earn cash and RP. Photograph them all to unlock a bonus reward.",
+      "orig_tw": "對幽浮拍照並把照片傳送給歐米伽，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵。",
+      "hk": "對幽浮拍照並把照片傳送給歐米茄，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00280626",
+      "en": "Vinewood Hills",
+      "orig_tw": "好麥塢山",
+      "hk": "維恩活山",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x004D2425",
+      "en": "Lake Vinewood Estates",
+      "orig_tw": "好麥塢湖畔莊園",
+      "hk": "維恩活湖畔莊園",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x009DE736",
+      "en": "You can't enter the LS Car Meet while working for Sessanta.",
+      "orig_tw": "您在為希斯提工作時，無法進入洛聖都車聚。",
+      "hk": "您在為塞桑塔工作時，無法進入洛聖都車聚",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00B24B87",
+      "en": "Lazlow",
+      "orig_tw": "雷茲羅",
+      "hk": "拉茲洛",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00CC5CA0",
+      "en": "Grove St",
+      "orig_tw": "葛羅夫街",
+      "hk": "格羅夫街",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00E25AC2",
+      "en": "Puerto Del Sol Marina",
+      "orig_tw": "普圖索爾濱水區船塢",
+      "hk": "普埃托德索爾濱水區船塢",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00F2300D",
+      "en": "Apt: Weazel Plaza 26",
+      "orig_tw": "公寓：威索廣場，26µ號公寓",
+      "hk": "公寓：威瑟爾廣場，26µ號公寓",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00FFAEE4",
+      "en": "Garage Level 4",
+      "orig_tw": "好麥塢俱樂部車庫樓層µ4",
+      "hk": "維恩活俱樂部車庫樓層µ4",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01002C19",
+      "en": "You have completed The Doomsday Heist; cancel or complete your current act to access the Replay Screen. You can cancel your current act by calling Lester.",
+      "orig_tw": "您已經完成所有「末日搶劫」；取消或完成您目前的行動，以進入重玩畫面。您可以打電話給萊斯特，取消目前的行動。",
+      "hk": "您已經完成所有「末日搶劫」；取消或完成您目前的行動，以進入重玩畫面。您可以打電話給李斯特，取消目前的行動",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x010099BF",
+      "en": "Nervous Ron",
+      "orig_tw": "焦慮小羅",
+      "hk": "焦慮阿朗",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x012DB7B2",
+      "en": "LC Salamanders Green Shorts",
+      "orig_tw": "自由市火蜥蜴隊綠色短褲",
+      "hk": "自由城火蜥蜴隊綠色短褲",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0157E0A7",
+      "en": "Dear Mr De Santa,~n~\rI have been the manager at the Doppler Cinema for over 7 years and I wanted to personally welcome you as our new owner.  I like to say that this is the real movie business in Vinewood!~n~\rPlease come in soon and catch a movie.  On the house, of course!\r~n~Warm wishes,\r~n~\rPatrick",
+      "orig_tw": "親愛的迪聖塔先生你好：~n~我擔任多普勒劇院的經理已經超過µ7µ年，在這裡我想要特別歡迎你成為我們的新老闆。我想要說的是，好麥塢真正的電影業就在這裡！~n~希望你有空可以來，順便看場電影。當然，一切費用都是免費！~n~派翠克~n~敬上",
+      "hk": "親愛的迪聖達先生你好：~n~我擔任多普勒劇院的經理已經超過µ7µ年，在這裏我想要特別歡迎你成為我們的新老闆。我想要說的是，維恩活真正的電影業就在這裏！~n~希望你有空可以來，順便看場電影。當然，一切費用都是免費！~n~柏德烈~n~敬上",
+      "rules": {
+        "names": 3,
+        "orthography": 2
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0182CBF3",
+      "en": "Both gates into the base will be unmanned and there's temporary clearance to enter Zancudo airspace. That should give you time to get to the equipment unchallenged.",
+      "orig_tw": "進入基地的兩道大門將無人看守，而你暫時可以自由進入桑庫多的空域。應該可以爭取些時間，讓你輕而易舉地取得裝備。",
+      "hk": "進入基地的兩道大門將無人看守，而你暫時可以自由進入贊庫多的空域。應該可以爭取些時間，讓你輕而易舉地取得裝備",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01C3A8A9",
+      "en": "Murrieta Heights Vehicle Warehouse",
+      "orig_tw": "穆瑞塔高地載具倉庫",
+      "hk": "穆列塔高地載具倉庫",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01D80573",
+      "en": "South Rockford Dr",
+      "orig_tw": "羅克福德車道南段",
+      "hk": "洛福德車道南段",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0207D248",
+      "en": "Mors Mutual Insurance rates skyrocket.",
+      "orig_tw": "摩斯姆通保險保費大幅上漲。",
+      "hk": "摩斯互助保險保費大幅上漲",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0215AF38",
+      "en": "You can visit the Epsilon website at www.epsilonprogram.com on your in-game phone browser",
+      "orig_tw": "您可以使用遊戲中的電話瀏覽埃普西隆網站 www.epsilonprogram.com",
+      "hk": "您可以使用遊戲中的電話瀏覽艾普西隆網站 www.epsilonprogram.com",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x021D2432",
+      "en": "Driving: Michael's skill behind the wheel or handlebars. Pop wheelies more easily and retain more control while airborne. Increase by holding wheelies and landing squarely out of big jumps as Michael.",
+      "orig_tw": "駕駛技能：麥可掌握方向盤和龍頭把手的技巧。可以更輕鬆地翹孤輪以及在騰空時獲得更好的控制。麥可翹孤輪以及在大跳躍後平穩著陸便可提升此數據。",
+      "hk": "駕駛技能：米高掌握方向盤和龍頭把手的技巧。可以更輕鬆地翹孤輪以及在騰空時獲得更好的控制。米高翹孤輪以及在大跳躍後平穩着陸便可提升此數據",
+      "rules": {
+        "names": 2,
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02359B79",
+      "en": "Harmony",
+      "orig_tw": "和美尼",
+      "hk": "夏蒙尼",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02404841",
+      "en": "Visit Vespucci Movie Masks ~HUD_COLOUR_GREEN~~BLIP_MASK~~s~ to collect masks for The Diamond Casino Heist.",
+      "orig_tw": "前往威斯普奇電影面具µ~HUD_COLOUR_GREEN~~BLIP_MASK~~s~µ取得「鑽石賭場搶劫」用的面具。",
+      "hk": "前往韋斯普奇電影面具µ~HUD_COLOUR_GREEN~~BLIP_MASK~~s~µ取得「鑽石賭場搶劫」用的面具",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02696412",
+      "en": "Steal a total of $5,000,000 in secondary targets during The Cayo Perico Heist.",
+      "orig_tw": "在「佩里克島搶劫」中，偷走總共µ500µ萬元的次要目標。",
+      "hk": "在「佩里科島搶劫」中，偷走總共µ500µ萬元的次要目標",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0271A8BA",
+      "en": "Help Amanda?",
+      "orig_tw": "要幫亞曼達嗎？",
+      "hk": "要幫阿曼達嗎？",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02F1DA7A",
+      "en": "Martin",
+      "orig_tw": "馬丁",
+      "hk": "馬田",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02F333FB",
+      "en": "Garage: Weazel Plaza 26",
+      "orig_tw": "車庫：威索廣場，26µ號公寓",
+      "hk": "車庫：威瑟爾廣場，26µ號公寓",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02FBAED5",
+      "en": "Kifflom Brother,~n~~n~The higher beings now require these vehicles:~a~ ~a~ ~a~ ~a~ ~n~The color is of no consequence.  We will judge you in many ways but none so superficial. ~n~~n~Kraff be praised!",
+      "orig_tw": "基甫隆兄弟，~n~~n~先驅們需要以下車輛：~a~ ~a~ ~a~ ~a~ ~n~顏色並不重要，因為我們只從您的靈魂的本色來判斷。~n~~n~讚美至高克拉夫！",
+      "hk": "基夫隆兄弟，~n~~n~先驅們需要以下車輛：~a~ ~a~ ~a~ ~a~ ~n~顏色並不重要，因為我們只從您的靈魂的本色來判斷。~n~~n~讚美至高克拉夫！",
+      "rules": {
+        "names": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02FDABE5",
+      "en": "Find and send pictures of the following Casino security features to Lester:~n~- Diamond Security Guard ~n~- Door Keypad ~n~- Security Camera",
+      "orig_tw": "找到以下賭場保全系統，並拍照傳送給萊斯特：~n~-µ鑽石賭場保全人員~n~-µ電子門鎖~n~-µ保全攝影機",
+      "hk": "找到以下賭場保安系統，並拍照傳送給李斯特：~n~-µ鑽石賭場保安人員~n~-µ電子門鎖~n~-µ保全攝影機",
+      "rules": {
+        "names": 1,
+        "terms": 2
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x030FD31F",
+      "en": "In order to purchase this vehicle at the Trade Price, you must fulfill the following criteria:~n~- Complete ~1~ races in the Cayo Perico Series.~n~- Complete Reporting for Duty as leader.",
+      "orig_tw": "若要以批發價購買此載具，您必須符合以下條件：~n~-µ完成µ~1~µ場佩里克島系列賽的競速。~n~-µ以隊長身分完成「報到上任」。",
+      "hk": "若要以批發價購買此載具，您必須符合以下條件：~n~-µ完成µ~1~µ場佩里科島系列賽的競速。~n~-µ以隊長身份完成「報到上任」",
+      "rules": {
+        "names": 1,
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    }
+  ],
+  "term_and_ortho": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x0002EBA8",
+      "en": "Suspect identified as known criminal going by the streetname \"~a~\".",
+      "orig_tw": "嫌犯身份為綽號「~a~」的街頭幫派犯罪份子，",
+      "hk": "疑犯身份為綽號「~a~」的街頭幫派犯罪份子，",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x000B5C1C",
+      "en": "Are you sure you want to launch this Club Work?",
+      "orig_tw": "您確定要開始這個摩托幫工作嗎？",
+      "hk": "您確定要開始這個電單車幫工作嗎？",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x001154C4",
+      "en": "LSPD helicopter units have lost sight of wanted suspect ~a~ in the ~a~ area. Police have appealed for information.",
+      "orig_tw": "洛聖都警局警方直升機已於~a_1~地區失去通緝嫌犯µ~a_0~µ的蹤跡，並呼籲民眾協助提供相關資訊。",
+      "hk": "洛聖都警署警方直升機已於~a_1~地區失去通緝疑犯µ~a_0~µ的蹤跡，並呼籲民眾協助提供相關資料",
+      "rules": {
+        "names": 1,
+        "terms": 2,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x001F8D87",
+      "en": "Help deliver the ~a~ to the ~HUD_COLOUR_YELLOW~Auto Shop.~s~",
+      "orig_tw": "協助將~a~運送到~HUD_COLOUR_YELLOW~改裝鋪~s~。",
+      "hk": "協助將~a~運送到~HUD_COLOUR_YELLOW~改裝店~s~",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x001FB14C",
+      "en": "The nerve agent has been released and the guards have been alerted. Leave the vault.",
+      "orig_tw": "神經毒劑已釋放，已經驚動保全人員。儘速離開金庫。",
+      "hk": "神經毒劑已釋放，已經驚動保安人員。盡速離開金庫",
+      "rules": {
+        "terms": 1,
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x002388AD",
+      "en": "Accessories are unavailable with this outfit.",
+      "orig_tw": "您無法在穿著此套裝時變更配件。",
+      "hk": "您無法在穿着此套裝時變更配件",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00286708",
+      "en": "Custom roof scoops.",
+      "orig_tw": "客製化車頂通氣孔。",
+      "hk": "自訂車頂通氣孔",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x002C81D7",
+      "en": "Your ~a~ will be delivered to your Nightclub Garage shortly.",
+      "orig_tw": "您的「~a~」將很快送達您的夜總會車庫。",
+      "hk": "您的「~a~」將很快送達您的夜店車庫",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0051189C",
+      "en": "Supplies",
+      "orig_tw": "原物料",
+      "hk": "原材料",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0054D595",
+      "en": "Weaponized Tampa Front Missile Launchers",
+      "orig_tw": "武裝坦帕前方飛彈發射器",
+      "hk": "武裝坦帕前方導彈發射器",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x005AC627",
+      "en": "Once serviced, you can deliver the bike to the customer to receive payment. Alternative modifications can be installed but may affect the customer's satisfaction resulting in a higher or lower reward.",
+      "orig_tw": "完成保養檢修後，您可將機車送回給客戶以收取報酬。您可以不按照要求改裝，但這可能會影響客戶滿意度，進而影響獎金的多寡。",
+      "hk": "完成保養檢修後，您可將電單車送回給客戶以收取報酬。您可以不按照要求改裝，但這可能會影響客戶滿意度，進而影響獎金的多寡",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x005E4FAB",
+      "en": "Complete The Agency Deal as leader to earn $75,000.",
+      "orig_tw": "以隊長身分完成「IAAµ交易」，賺取µ$75,000µ元。",
+      "hk": "以隊長身份完成「IAAµ交易」，賺取µ$75,000µ元",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x006A528B",
+      "en": "You no longer have access to the Nightclub as you became the Beast.",
+      "orig_tw": "因為您已成為野獸，因此無法再進入此夜總會。",
+      "hk": "因為您已成為野獸，因此無法再進入此夜店",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00757DDF",
+      "en": "Go to warstock-cache-and-carry.com to purchase the Avenger's Operations Terminal. This gives you access to Project Overthrow and LSA Operations as a Boss.",
+      "orig_tw": "前往µwarstock-cache-and-carry.comµ購買復仇者的作戰終端機，就能以老闆的身分進行「傾覆計畫」及「洛聖都天使行動」。",
+      "hk": "前往µwarstock-cache-and-carry.comµ購買復仇者的作戰終端機，就能以老闆的身份進行「傾覆計劃」及「洛聖都天使行動」",
+      "rules": {
+        "orthography": 2,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0077A982",
+      "en": "What dwelling is worthy of Kraff? He is humble, yet we exalt him.",
+      "orig_tw": "什麼樣的居所才配得上克萊夫？祂是如此謙遜，但我們因祂感到喜樂。",
+      "hk": "甚麼樣的居所才配得上克萊夫？祂是如此謙遜，但我們因祂感到喜樂",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x007BE83F",
+      "en": "Bike Service",
+      "orig_tw": "機車保養檢修",
+      "hk": "電單車保養檢修",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0082AC2C",
+      "en": "Hunt the Beast will begin shortly. Press ~INPUT_CONTEXT~ to have a chance of becoming the Beast. If you or your President become the Beast, you will be removed from the Motorcycle Club.",
+      "orig_tw": "獵殺野獸即將開始，按µ~INPUT_CONTEXT~µ可隨機成為「野獸」。如果您或您的首領變成「野獸」，您將會被摩托幫除名。",
+      "hk": "獵殺野獸即將開始，按µ~INPUT_CONTEXT~µ可隨機成為「野獸」。如果您或您的首領變成「野獸」，您將會被電單車幫除名",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x008BDDE7",
+      "en": "LUXURY<br>Our line of luxury vehicles is unmatched by any other dealer in San Andreas. We specialize in higher end SUVs, perfect for the inactive, overweight family who never actually goes anywhere requiring 4 wheel drive.",
+      "orig_tw": "奢華型<br>我們的奢華系列車款，全聖安地列斯的車商都望塵莫及。超頂級的運動休旅車就是我們的專精車型，適合其實絕對不會去需要開四輪傳動車之處的肥滋滋胖子家庭。",
+      "hk": "奢華型<br>我們的奢華系列車款，全聖安地列斯的車商都望塵莫及。超頂級的運動越野車就是我們的專精車型，適合其實絕對不會去需要開四輪傳動車之處的肥滋滋胖子家庭",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00AE0874",
+      "en": "You destroyed a tanker.",
+      "orig_tw": "您摧毀了一輛汙水運輸車。",
+      "hk": "您摧毀了一輛污水運輸車",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00C056A0",
+      "en": "Heist Impact:~n~After acquiring the primary target, get back to your Kosatka to escape from the island. ~n~~n~You can escape by any other means if plans change during the heist.~n~~n~Please note:~n~To escape with your Kosatka, it must also be used as your approach vehicle.",
+      "orig_tw": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計畫有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具。",
+      "hk": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計劃有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00C5BCD9",
+      "en": "Your Rockstar Games account has been linked and you are now logged in.~n~~n~Log in to ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~ to view your profile page, track stats, view friend stats, manage your account, change privacy settings, link additional accounts, and access many more features!",
+      "orig_tw": "您的 Rockstar Games 帳戶已連結，您現已登入。~n~~n~登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~µ以瀏覽您的設定檔頁面、追蹤您與好友的狀態資料、管理您的帳戶、變更隱私權設定、連結其他帳戶，以及使用更多的功能！",
+      "hk": "您的 Rockstar Games 帳戶已連結，您現已登入。~n~~n~登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~µ以瀏覽您的設定檔頁面、追蹤您與好友的狀態資料、管理您的帳戶、變更私隱設定、連結其他帳戶，以及使用更多的功能！",
+      "rules": {
+        "terms": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00CF4849",
+      "en": "You can't enter the Nightclub Warehouse as a member of this Organization.",
+      "orig_tw": "您無法以此組織成員的身分進入夜總會倉庫。",
+      "hk": "您無法以此組織成員的身份進入夜店倉庫",
+      "rules": {
+        "terms": 1,
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00EE34C8",
+      "en": "Our delivery van just got jacked!  What do we do, man?  We can't call the cops.",
+      "orig_tw": "我們送貨的廂型車被搶了！這下該怎麼辦，老兄？又不能報警。",
+      "hk": "我們送貨的客貨車被搶了！這下該怎麼辦，老兄？又不能報警",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00F33F2D",
+      "en": "Unable to preview. The project is empty.",
+      "orig_tw": "無法預覽。專案為空白。",
+      "hk": "無法預覽。項目為空白",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01026739",
+      "en": "What are you playing at?! Hurry it up!",
+      "orig_tw": "你在搞什麼飛機？！快點啊！",
+      "hk": "你在搞甚麼飛機？！快點啊！",
+      "rules": {
+        "orthography": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0126E169",
+      "en": "Taxi Work is unavailable while you are a member of an Organization or MC.",
+      "orig_tw": "當您是一名組織或摩托幫成員時，無法進行計程車工作。",
+      "hk": "當您是一名組織或電單車幫成員時，無法進行的士工作",
+      "rules": {
+        "terms": 2,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01335F02",
+      "en": "Owner of the most legendary rock club in town!",
+      "orig_tw": "城裡最傳奇的搖滾夜店老闆！",
+      "hk": "城裏最傳奇的搖滾夜店老闆！",
+      "rules": {
+        "orthography": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0138FB45",
+      "en": "Wait for ~a~ to rappel down the elevator shaft.",
+      "orig_tw": "等待µ~a~µ從電梯井垂降下去。",
+      "hk": "等待µ~a~µ從升降機井垂降下去",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0139AD5E",
+      "en": "Use ~INPUT_VEH_MOVE_UD~ to lower the hook of the Tow Truck. Reverse into the front or rear of the vehicle ~HUD_COLOUR_BLUE~~BLIP_GANG_VEHICLE~~s~ to automatically hook onto it.",
+      "orig_tw": "使用µ~INPUT_VEH_MOVE_UD~µ放下拖吊車的鉤子。倒車到載具µ~HUD_COLOUR_BLUE~~BLIP_GANG_VEHICLE~~s~µ的前方或後方，就能自動鉤起載具。",
+      "hk": "使用µ~INPUT_VEH_MOVE_UD~µ放下拖車的鉤子。倒車到載具µ~HUD_COLOUR_BLUE~~BLIP_GANG_VEHICLE~~s~µ的前方或後方，就能自動鉤起載具",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x013BBA2E",
+      "en": "Thanks for hitting me up. I'm glad you liked what you saw. Everyone tells me I'm even hotter in person. So what's the deal? What are you looking for?",
+      "orig_tw": "感謝你跟我聯絡。我很高興你喜歡我的外表，但大家都說我本人更正喔。那麼你意下如何？你想找的又是什麼？",
+      "hk": "感謝你跟我聯絡。我很高興你喜歡我的外表，但大家都說我本人更正喔。那麼你意下如何？你想找的又是甚麼？",
+      "rules": {
+        "orthography": 1
+      }
+    }
+  ],
+  "multi_sentence_period": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x0014346B",
+      "en": "Photograph the UFOs and send them to Omega to earn cash and RP. Photograph them all to unlock a bonus reward.",
+      "orig_tw": "對幽浮拍照並把照片傳送給歐米伽，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵。",
+      "hk": "對幽浮拍照並把照片傳送給歐米茄，即可獲得現金及聲望值。拍下所有的幽浮可解鎖額外獎勵",
+      "rules": {
+        "names": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x001FB14C",
+      "en": "The nerve agent has been released and the guards have been alerted. Leave the vault.",
+      "orig_tw": "神經毒劑已釋放，已經驚動保全人員。儘速離開金庫。",
+      "hk": "神經毒劑已釋放，已經驚動保安人員。盡速離開金庫",
+      "rules": {
+        "terms": 1,
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00207B16",
+      "en": "Seems you got your hands on my powder. Turn it in to me, we'll consider it even. Got it? Might even throw in a sweetener.",
+      "orig_tw": "看來你拿到了屬於我的白粉。交還給我，我們就一筆勾消，懂嗎？我可能還會給你一點好處。",
+      "hk": "看來你拿到了屬於我的白粉。交還給我，我們就一筆勾消，懂嗎？我可能還會給你一點好處",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00239087",
+      "en": "Releases a blast of kinetic energy. Capacity 3.",
+      "orig_tw": "釋放一波爆炸動能。攜帶量µ3。",
+      "hk": "釋放一波爆炸動能。攜帶量µ3",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x005AC627",
+      "en": "Once serviced, you can deliver the bike to the customer to receive payment. Alternative modifications can be installed but may affect the customer's satisfaction resulting in a higher or lower reward.",
+      "orig_tw": "完成保養檢修後，您可將機車送回給客戶以收取報酬。您可以不按照要求改裝，但這可能會影響客戶滿意度，進而影響獎金的多寡。",
+      "hk": "完成保養檢修後，您可將電單車送回給客戶以收取報酬。您可以不按照要求改裝，但這可能會影響客戶滿意度，進而影響獎金的多寡",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x005E2D03",
+      "en": "High strength carbon fiber frame, super-stable fork, alloy rims, this road bike will let people know you are serious about a sport made obsolete by combustion engines years ago.<BR>Get serious about working out by spending a lot of money on gear right now.",
+      "orig_tw": "高強度碳纖維車架、超級穩定的龍頭以及合金輪圈，這架公路車能清楚地告訴人們，對於這個好多年前就被內燃機淘汰的運動，你可是認真的。<BR>現在就花大錢購買配備，認真地開始健身吧。",
+      "hk": "高強度碳纖維車架、超級穩定的龍頭以及合金輪圈，這架公路車能清楚地告訴人們，對於這個好多年前就被內燃機淘汰的運動，你可是認真的。<BR>現在就花大錢購買配備，認真地開始健身吧",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x0082AC2C",
+      "en": "Hunt the Beast will begin shortly. Press ~INPUT_CONTEXT~ to have a chance of becoming the Beast. If you or your President become the Beast, you will be removed from the Motorcycle Club.",
+      "orig_tw": "獵殺野獸即將開始，按µ~INPUT_CONTEXT~µ可隨機成為「野獸」。如果您或您的首領變成「野獸」，您將會被摩托幫除名。",
+      "hk": "獵殺野獸即將開始，按µ~INPUT_CONTEXT~µ可隨機成為「野獸」。如果您或您的首領變成「野獸」，您將會被電單車幫除名",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x008BDDE7",
+      "en": "LUXURY<br>Our line of luxury vehicles is unmatched by any other dealer in San Andreas. We specialize in higher end SUVs, perfect for the inactive, overweight family who never actually goes anywhere requiring 4 wheel drive.",
+      "orig_tw": "奢華型<br>我們的奢華系列車款，全聖安地列斯的車商都望塵莫及。超頂級的運動休旅車就是我們的專精車型，適合其實絕對不會去需要開四輪傳動車之處的肥滋滋胖子家庭。",
+      "hk": "奢華型<br>我們的奢華系列車款，全聖安地列斯的車商都望塵莫及。超頂級的運動越野車就是我們的專精車型，適合其實絕對不會去需要開四輪傳動車之處的肥滋滋胖子家庭",
+      "rules": {
+        "terms": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00975A0C",
+      "en": "Rockstar Games Online Services are unavailable right now. Please try again later.",
+      "orig_tw": "目前無法使用µRockstarµGamesµ線上服務。請稍後再試。",
+      "hk": "目前無法使用µRockstarµGamesµ線上服務。請稍後再試",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00A508FA",
+      "en": "National chain of hipster coffee houses. The opening of a Cool Beans is one of the first indicators that the death of a neighborhood's cultural identity is imminent.",
+      "orig_tw": "國內文青最喜愛的連鎖咖啡廳。魔豆咖啡的開業，是最早昭示社區文化認同感即將日落西山的指標之一。",
+      "hk": "國內文青最喜愛的連鎖咖啡廳。魔豆咖啡的開業，是最早昭示社區文化認同感即將日落西山的指標之一",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00B6937A",
+      "en": "Notorious criminal ~a~, described by many as a '~a~' is a danger to the community. Police urge citizens to come forward with information of their whereabouts.",
+      "orig_tw": "惡名昭彰的罪犯µ~a~µ，許多人認為其精神狀態為「~a~」，並且對社區帶來嚴重威脅。警方呼籲民眾如發現該名人士蹤跡，請勇於舉報。",
+      "hk": "惡名昭彰的罪犯µ~a~µ，許多人認為其精神狀態為「~a~」，並且對社區帶來嚴重威脅。警方呼籲民眾如發現該名人士蹤跡，請勇於舉報",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00C056A0",
+      "en": "Heist Impact:~n~After acquiring the primary target, get back to your Kosatka to escape from the island. ~n~~n~You can escape by any other means if plans change during the heist.~n~~n~Please note:~n~To escape with your Kosatka, it must also be used as your approach vehicle.",
+      "orig_tw": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計畫有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具。",
+      "hk": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計劃有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00CB2655",
+      "en": "You can't enter the Penthouse Garage or Casino Parking Lot while on call. You can cancel this via the Quick Join app on the phone.",
+      "orig_tw": "您無法在隨時候命時進入空中別墅車庫或賭場停車埸。您可以透過手機內的「快速加入」應用程式取消。",
+      "hk": "您無法在隨時候命時進入空中別墅車庫或賭場停車埸。您可以透過手機內的「快速加入」應用程式取消",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00E3F64E",
+      "en": "You are nearing the drop-off location. Lose your Wanted Level before delivering the vehicle.",
+      "orig_tw": "您已在投放點附近。請在運送載具前消除您的通緝等級。",
+      "hk": "您已在投放點附近。請在運送載具前消除您的通緝等級",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00F03FAA",
+      "en": "You are a cheat. You are being placed in a lobby with other cheats.",
+      "orig_tw": "您是作弊者。您與其他作弊者都被安置在大廳中。",
+      "hk": "您是作弊者。您與其他作弊者都被安置在大廳中",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    }
+  ],
+  "newline_and_tags": [
+    {
+      "file": "global.gxt2",
+      "hash": "0x000003F7",
+      "en": "You have been awarded the following liveries for the ~a~:~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~Visit an appropriate mod shop or vehicle workshop to apply these liveries.",
+      "orig_tw": "您獲得了適用於µ~a~µ的下列塗裝：~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~請前往適當的改裝商店或載具工坊套用這些塗裝。",
+      "hk": "您獲得了適用於µ~a~µ的下列塗裝：~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~~a~~n~請前往適當的改裝商店或載具工坊套用這些塗裝",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00BE6404",
+      "en": "In order to purchase this vehicle you must fulfill the following criteria:~n~- Own a Hangar.~n~",
+      "orig_tw": "若要購買此載具，您必須符合以下條件：~n~-µ擁有一間機庫。~n~",
+      "hk": "若要購買此載具，您必須符合以下條件：~n~-µ擁有一間機庫~n~",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x00C056A0",
+      "en": "Heist Impact:~n~After acquiring the primary target, get back to your Kosatka to escape from the island. ~n~~n~You can escape by any other means if plans change during the heist.~n~~n~Please note:~n~To escape with your Kosatka, it must also be used as your approach vehicle.",
+      "orig_tw": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計畫有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具。",
+      "hk": "搶劫任務效益：~n~取得主要目標後，返回您的科薩卡並逃離島嶼。~n~~n~搶劫任務途中若計劃有變，您也可以改採其他方式逃離島嶼。~n~~n~注意事項：~n~若要搭乘科薩卡逃離島嶼，它必須也是您選用的戰術載具",
+      "rules": {
+        "orthography": 1,
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x017619E7",
+      "en": "~BLIP_INFO_ICON~ Edit Score Intensity in a clip and any accompanying score track will dynamically change during playback.~n~This does not affect Radio Tracks.",
+      "orig_tw": "~BLIP_INFO_ICON~µ如果您編輯片段中的音樂強度，則任何附加的背景音樂強度在播放時均會動態變更。~n~這不會影響到電台曲目。",
+      "hk": "~BLIP_INFO_ICON~µ如果您編輯片段中的音樂強度，則任何附加的背景音樂強度在播放時均會動態變更。~n~這不會影響到電台曲目",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01838D99",
+      "en": "The turret is unavailable while the Avenger is in a base.~n~Press ~INPUT_CONTEXT~ to stand up.",
+      "orig_tw": "復仇者停放在基地時無法使用這個武器塔。~n~按µ~INPUT_CONTEXT~µ站起來。",
+      "hk": "復仇者停放在基地時無法使用這個武器塔。~n~按µ~INPUT_CONTEXT~µ站起來",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x018B5880",
+      "en": "1 Ankh! ~n~You win ~1~ Chips.",
+      "orig_tw": "1µ個生命之符！~n~您贏得了µ~1~µ籌碼。",
+      "hk": "1µ個生命之符！~n~您贏得了µ~1~µ籌碼",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01A5B74A",
+      "en": "Complete the Death Toll platinum Award. ~n~Get 500 kills in Deathmatch.",
+      "orig_tw": "完成「死神」白金獎章。~n~在死鬥遊戲中擊殺µ500µ次。",
+      "hk": "完成「死神」白金獎章。~n~在死鬥遊戲中擊殺µ500µ次",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x01D4F211",
+      "en": "Use ~INPUT_SCRIPT_LEFT_AXIS_X~ to face direction. ~n~Press ~INPUT_FRONTEND_RIGHT~ to stand up.",
+      "orig_tw": "使用µ~INPUT_SCRIPT_LEFT_AXIS_X~µ控制面對方向。~n~按µ~INPUT_FRONTEND_RIGHT~µ站起來。",
+      "hk": "使用µ~INPUT_SCRIPT_LEFT_AXIS_X~µ控制面對方向。~n~按µ~INPUT_FRONTEND_RIGHT~µ站起來",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x023038FF",
+      "en": "Mission Details:~n~Help a pilot who can fly you to the island.~n~~n~Heist Impact:~n~The pilot will fly you in undetected to get on to the island.",
+      "orig_tw": "任務詳細資料：~n~協助一名可以將您送到島上的駕駛員。~n~~n~搶劫任務效益：~n~駕駛員可避開偵測、將您送到島嶼上空，讓您空降登島。",
+      "hk": "任務詳細資料：~n~協助一名可以將您送到島上的駕駛員。~n~~n~搶劫任務效益：~n~駕駛員可避開偵測、將您送到島嶼上空，讓您空降登島",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x028B2545",
+      "en": "Hold ~INPUT_CONTEXT~ to end the hallucination.~n~Tap ~INPUT_SPRINT~ to sprint.~n~Press ~INPUT_ATTACK~ to attack targets. ~n~",
+      "orig_tw": "按住µ~INPUT_CONTEXT~µ結束幻覺。~n~點按µ~INPUT_SPRINT~µ衝刺。~n~按µ~INPUT_ATTACK~µ攻擊目標。~n~",
+      "hk": "按住µ~INPUT_CONTEXT~µ結束幻覺。~n~點按µ~INPUT_SPRINT~µ衝刺。~n~按µ~INPUT_ATTACK~µ攻擊目標~n~",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x029A6D5D",
+      "en": "Details:~n~Have your weapons stashed at the island's airstrip so you don't alert El Rubio's guards when landing in the Velum.~n~~n~Please Note:~n~This only works with the Velum approach vehicle.",
+      "orig_tw": "詳細資料：~n~將武器藏匿在島上的小機場，就能避免梅杜莎降落後驚動金毛的保全。~n~~n~注意事項：~n~只能在選擇以梅杜莎為戰術載具時使用。",
+      "hk": "詳細資料：~n~將武器藏匿在島上的小機場，就能避免梅杜莎降落後驚動金毛的保全。~n~~n~注意事項：~n~只能在選擇以梅杜莎為戰術載具時使用",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02A2427E",
+      "en": "We're now stocking the Combat Pistol.\rAvailable in a range of colors, we also have a supply of the following accessories:\rExtended magazines, Suppressors, and Flashlights.~n~\rWe're pleased to offer our customers the AP Pistol.\rAvailable in a range of colors, we also have a supply of the following accessories:Extended magazines, Suppressors, and Flashlights.~n~\rWe are proud to offer our loyal customers the Heavy Sniper rifle.\rAvailable in a range of colors and with two choices of scope, there is an option to suit all budgets.",
+      "orig_tw": "我們現在供應戰鬥手槍。除了多種顏色可供選擇外，您也可以購買以下配件：擴充彈匣、滅音器及手電筒。~n~很高興通知各位顧客，我們現在開始販售穿甲手槍。除了多種顏色可供選擇外，您也可以購買以下配件：擴充彈匣、滅音器及手電筒。~n~很榮幸通知各位忠實顧客，武裝國度現已供應重型狙擊槍。除了多種顏色可供選擇外，另有兩款瞄準鏡配件，方便您根據預算選購。",
+      "hk": "我們現在供應戰鬥手槍。除了多種顏色可供選擇外，您也可以購買以下配件：擴充彈匣、滅音器及手電筒。~n~很高興通知各位顧客，我們現在開始販售穿甲手槍。除了多種顏色可供選擇外，您也可以購買以下配件：擴充彈匣、滅音器及手電筒。~n~很榮幸通知各位忠實顧客，武裝國度現已供應重型狙擊槍。除了多種顏色可供選擇外，另有兩款瞄準鏡配件，方便您根據預算選購",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02B73ADD",
+      "en": "Press ~INPUT_ATTACK~ to dismiss Chop.~n~Press ~INPUT_JUMP~ to make Chop hunt for pickups.~n~Press ~INPUT_COVER~ to make Chop sit.~n~Press ~INPUT_RELOAD~ to make Chop give paw.~n~Press ~INPUT_CONTEXT~ to make Chop beg.~n~Press ~INPUT_ENTER~ to pet Chop.~n~",
+      "orig_tw": "按µ~INPUT_ATTACK~µ叫小查離開。~n~按µ~INPUT_JUMP~µ要小查幫您搜尋撿拾物。~n~按µ~INPUT_COVER~µ命令小查坐下。~n~按µ~INPUT_RELOAD~µ要小查握手。~n~按µ~INPUT_CONTEXT~µ命令小查裝可憐乞求。~n~按µ~INPUT_ENTER~µ拍拍小查。~n~",
+      "hk": "按µ~INPUT_ATTACK~µ叫小查離開。~n~按µ~INPUT_JUMP~µ要小查幫您搜尋撿拾物。~n~按µ~INPUT_COVER~µ命令小查坐下。~n~按µ~INPUT_RELOAD~µ要小查握手。~n~按µ~INPUT_CONTEXT~µ命令小查裝可憐乞求。~n~按µ~INPUT_ENTER~µ拍拍小查~n~",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02E4AE01",
+      "en": "Over 1 million people have taken the course. And they're satisfied. More importantly, satisfaction is an interpretation, and therefore unreliable as decision-making tool or a binding legal term.~n~~n~Are you sure you're not transferring skepticism from other areas of your life? Is that holding you back from utilizing your completeness? Egos resist change. To discover the divine within, you must first surrender.",
+      "orig_tw": "超過一百萬人已上過此一課程，他們都很滿意。更重要的是，滿意是一種詮釋，因此就如決策工具或具約束力的法律用語一樣不可靠。~n~~n~你確定自己已經拋開對人生其他領域的懷疑了嗎？那是不是還在阻礙你體驗圓滿？自尊是改變的絆腳石。要發掘內心的神性，你一定要先完全臣服。",
+      "hk": "超過一百萬人已上過此一課程，他們都很滿意。更重要的是，滿意是一種詮釋，因此就如決策工具或具約束力的法律用語一樣不可靠。~n~~n~你確定自己已經拋開對人生其他領域的懷疑了嗎？那是不是還在阻礙你體驗圓滿？自尊是改變的絆腳石。要發掘內心的神性，你一定要先完全臣服",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x02E872FF",
+      "en": "Shoot dynamite thrown by enemies to make it explode before it hits you.~n~All enemies on screen will die if done right.",
+      "orig_tw": "射擊敵人丟出的炸藥，使之在擊中您之前爆炸。~n~若爆炸時機得宜，畫面上所有敵人都會被炸死。",
+      "hk": "射擊敵人丟出的炸藥，使之在擊中您之前爆炸。~n~若爆炸時機得宜，畫面上所有敵人都會被炸死",
+      "rules": {
+        "trailing_period_removed": 1
+      }
+    }
+  ]
+}
