@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -88,11 +89,34 @@ class Localizer:
         self.closing_wrappers = tuple(punct_cfg["closing_wrappers"])
         self.require_cjk_for_period = bool(punct_cfg.get("require_cjk", True))
 
-        self.overrides: dict[tuple[str, int], dict[str, Any]] = {}
+        particle_path = config_dir / "particle_rules.json"
+        self.particle_speaker_re: re.Pattern[str] | None = None
+        self.particle_mask_re: re.Pattern[str] | None = None
+        self.particle_rules: list[tuple[re.Pattern[str], str]] = []
+        if particle_path.is_file():
+            p_cfg = json.loads(particle_path.read_text(encoding="utf-8"))
+            spk_pat = p_cfg["speaker_or_break_tag_pattern"]
+            inl_pat = p_cfg["inline_protected_pattern"]
+            self.particle_speaker_re = re.compile(f"^(?:{spk_pat})$")
+            self.particle_mask_re = re.compile(f"{spk_pat}|{inl_pat}", re.MULTILINE)
+            for grp in p_cfg.get("rules", []):
+                for pair in grp.get("pairs", []):
+                    self.particle_rules.append((re.compile(pair["pattern"]), pair["target"]))
+
+        self.overrides: dict[tuple[str, int], list[dict[str, Any]]] = {}
+        self.overrides_by_stem: dict[tuple[str, int], list[dict[str, Any]]] = {}
         for item in overrides_cfg["entries"]:
             fn = item["file"]
             h = int(item["hash"], 16) & 0xFFFFFFFF
-            self.overrides[(fn, h)] = item
+            self.overrides.setdefault((fn, h), []).append(item)
+            self.overrides_by_stem.setdefault((Path(fn).stem.lower(), h), []).append(item)
+
+        full_corpus_path = config_dir / "overrides_full_corpus.json"
+        if full_corpus_path.is_file():
+            fc_cfg = json.loads(full_corpus_path.read_text(encoding="utf-8"))
+            self.full_corpus_overrides: dict[str, dict[str, str]] = fc_cfg.get("entries", {})
+        else:
+            self.full_corpus_overrides = {}
 
         # Precompile anchors/patterns for rules
         for rule_list in (self.plain_name_rules, self.mu_name_rules, self.ortho_rules, self.term_rules):
@@ -104,8 +128,12 @@ class Localizer:
                 suffix = ""
                 if r.get("exclude_prev"):
                     prefix = "".join(f"(?<!{re.escape(p)})" for p in r["exclude_prev"])
-                if r.get("exclude_next"):
-                    suffix = f"(?!{re.escape(r['exclude_next'])})"
+                ex_next = r.get("exclude_next")
+                if ex_next:
+                    if isinstance(ex_next, list):
+                        suffix = "".join(f"(?!{re.escape(n)})" for n in ex_next)
+                    else:
+                        suffix = f"(?!{re.escape(ex_next)})"
                 if prefix or suffix:
                     r["_src_re"] = re.compile(prefix + src_esc + suffix)
 
@@ -164,6 +192,8 @@ class Localizer:
         return "".join(out_parts)
 
     def _apply_zhe(self, chunk: str, stats: Counter[str] | None) -> str:
+        if not self.zhe_cfg.get("enabled", True):
+            return chunk
         if "著" not in chunk:
             return chunk
         cur = chunk
@@ -192,6 +222,31 @@ class Localizer:
 
         for token, word in placeholders:
             cur = cur.replace(token, word)
+        return cur
+
+    def _apply_particles(self, text: str, stats: Counter[str] | None) -> str:
+        """Apply context-aware Taiwanese modal particle & interjection cleanup across masked tags."""
+        if not self.particle_rules or not self.particle_mask_re or not is_cjk(text):
+            return text
+
+        tokens: list[str] = []
+
+        def _mask(m: re.Match[str]) -> str:
+            tok = m.group(0)
+            idx = len(tokens)
+            tokens.append(tok)
+            if self.particle_speaker_re is not None and self.particle_speaker_re.match(tok):
+                return f"\uE200{idx}\uE202"
+            return f"\uE201{idx}\uE203"
+
+        cur = self.particle_mask_re.sub(_mask, text)
+        for rx, tgt in self.particle_rules:
+            cur, n = rx.subn(tgt, cur)
+            if n > 0 and stats is not None:
+                stats["particles"] += n
+
+        if tokens:
+            cur = re.sub(r"[\uE200\uE201](\d+)[\uE202\uE203]", lambda m: tokens[int(m.group(1))], cur)
         return cur
 
     def strip_trailing_period(self, text: str, stats: Counter[str] | None = None) -> str:
@@ -230,22 +285,63 @@ class Localizer:
         hash_u32: int,
         tw_text: str,
         en_text: str | None = None,
+        *,
+        strict_override: bool = True,
+        mismatch_log: list[dict[str, Any]] | None = None,
     ) -> tuple[str, Counter[str], str | None]:
         """Localize a single entry. Returns (localized_text, rule_counts, override_category)."""
         stats: Counter[str] = Counter()
 
-        override = self.overrides.get((fname, hash_u32))
-        if override is not None:
-            if tw_text != override["orig_tw"]:
-                raise ValueError(
-                    f"Override baseline mismatch for {fname} 0x{hash_u32:08X}: "
-                    f"expected {override['orig_tw']!r}, got {tw_text!r}"
+        exact_candidates = self.overrides.get((fname, hash_u32), [])
+        stem_candidates = self.overrides_by_stem.get((Path(fname).stem.lower(), hash_u32), [])
+        candidates: list[dict[str, Any]] = list(exact_candidates)
+        seen_ids = {id(item) for item in candidates}
+        for item in stem_candidates:
+            if id(item) not in seen_ids:
+                candidates.append(item)
+                seen_ids.add(id(item))
+
+        if candidates:
+            matched = next((item for item in candidates if tw_text == item["orig_tw"]), None)
+            if matched is None:
+                primary = candidates[0]
+                if strict_override:
+                    raise ValueError(
+                        f"Override baseline mismatch for {fname} 0x{hash_u32:08X}: "
+                        f"expected {primary['orig_tw']!r}, got {tw_text!r}"
+                    )
+                stats["override_mismatch_skipped"] += 1
+                msg = (
+                    f"[WARN] Override baseline mismatch for {fname} 0x{hash_u32:08X} "
+                    f"(rule from {primary['file']}): falling back to general rules"
                 )
-            stats["manual_override"] += 1
-            return override["hk"], stats, override.get("category", "manual")
+                print(msg, file=sys.stderr)
+                if mismatch_log is not None:
+                    mismatch_log.append(
+                        {
+                            "file": fname,
+                            "override_file": primary["file"],
+                            "hash": f"0x{hash_u32:08X}",
+                            "expected_orig_tw": primary["orig_tw"],
+                            "actual_orig_tw": tw_text,
+                            "proposed_hk": primary["hk"],
+                            "en": en_text or primary.get("en", ""),
+                            "category": primary.get("category", "manual"),
+                        }
+                    )
+            else:
+                stats["manual_override"] += 1
+                return matched["hk"], stats, matched.get("category", "manual")
 
         if not is_cjk(tw_text):
             return tw_text, stats, None
+
+        if self.full_corpus_overrides:
+            tw_sha = hashlib.sha256(tw_text.encode("utf-8")).hexdigest()
+            fc_hit = self.full_corpus_overrides.get(tw_sha)
+            if fc_hit is not None:
+                stats["full_corpus_override"] += 1
+                return fc_hit["hk"], stats, "full_corpus"
 
         cur = self._apply_mu_name_rules(tw_text, en_text, stats)
         spans = split_protected_spans(cur)
@@ -265,6 +361,7 @@ class Localizer:
             out_spans.append(c)
 
         joined = "".join(out_spans)
+        joined = self._apply_particles(joined, stats)
         final_text = self.strip_trailing_period(joined, stats)
         return final_text, stats, None
 
@@ -327,7 +424,9 @@ def localize_corpus(localizer: Localizer) -> None:
                     and st.get("names", 0) == 0
                     and st.get("terms", 0) == 0
                     and st.get("orthography", 0) == 0
+                    and st.get("particles", 0) == 0
                     and st.get("manual_override", 0) == 0
+                    and st.get("full_corpus_override", 0) == 0
                 )
                 if only_punct:
                     f_cnt["changed_punct_only"] += 1
@@ -401,7 +500,7 @@ def localize_corpus(localizer: Localizer) -> None:
         "files_processed": len(file_stats_rows),
         "totals": dict(totals),
         "rule_applications": dict(rule_totals),
-        "manual_overrides_configured": len(localizer.overrides),
+        "manual_overrides_configured": sum(len(v) for v in localizer.overrides.values()),
     }
     (LEDGER_DIR / "localization_stats.json").write_text(
         json.dumps(stats_payload, ensure_ascii=False, indent=2) + "\n",
@@ -427,53 +526,148 @@ def localize_corpus(localizer: Localizer) -> None:
     print(f"Rule hits: {dict(rule_totals)}")
 
 
-def localize_directory(localizer: Localizer, input_dir: Path, output_dir: Path, en_dir: Path | None) -> None:
+def _resolve_en_candidate(en_dir: Path | None, rel: Path, fallback_name: str) -> Path | None:
+    if en_dir is None:
+        return None
+    cand = en_dir / rel
+    if cand.is_file():
+        return cand
+    if len(rel.parts) > 1:
+        mapped_parts = tuple(
+            p.replace("chinesesimp", "american").replace("chinese", "american")
+            for p in rel.parts[:-1]
+        ) + (rel.parts[-1],)
+        mapped = en_dir.joinpath(*mapped_parts)
+        if mapped.is_file():
+            return mapped
+    flat = en_dir / fallback_name
+    if flat.is_file():
+        return flat
+    return None
+
+
+def localize_directory(
+    localizer: Localizer,
+    input_dir: Path,
+    output_dir: Path,
+    en_dir: Path | None,
+    *,
+    recursive: bool = True,
+    ledger_path: Path | None = None,
+) -> dict[str, Any]:
     if not input_dir.is_dir():
         raise FileNotFoundError(f"Input directory not found: {input_dir}")
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    gxt2_files = sorted(input_dir.glob("*.gxt2"))
-    oxt_files = sorted(input_dir.glob("*.oxt"))
+    gxt2_files = sorted(input_dir.rglob("*.gxt2") if recursive else input_dir.glob("*.gxt2"))
+    oxt_files = sorted(input_dir.rglob("*.oxt") if recursive else input_dir.glob("*.oxt"))
     if not gxt2_files and not oxt_files:
         raise ValueError(f"No .gxt2 or .oxt files found in {input_dir}")
 
     processed = 0
-    changed_total = 0
+    totals: Counter[str] = Counter()
+    rule_totals: Counter[str] = Counter()
+    mismatches: list[dict[str, Any]] = []
+    file_stats: list[dict[str, Any]] = []
+
+    def _record_entry_stats(f_cnt: Counter[str], orig: str, hk: str, st: Counter[str]) -> None:
+        f_cnt["total"] += 1
+        if is_cjk(orig):
+            f_cnt["cjk"] += 1
+        else:
+            f_cnt["non_cjk"] += 1
+        if hk != orig:
+            f_cnt["changed"] += 1
+            only_punct = (
+                st.get("trailing_period_removed", 0) > 0
+                and st.get("names", 0) == 0
+                and st.get("terms", 0) == 0
+                and st.get("orthography", 0) == 0
+                and st.get("particles", 0) == 0
+                and st.get("manual_override", 0) == 0
+                and st.get("full_corpus_override", 0) == 0
+            )
+            if only_punct:
+                f_cnt["changed_punct_only"] += 1
+            else:
+                f_cnt["changed_content"] += 1
+        else:
+            f_cnt["unchanged"] += 1
+        for k, v in st.items():
+            rule_totals[k] += v
+
+    STAT_KEYS = ("total", "cjk", "non_cjk", "changed", "changed_content", "changed_punct_only", "unchanged")
+
+    def _finalize_file(rel: Path, f_cnt: Counter[str]) -> None:
+        nonlocal processed
+        processed += 1
+        for k in STAT_KEYS:
+            totals[k] += f_cnt[k]
+        file_stats.append({"file": rel.as_posix(), **{k: f_cnt[k] for k in STAT_KEYS}})
+
     for p in gxt2_files:
+        rel = p.relative_to(input_dir)
         entries = read_gxt2_file(p)
         en_map: dict[int, str] = {}
-        if en_dir is not None:
-            en_cand = en_dir / p.name
-            if en_cand.is_file():
-                en_map = read_gxt2_file(en_cand)
+        en_cand = _resolve_en_candidate(en_dir, rel, p.name)
+        if en_cand is not None:
+            en_map = read_gxt2_file(en_cand)
         out_entries: dict[int, str] = {}
+        f_cnt: Counter[str] = Counter()
         for h, txt in entries.items():
             en_txt = en_map.get(h) if en_map else None
-            res, _, _ = localizer.localize_entry(p.name, h, txt, en_txt)
-            if res != txt:
-                changed_total += 1
+            res, st, _ = localizer.localize_entry(
+                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches
+            )
+            _record_entry_stats(f_cnt, txt, res, st)
             out_entries[h] = res
-        write_gxt2_file(output_dir / p.name, out_entries)
-        processed += 1
+        out_file = output_dir / rel
+        out_file.parent.mkdir(parents=True, exist_ok=True)
+        write_gxt2_file(out_file, out_entries)
+        _finalize_file(rel, f_cnt)
 
     for p in oxt_files:
+        rel = p.relative_to(input_dir)
         ordered, _ = read_oxt(p)
         en_map = {}
-        if en_dir is not None:
-            en_cand = en_dir / p.name
-            if en_cand.is_file():
-                _, en_map = read_oxt(en_cand)
+        en_cand = _resolve_en_candidate(en_dir, rel, p.name)
+        if en_cand is not None:
+            _, en_map = read_oxt(en_cand)
         out_items: list[tuple[str, str]] = []
+        f_cnt = Counter()
         for raw_k, h, txt in ordered:
             en_txt = en_map.get(h) if en_map else None
-            res, _, _ = localizer.localize_entry(p.name, h, txt, en_txt)
-            if res != txt:
-                changed_total += 1
+            res, st, _ = localizer.localize_entry(
+                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches
+            )
+            _record_entry_stats(f_cnt, txt, res, st)
             out_items.append((raw_k, res))
-        write_oxt(output_dir / p.name, out_items)
-        processed += 1
+        out_file = output_dir / rel
+        out_file.parent.mkdir(parents=True, exist_ok=True)
+        write_oxt(out_file, out_items)
+        _finalize_file(rel, f_cnt)
 
-    print(f"Processed {processed} file(s) from {input_dir} -> {output_dir} ({changed_total} entries changed)")
+    report = {
+        "input_dir": str(input_dir),
+        "output_dir": str(output_dir),
+        "en_dir": str(en_dir) if en_dir else None,
+        "files_processed": processed,
+        "totals": dict(totals),
+        "rule_applications": dict(rule_totals),
+        "override_mismatches_count": len(mismatches),
+        "override_mismatches": mismatches,
+        "files": file_stats,
+    }
+    if ledger_path is not None:
+        ledger_path.parent.mkdir(parents=True, exist_ok=True)
+        ledger_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(
+        f"Processed {processed} file(s) from {input_dir} -> {output_dir} "
+        f"(total={totals['total']}, cjk={totals['cjk']}, changed={totals['changed']}, "
+        f"overrides={rule_totals.get('manual_override', 0)}, override_mismatches={len(mismatches)})"
+    )
+    return report
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -481,13 +675,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--input-dir", type=Path, help="Optional folder of .gxt2 or .oxt files to localize")
     parser.add_argument("--output-dir", type=Path, help="Output folder when --input-dir is specified")
     parser.add_argument("--en-dir", type=Path, help="Optional matching English .gxt2/.oxt folder for anchored rules")
+    parser.add_argument("--ledger-out", type=Path, help="Optional JSON stats/mismatch ledger output path")
     args = parser.parse_args(argv)
 
     localizer = Localizer()
     if args.input_dir:
         if not args.output_dir:
             parser.error("--output-dir is required when --input-dir is used")
-        localize_directory(localizer, args.input_dir, args.output_dir, args.en_dir)
+        localize_directory(localizer, args.input_dir, args.output_dir, args.en_dir, ledger_path=args.ledger_out)
     else:
         localize_corpus(localizer)
     return 0

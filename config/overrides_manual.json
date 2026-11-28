@@ -30,10 +30,19 @@
     },
     {
       "file": "global.gxt2",
+      "hash": "0x00F129C3",
+      "en": "The Character Transfer option is unavailable right now, please try again later.  For information about scheduled maintenance and known issues, please go to www.rockstargames.com/support.",
+      "orig_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µwww.rockstargames.com/support。",
+      "hk": "「轉移角色」選項目前無法使用，請稍後重試。如需了解定期維修及已知問題的詳情，請瀏覽µwww.rockstargames.com/support",
+      "category": "typo_and_term",
+      "reason": "Enhanced x64b 變體（無 HUD_COLOUR_SOCIAL_CLUB 與 /tw~s~）：修正重複「的的」、改為「請瀏覽」並刪除句末句號"
+    },
+    {
+      "file": "global.gxt2",
       "hash": "0x02B8CF01",
       "en": "Select your Dad's Mother.",
       "orig_tw": "選擇您的奶奶。",
-      "hk": "選擇您的祖母",
+      "hk": "選擇你的祖母",
       "category": "hk_kinship",
       "reason": "香港語境中「奶奶」指丈夫之母，Dad's Mother 應譯為「祖母」以防誤解"
     },
@@ -42,7 +51,7 @@
       "hash": "0x0AB49C23",
       "en": "You are nearing the location pictured in the email. Search the area to find the treasure.",
       "orig_tw": "您已經接近電子郵件相片中的的位置。在這區域裡搜索寶藏所在。",
-      "hk": "您已接近電郵相片所示位置。請在該區搜尋寶藏所在",
+      "hk": "你已接近電郵相片所示位置。請在該區搜尋寶藏所在",
       "category": "typo_and_term",
       "reason": "修正重複「的的」、電子郵件→電郵、裡→裏，令提示更簡潔"
     },
@@ -51,7 +60,7 @@
       "hash": "0x28311228",
       "en": "Your name has been forwarded to us as someone who is eligible for our VIP Protection Program – but why stop there? Log on to dynasty8realestate.com and take a look at our office suites for the full CEO experience, including access to the SecuroServ Special Cargo Network.",
       "orig_tw": "您是符合我們老大保護計劃資格的人選，但何必安於此呢？前往µdynasty8realestate.comµ並參考一下我們提供的的辦公室，擁有後即可享有全套的µCEOµ體驗，包括使用保鏢事務所特種貨物交易網路的權限。",
-      "hk": "有人推薦您參加我們的保鑣保護計劃，但又何必止步於此？請瀏覽µdynasty8realestate.comµ查看我們提供的辦公室，購入後即可享有全套µCEOµ體驗，包括使用保鑣事務所特種貨物交易網絡的權限",
+      "hk": "有人推薦你參加我們的保鑣保護計劃，但又何必止步於此？請瀏覽µdynasty8realestate.comµ查看我們提供的辦公室，購入後即可享有全套µCEOµ體驗，包括使用保鑣事務所特種貨物交易網絡的權限",
       "category": "typo_and_term",
       "reason": "修正重複「的的」、網路→網絡，並將「老大保護計劃」（VIP Protection）改為更自然的保鑣保護計劃"
     },
@@ -96,7 +105,7 @@
       "hash": "0x280C6210",
       "en": "Taking out players wearing expensive clothing and accessories will give you a higher score. You will not be rewarded for harming citizens of Los Santos and Blaine County.",
       "orig_tw": "殺掉穿著名貴服裝和首飾的玩家會獲得更多的分數。殺害洛聖都和布雷恩郡的市民並不會獲得分數。",
-      "hk": "殺掉穿着名貴服裝及首飾的玩家可獲得更高分數。傷害洛聖都和布連郡市民不會獲得任何分數",
+      "hk": "殺掉穿著名貴服裝及首飾的玩家可獲得更高分數。傷害洛聖都和布連郡市民不會獲得任何分數",
       "category": "orthography_and_place",
       "reason": "修正「穿著名貴」為「穿着名貴」（非「著名」），並將布雷恩郡改為香港譯音布連郡"
     },
@@ -123,7 +132,7 @@
       "hash": "0x605A8925",
       "en": "You are now in a Free-aim session.",
       "orig_tw": "您現在在一個使用自由瞄準模式的戰局。",
-      "hk": "您現正身處自由瞄準戰局",
+      "hk": "你現正身處自由瞄準戰局",
       "category": "translationese_fix",
       "reason": "清除「現在在一個」翻譯腔，令系統通知簡潔自然"
     },
@@ -132,7 +141,7 @@
       "hash": "0x851386E8",
       "en": "This vehicle cannot be stored in your Garage - it has been stolen and has a tracker. Visit the websites in the Travel and Transport section to purchase vehicles.",
       "orig_tw": "這輛裝有追蹤器的贓車不能放在您的車庫中，請訪問旅遊與交通的網站來購買載具。",
-      "hk": "這輛賊車裝有追蹤器，無法停放進您的車庫。請瀏覽旅遊與交通分類內的網站購買載具",
+      "hk": "這輛賊車裝有追蹤器，無法停放進你的車庫。請瀏覽旅遊與交通分類內的網站購買載具",
       "category": "hk_term",
       "reason": "「贓車」改為自然港式「賊車」，「訪問」改為「瀏覽」"
     },
@@ -141,7 +150,7 @@
       "hash": "0x01FBC278",
       "en": "View information about your weapons.",
       "orig_tw": "看看您的武器資訊。",
-      "hk": "檢視您的武器資料",
+      "hk": "檢視你的武器資料",
       "category": "hk_term",
       "reason": "選單說明「看看……資訊」改為標準香港書面語「檢視……資料」"
     },
@@ -213,16 +222,16 @@
       "hash": "0x2A31A06F",
       "en": "Access the touchscreen terminal ~BLIP_LAPTOP~ to view and launch available Mobile Operations for Agent 14.",
       "orig_tw": "使用觸控螢幕電腦µ~BLIP_LAPTOP~µ查看和開始探員µ14µ的任務。",
-      "hk": "使用輕觸式屏幕終端機µ~BLIP_LAPTOP~µ查看並展開探員µ14µ的機動作戰任務",
+      "hk": "使用輕觸式螢幕終端機µ~BLIP_LAPTOP~µ查看並展開探員µ14µ的機動作戰任務",
       "category": "ui_semantic",
-      "reason": "touchscreen terminal 為輕觸式屏幕終端機，補回 Mobile Operations 語意並保留 µ 與標籤"
+      "reason": "touchscreen terminal 為輕觸式螢幕終端機，補回 Mobile Operations 語意並保留 µ 與標籤"
     },
     {
       "file": "global.gxt2",
       "hash": "0x82EC0CA9",
       "en": "Jobs that have been created by Rockstar and automatically bookmarked on your map.",
       "orig_tw": "由µRockstarµ製作并自動收藏至您的地圖上的差事。",
-      "hk": "由µRockstarµ製作並自動收藏至您地圖上的差事",
+      "hk": "由µRockstarµ製作並自動收藏至你地圖上的差事",
       "category": "sc_typo_fix",
       "reason": "修正原繁中檔內「製作并」簡體錯字為「製作並」，並刪除句末句號"
     },
@@ -339,7 +348,7 @@
       "hash": "0x2FF0CB4C",
       "en": "~z~Take me round to your spot, fool.",
       "orig_tw": "~z~蠢豬，帶我去你的家。",
-      "hk": "~z~帶我去你的地盤，傻瓜",
+      "hk": "~z~帶我到你的地盤，傻瓜",
       "category": "semantic_refinement",
       "reason": "your spot 在幫派語境指地盤或住處，不必硬譯成「你的家」"
     },
@@ -420,9 +429,54 @@
       "hash": "0x13205B4C",
       "en": "~s~You can SWITCH between playable characters.~s~",
       "orig_tw": "~s~您可以在可供選擇的角色之間切換。~s~",
-      "hk": "~s~您可以在可操作的角色之間切換~s~",
+      "hk": "~s~你可以在可操作的角色之間切換~s~",
       "category": "semantic_refinement",
       "reason": "playable characters 為可操作角色，而非「可供選擇的角色」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x086F7743",
+      "en": "Sets the method used for frame generation to boost frame rate. Hardware-accelerated GPU scheduling must be enabled. The \"Fullscreen\" Screen Type setting is not supported.",
+      "orig_tw": "設定畫格生成所使用的方法以增強影格率。需要硬體加速µGPUµ排程被啟用。不支援「全螢幕」的顯示模式類型。",
+      "hk": "設定幀生成所使用的方法以提升幀率。必須啟用硬件加速µGPUµ排程，且不支援「全螢幕」顯示模式類型",
+      "category": "semantic_refinement",
+      "reason": "Enhanced Gen 9 畫格生成設定：消除「需要……被啟用」翻譯腔，統一香港 IT 用語（幀生成、幀率、硬件、全螢幕）及保留 µ 微空格"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x272E3692",
+      "en": "Enables rendering of ray traced reflections at the internal scene full resolution. This setting requires Ray Traced Reflections to be enabled.",
+      "orig_tw": "在內部場景以完整解析度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用。",
+      "hk": "以完整解像度為內部場景渲染光線追蹤反射效果。此設定須先啟用光線追蹤反射效果",
+      "category": "semantic_refinement",
+      "reason": "Enhanced Gen 9 光線追蹤設定：修正「被啟用」被動翻譯腔並對齊原文 rendering 語意與「解像度」"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xE9645CFE",
+      "en": "Adjusts the internal rendering resolution based on the scaling factor (for Sampling) or quality mode (for NVIDIA DLSS and AMD FSR).",
+      "orig_tw": "調整內部渲染解析度基於縮放因子（用於採樣）或品質模式（用於µNVIDIAµDLSSµ和µAMDµFSR）。",
+      "hk": "根據縮放因子（用於採樣）或質素模式（用於µNVIDIAµDLSSµ及µAMDµFSR）調整內部渲染解像度",
+      "category": "semantic_refinement",
+      "reason": "Enhanced Gen 9 縮放解析度設定：重整倒裝翻譯腔語序，改為港式「解像度／質素」並保留全數 5 個 µ 微空格"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0x34117672",
+      "en": "HDR Calibration",
+      "orig_tw": "HDRµ調校",
+      "hk": "HDRµ校準",
+      "category": "ui_term",
+      "reason": "Enhanced Gen 9 顯示設定：香港介面使用「HDR 校準」而非台式「調校」，保留 µ 微空格"
+    },
+    {
+      "file": "global.gxt2",
+      "hash": "0xAA29A58E",
+      "en": "HDR CALIBRATION",
+      "orig_tw": "HDR 調校",
+      "hk": "HDR 校準",
+      "category": "ui_term",
+      "reason": "Enhanced Gen 9 顯示設定標題：香港介面使用「HDR 校準」而非台式「調校」"
     }
   ]
 }

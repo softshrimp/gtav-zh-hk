@@ -182,6 +182,24 @@
     {"source": "洛聖都警局", "target": "洛聖都警署", "category": "org"},
     {"source": "威索新聞", "target": "威瑟爾新聞", "category": "org"},
     {"source": "威索廣場", "target": "威瑟爾廣場", "category": "org"},
-    {"source": "歐米伽", "target": "歐米茄", "category": "character"}
+    {"source": "歐米伽", "target": "歐米茄", "category": "character"},
+
+    {"source": "菲臘斯產業", "target": "菲臘斯實業", "category": "org"},
+    {"source": "菲利普產業", "target": "菲臘斯實業", "category": "org"},
+    {"source": "高爾夫俱樂部", "target": "高爾夫球會", "category": "place"},
+    {"source": "遊艇俱樂部", "target": "遊艇會", "category": "place"},
+    {"source": "脫衣舞俱樂部", "target": "脫衣舞夜店", "category": "place"},
+    {"source": "俱樂部", "target": "會所", "category": "place"},
+    {"source": "富蘭克林", "target": "法蘭克林", "category": "character"},
+    {"source": "傑克森", "target": "積遜", "category": "character"},
+    {"source": "佛斯特", "target": "福斯特", "category": "character"},
+    {"source": "艾佛瑞", "target": "艾弗里", "category": "character"},
+    {"source": "哈黎思", "target": "哈里斯", "category": "character"},
+    {"source": "辛西亞", "target": "仙蒂亞", "category": "character"},
+    {"source": "布瑞吉爾", "target": "布里吉爾", "category": "character"},
+    {"source": "崔克斯", "target": "特里克斯", "category": "character"},
+    {"source": "朗恩", "target": "朗", "category": "character", "en_anchor": "\\bRon\\b"},
+    {"source": "查德", "target": "查特", "category": "character", "en_anchor": "\\bChad\\b"},
+    {"source": "瑞克", "target": "歷克", "category": "character", "en_anchor": "\\bRick\\b", "exclude_prev": ["艾", "亞"]}
   ]
 }

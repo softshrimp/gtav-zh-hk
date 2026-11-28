@@ -95,9 +95,15 @@ def test_all_oxt_parse_and_compile_roundtrip() -> None:
 
 def main() -> int:
     test_empty_gxt2()
-    test_official_global_gxt2_roundtrip()
-    test_joaat_against_labels()
-    test_all_oxt_parse_and_compile_roundtrip()
+    if LOLLOLONG.is_dir():
+        test_official_global_gxt2_roundtrip()
+        test_joaat_against_labels()
+    else:
+        print(f"SKIP: lollolong-gxt2 upstream absent ({LOLLOLONG})")
+    if CNDUB.is_dir():
+        test_all_oxt_parse_and_compile_roundtrip()
+    else:
+        print(f"SKIP: gtav-cndub upstream absent ({CNDUB})")
     print("ALL PHASE 1 GXT2/OXT TESTS PASSED")
     return 0
 

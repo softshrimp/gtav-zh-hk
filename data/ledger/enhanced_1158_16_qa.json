@@ -1,0 +1,54 @@
+{
+  "files_verified": 1547,
+  "total_entries": 706980,
+  "cjk_checked": 376867,
+  "non_cjk_locked": 330113,
+  "internal_periods_retained": 38712,
+  "newline_period_retained": 3570,
+  "all_passed": true,
+  "gates": {
+    "Gate 1 (GXT2/OXT structure & parity)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 2 (Non-CJK metadata locked)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 3 (Control codes & micro-space conservation)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 4 (Trailing period removed)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 5 (Zero SC/Cantonese/target-TW residue)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 6 (Glyph safety: real MHeiHK-Bold font table)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 7 (Protected words integrity)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    }
+  },
+  "glyph_audit": {
+    "tier_a_official_char_count": 4192,
+    "tier_b_big5_l1_new_chars_count": 0,
+    "tier_b_big5_l1_details": [],
+    "unsafe_outside_tier_a_and_big5_l1_count": 0,
+    "unsafe_details": [],
+    "official_chars_in_orig_dir_count": 4191
+  }
+}

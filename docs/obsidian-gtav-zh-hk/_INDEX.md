@@ -1,28 +1,49 @@
 ---
 date: 2026-11-22
+updated: 2026-11-25
 tags:
   - moc
   - gtav
   - localization
   - zh-hk
   - game-mod
+  - enhanced
 project: gtav-zh-hk
 author: 柔軟的蝦
-version: v0.1.0
-status: offline-verified-awaiting-windows-qa
+version: v0.2.2
+status: enhanced-v2-core3-complete-dlc-phase2-in-progress
 ---
 
-# GTA V 繁體中文（香港書面語）語言包 (`GTAV-zh-HK`) — MOC 與跨機交接
+# GTA V 繁體中文（香港書面語）語言包 (`GTAV-zh-HK`) — MOC 與跨機進度總覽
 
-> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。已於 Mac 端完成可用初版 `v0.1.0` 與全部離線 QA 驗證；接手電腦（Windows）主要負責**實機安裝與遊戲內畫面驗收**，以及因應本機最新遊戲版本或 Enhanced (Gen 9) 檔案結構繼續推進 `v0.2.0`。
+> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.2.0` 基礎封裝並成功首輪啟動 **GTA V Enhanced (Gen 9)**。目前 **v2「零詞表、零豁免、強制 100% 逐句獨立判定（`OK`/`FIX`）」** 已 100% 完成 **Core 3（單機故事模式＋主介面 `138,901` 條／`3,181` 批）** 與 500 句盲測 `pro` 二審、重編 7-Gate QA、重封 `mods\` Core 3 RPF（`1,215` 檔）及重建便攜包，現正續跑 Phase 2 DLC 獨有 `68,733` 條／`1,542` 批。
 
-## 快速資料（2026-11-22 基準）
+## 最新進度（2026-11-25 後段）— v0.2.2 回退越界改動
+
+- **問題**：全庫覆寫曾依英文重譯官方固定譯法（如 Namaste「平安喜樂」被改作「那摩斯戴」等）。
+- **處理**：審核 `71,182` 條覆寫，還原 `58,545` 條越界改動（另 `319` 條因還原後仍有台式用語而保留）；現剩 `16,966` 條覆寫。Namaste 全庫回復「平安喜樂」。
+- **驗證**：七項 Gate 全過；`mods\\` Core 3 回讀 `1,215` 檔零錯誤；原版 RPF SHA-256 不變。便攜包 `dist/GTAV-Enhanced-zhHK-v0.2.2-portable.zip`（`15,101,616` bytes，SHA-256 `ed573f238c29bd5bcb714e99ed84cb16a311516a30db9cbcb9223b998fda9d6d`）。
+- **待辦**：用戶實機複檢；未 `git commit`／`push`。
+
+## 最新進度（2026-11-25）— v0.2.1 實機首輪回饋修正
+
+- **已保存／Ready**：`v0.2.1` 已重新封裝 `mods\\` Core 3 RPF（`verify-rpf`：`1,215` 檔、`scan_errors=0`、`mismatches=0`，原版 RPF SHA-256 不變）及 `dist/GTAV-Enhanced-zhHK-v0.2.1-portable.zip`（`21,360,761` bytes，SHA-256 `41321ea3bbe512e64fc97dc9c86c5d695e6afdd100ad76168e2d5093cad4322e`）。
+- **自動化 QA**：七項 Gate 全過（`1,547` 檔／`706,980` 條）。
+- **字型方塊查證**：自 `font_lib_chinese_pc.gfx` 解析真實字型 `MHeiHK-Bold`（交集 `13,485` 碼位）。輸出唯一缺字為「着」（`6,463` 次），已停用 `著→着` 並還原為「著」；「裏」字形存在，故保留；Gate 6 改以真實字型表核對。
+- **港式書面語**：`您→你`；`媽的／他媽的／去你的／去他的／去你媽／去他媽` 共 `4,012` 條改寫為港式字幕書面語。
+- **譯名**：新增 `法蘭克林`、`積遜`、`福斯特`、`艾弗里`、`哈里斯`、`仙蒂亞`、`布里吉爾`、`特里克斯`、`朗`、`查特`、`歷克`、`會所` 等。
+- **待辦**：用戶重開遊戲複檢（特別留意「裏」是否仍顯示方塊；如有，請指出介面位置）；DLC 獨有逐句審核（餘下批次）暫停；未 `git commit`／`push`。
+
+## 快速資料（2026-11-24 基準）
 
 | 項目 | 內容 |
 | --- | --- |
 | 作者署名 | **柔軟的蝦** |
-| 目前版本 | **`v0.1.0`**（離線 7 項 QA 與雙向測試全部通過；**尚未於 Windows 實機啟動《GTA V》驗收**） |
-| Mac 本機專案路徑 | `/Users/sunnyyylai/Documents/Agy/gtav-zh-hk`（Git `main` commit `a20284d`，目前僅存本機、未推送至 remote） |
+| 目前版本 | **`v0.2.0`**（**v2 Core 3 已完成 `3,181 / 3,181` 批（`138,901 / 138,901 = 100.0%`）**、500 句盲測 `pro` 二審 `77.8%` 通過並套用 `110` 條精修、7-Gate QA 全過及重封 `mods\` Core 3 RPF `1,215` 檔；**Phase 2 DLC 獨有 `68,733` 條／`1,542` 批進行中**，暫未 `git commit` / `push`） |
+| GitHub 私人儲存庫 | `https://github.com/softshrimp/gtav-zh-hk`（`main` 分支） |
+| Windows 本機專案路徑 | `D:\GameLocalization\gtav-zh-hk`（工作區目前保留本機未提交改動，待實機驗收後整理提交） |
+| Windows 目標遊戲 | **Steam `Grand Theft Auto V Enhanced` (`1.0.1158.16`, BuildID `25971420`)**<br>路徑：`C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V Enhanced` |
+| Mac 來源專案（`v0.1.0`） | Git `main` commit `a20284d` |
 | 參考前作與規範 | `softshrimp/Modern-Warfare-HK`、`softshrimp/ac-black-flag-resynced-zh-hk`、`[[GLOSSARY]]` |
 | 上游語料 `lollolong/gxt2` (MIT) | Commit `450292f5a01a94926a32a1a911ef02429a26678b`（新版 `global.gxt2`：繁中 63,383／簡中 63,390／美式英文 63,382 ＋ `labels.txt`） |
 | 上游語料 `Katock-Cricket/GTAV-CNDub-Agent` (MIT) | Commit `f7cc258f273e2400c8e592d67400f4f989cc0fbc`（全套 609 個故事模式 `.oxt`；為 `global` 補回 82 條獨有舊鍵，合計 63,465 條） |
@@ -31,13 +52,72 @@ status: offline-verified-awaiting-windows-qa
 ## 核心本地化硬規則
 
 1. **翻譯基底**：以官方繁體中文 `chinese_rel` 為基底，逐條對照官方美式英文 `american_rel` 與簡體中文 `chinesesimp_rel` 消歧。
-2. **純淨香港書面語**：嚴格統一香港標準繁體正字（`裏／甚麼／計劃／炮／污／身份／盡快`）與港式用詞（`解像度／軟件／硬件／網絡／屏幕／短訊／的士／電單車／客貨車／滅聲器／導彈／激光／疑犯／油站`），設 22 個 `著` 保護複合詞（`著名／著作／顯著／原著／名著／土著／執著／著色` 等）及 `穿著名 → 穿着名`。**嚴禁任何粵語口語字**（`係、唔、嘅、咗、咁、啲、喺、嘢、佢、哋、冇、畀、嚟、睇、諗、搵`）。
+2. **純淨香港書面語**：嚴格統一香港標準繁體正字（`裏／甚麼／計劃／炮／污／身份／盡快`）與港式用詞（`解像度／軟件／硬件／網絡／螢幕／全螢幕／短訊／的士／電單車／客貨車／扶手電梯／滅聲器／導彈／激光／疑犯／油站／顯示記憶體／幀／幀率`），設 22 個 `著` 保護複合詞（`著名／著作／顯著／原著／名著／土著／執著／著色` 等）及 `穿著名 → 穿着名`。**嚴禁任何粵語口語字**（`係、唔、嘅、咗、咁、啲、喺、嘢、佢、哋、冇、畀、嚟、睇、諗、搵`）。
 3. **人名、綽號、地方名與組織香港粵語譯音**：
    - 人物／綽號：`Michael`→米高、`De Santa`→迪聖達、`Trevor`→杜利華、`老崔`→老杜、`Lester`→李斯特、`Brad / 小布`→畢特／阿畢、`Amanda`→阿曼達、`Jimmy`→占美、`Tracey`→翠絲、`LJT`（官方錯寫 `LPµ大大`）→`LJT`、`Jasmine`（依 EN 保留 `茉莉`）vs `Molly`（`莫莉`）。
    - 地方／組織：`Vinewood`→維恩活、`Blaine County`→布連郡、`Vespucci`→韋斯普奇、`Paleto Bay`→帕萊托灣、`Grove St`→格羅夫街、`Rockford Hills`→洛福德山、`Cayo Perico`→佩里科島、`Liberty City`→自由城、`Ballas`→巴拉斯幫、`Merryweather`→梅里韋瑟。
 4. **句段最尾句號規則**：刪除整個句段最尾的 `。`（包括位於結尾引號 `」』）］)"”’` 及尾隨格式標籤 `~s~`、`~n~`、`<br/>` 之前）。**保留**所有句段中間及換行前的 `。`（含 `~n~` 後接下一句的情況），並保留問號、感嘆號、省略號及末尾內容佔位符（如 `~a~結束了。~a~`）。
-5. **技術結構保護**：非 CJK 紀錄（115,860 條純 ASCII／數值／音頻 ID）逐位元組鎖定不變；隔離保護所有 GTA 控制碼（`~...~`、`<...>`）、URL、路徑、`*Handle` 及 Scaleform CJK 微空格 `µ`（`U+00B5`）。
-6. **安全紅線**：**僅限單機故事模式（Story Mode，`mods` 資料夾）**；啟動 GTA Online 前必須移除或停用所有 `.rpf`／`mods`／ASI 模組（避免觸發 BattlEye 反作弊）。**Legacy (Gen 8)** 與 **Enhanced (Gen 9)** 的 `.rpf` 封裝結構互不相容，不可跨代直接套用。
+5. **技術結構保護**：非 CJK 紀錄逐位元組鎖定不變；隔離保護所有 GTA 控制碼（`~...~`、`<...>`）、URL、路徑、`*Handle` 及 Scaleform CJK 微空格 `µ`（`U+00B5`）。
+6. **安全紅線**：**僅限單機故事模式（Story Mode，`mods\` 資料夾）**；啟動前確認 `args.txt` 含有 `-nobattleye -noBE`；啟動 GTA Online 前必須移除或停用所有 `.rpf`／`mods\`／ASI 模組（避免觸發 BattlEye 反作弊）。**Legacy (Gen 8)** 與 **Enhanced (Gen 9)** 的 `.rpf` 封裝結構互不相容，不可跨代直接套用；發布包與 Git 儲存庫嚴禁夾帶任何原版 `.rpf`、提取 `.gxt2` 或第三方 `.asi`/`.dll`。
+
+## `v0.2.0`（GTA V Enhanced Gen 9 `1.0.1158.16`）已完成進度與實測證據
+
+### 1. 本機 Enhanced 語料掃描與無損提取
+- 以自建 `CodeWalker.Core` CLI 工具（`CwRpfCli`，啟用 `IsGen9 = true` 並自本機 `GTA5_Enhanced.exe` 記憶體擴展金鑰）掃描全遊戲 `125` 個頂層 `.rpf`（排除 `mods\` 與 `x64\audio\sfx\`），**`ScanErrorCount = 0`**（[data/ledger/enhanced_1158_16_inventory.json](D:/GameLocalization/gtav-zh-hk/data/ledger/enhanced_1158_16_inventory.json)）。
+- 提取全遊戲 **`53` 個 `chinese` 容器、共 `1,547` 個 `.gxt2` 檔案（`706,980` 條紀錄）**，同時完整提取對應 **`53` 個 `american` 英文容器（`1,548` 檔）**供英文錨點規則對照，無任何遺漏鍵值。
+
+### 2. 工具鏈、`v0.2.0` 規則升級與全庫 `207,638` 條逐條精修
+- **`tools/localize.py`**：新增 `--input-dir` / `--en-dir` / `--output-dir` / `--ledger-out` 遞迴批次 `.gxt2`/`.oxt` 模式與 `chinese → american` 自動對照映射；將 `overrides_manual.json` 升級為多變體清單（`dict[tuple[str, int], list]`），並串接 `particle_rules.json` 及全庫 SHA-256 精修表 `overrides_full_corpus.json`。
+- **`tools/verify.py`**：新增遞迴目錄核對模式與動態官方字庫 Tier A 聯集稽核（納入本機 Enhanced 原生字元），於 Gate 5 納入 `咁/乜` 與 `怪咖/機歪/胡扯/鬼扯/瞎扯/扯淡` 檢測及 `扶手電梯` 排除守衛。
+- **`config/particle_rules.json`（新增）**：於隔離說話標籤與微空格後系統性清理台式語氣助詞與感嘆詞（`耶/喔/咧/唷/囉/哩/欸/吼/齁/哎唷/唉唷/嘎/掰`），同時嚴格保護 `耶！/噢耶/西門．耶塔利安/耶穌/梅耶思/咧嘴/囉唆/哈囉/嘍囉/幾哩路/~1~µ哩/怒吼` 等合法字詞。
+- **`config/glossary_terms.json`（Enhanced 擴充＋全庫清理）**：新增 `影格率→幀率`、`影格數→幀數`、`影格→幀`、`視訊記憶體→顯示記憶體`、`請造訪→請瀏覽`、`摩托騎士→電單車騎士`、`哭么→見鬼`；全面統一 `全屏幕→全螢幕`／`屏幕→螢幕`；補強百餘項台式俚語／用詞清理（`怪咖→怪人`、`機機歪歪→囉囉唆唆`、`機歪天堂→暗面天堂`、`胡扯→胡說`、`鬼扯→廢話`、`電扶梯→扶手電梯`、`係屬→屬於`、`好象→好像`）與語境防誤傷守衛（`鐵軌` 排除 `地鐵軌道`、`電梯` 排除 `扶手電梯`、`我靠/我操/把到/水啦/還滿/有夠/白目/娘炮/哈拉/沒品/跟本`）。
+- **`config/overrides_manual.json`（+6 條）**：補齊 `x64b` 變體 `global.gxt2` `0x00F129C3`（無顏色標籤版本），並重整 5 條 Gen 9 次世代顯示／光追／縮放與 HDR 設定文案（`0x086F7743`、`0x272E3692`、`0xE9645CFE`、`0x34117672`、`0xAA29A58E`，統一 `全螢幕`／`螢幕`），嚴格保留全數 `µ` 微空格。
+- **`config/overrides_full_corpus.json`（全庫 100% 逐條精修）**：由全庫自底向上掃描 `295,892` 組詞組及 `590` 類語氣停頓後，將去重後全部 **`207,638` 條唯一中文字串（`244 / 244` 區塊）100% 逐條讀審**並經複檢腳本清至 **`flagged=0`**，產出 **`8,508`** 條無原版文本之 SHA-256 精修覆寫（實機全庫命中 `13,911` 條次）。
+
+### 2.5 v2「零詞表、100% 逐句獨立判定」全面覆檢（進行中）
+- **改造原因**：v1 全庫工作流採 `450` 句大批量稀疏輸出（僅回傳約 `4.1%` 改動）且提示詞夾帶例詞與豁免清單，導致對白與 UI 仍有不少漏網台式表達（如 `謝啦`、`電話中`、`掛電話`、`逮到`、`條子`、`懸吊系統`）。
+- **新管線設計（`work/enhanced_1158_16/per_line_qa/`）**：
+  - `prepare_batches.py`：將 `207,634` 條唯一 CJK 字串按語境切為 `≤ 45` 句／`≤ 4,500` 字元小批次（Core 3 `138,901` 條 → `3,181` 批；DLC 獨有 `68,733` 條 → `1,542` 批）；已備份 v1 覆寫至 `v1_overrides_backup.json`。
+  - `run_per_line_review.py`：**零預設詞表、零豁免限制**，強制每批每一句都必須輸出獨立 `OK`／`FIX` 判定（缺漏即重試），後置僅做香港正字／`著→着` 與技術標籤／`µ`／Tier A 字庫驗證（並附單條自動微修與 `429` Quota 快速熔斷）。
+  - **20 批盲測先導實證**：`894 / 894` 句 `100.0%` 覆蓋、`0` 失敗，`core3_global` 檢出率 `37.8%`、`core3_dialogue` 檢出率 `67.3%`，盲測 100% 檢出前述漏網詞句及多處 Rockstar 原文誤譯。
+  - **Core 3 最新進度（`3,181 / 3,181` 批、`138,901 / 138,901 = 100.0%` 完成）**：
+    - `core3_global`（`b_0001..b_1304`）：**`1,304 / 1,304`（100% 完成）**
+    - `core3_dialogue`（`b_1305..b_2209`）：**`905 / 905`（100% 完成）**
+    - `core3_other`（`b_2210..b_3181`）：**`972 / 972`（100% 完成）**
+    - Core 3 統計：`ok=69,566`、`fix=69,294`、`repaired=724`、`fallback=41`；合併 `core3=70,758 + dlc_v1=3,113 = 73,871` 條至 `config/overrides_full_corpus.json`。
+    - 500 句盲測 `pro` 二審（`20/20` 批）：`ok=389, fix=111`（**`77.8%`** 通過率），通過技術校驗後額外套用 **`110`** 條精修（`1` 條因 `tilde_tag_mismatch` 安全退回）。
+  - **Phase 2 進行中**：DLC 獨有 `68,733` 條（`1,542` 批）正由協調員分片執行中。
+
+### 3. 全量 7 項自動化 QA 驗證結果（`1,547` 檔／`706,980` 條，v2 Core 3 ＋ DLC v1）
+- 數據來源：`data/ledger/enhanced_1158_16_localize_stats.json` 與 `data/ledger/enhanced_1158_16_qa.json`：
+  - **條目分布**：CJK **`376,867`** 條（去重 `207,638` 條）、非 CJK 元數據原樣鎖定 **`330,113`** 條。
+  - **改寫統計**：實際異動 **`235,701`** 條（內容改寫 `173,937`、僅標點調整 `61,764`、無需更動 `471,279`）。
+  - **規則命中**：`full_corpus_override=139,676`、`trailing_period_removed=79,532`（保留 `39,450` 條句中句號，含 `3,571` 條換行前句號）、`orthography=13,764`、`terms=11,249`、`names=10,990`、`particles=2,952`、`manual_override=88`、**`override_mismatches=0`**。
+  - **QA Gate 1–7**：全數 **`[PASS]`（全部 `error_count = 0`）**；全數 localized `.gxt2` 抽查 `屏幕=0`、`怪咖=0`、`機機歪歪=0`、`胡扯=0`、`到有剩=0`、`係屬=0`、`電扶梯=0`、`地路軌道=0`。
+  - **字庫安全稽核**：Enhanced 原生官方字元共 **`4,191` 字**（與 `v0.1.0` 聯集 `4,192` 字）；本版 **`Tier B（Big5 一級字）新增引入數 = 0`**、**`unsafe` 字元 = `0`**；重點字 **「掣」、「茨」、「幀」皆已在 Enhanced 原生 Tier A 字庫中**。
+- 單元測試 `tests/test_gxt2.py` 與 `tests/test_pipeline.py`（含 `全螢幕` 統一、衝突防呆、語氣詞保護、俚語守衛及 `overrides_full_corpus.json` SHA-256 覆寫斷言）全部執行通過。
+
+### 4. `mods\` Core 3 RPF 封裝、還原防護與發布成品
+- **Core 3 RPF 實體封裝與回讀**：
+  - 已封裝至遊戲 `mods\` 資料夾：`mods\update\update2.rpf`（`610` 檔）、`mods\update\update.rpf`（`1` 檔）、`mods\x64b.rpf`（`604` 檔），合計 **`1,215` 個核心 `.gxt2` 檔**。
+  - `CwRpfCli verify-rpf` 回讀校驗結果：**`checked 1215 file(s), scan_errors=0, mismatches=0`**。
+  - **原版三檔封裝前後 SHA-256 100% 一致**：
+    - `update\update2.rpf`（`656,195,584` bytes）：`5B6AAD29F659C82F7E2D821A4B82AB267274DC08A8E01CAB50FD4A6860DA2E63`
+    - `update\update.rpf`（`3,122,239,488` bytes）：`C3A68386A7D067772D6D6038AC505040E7280640205B230FDC1F829567CEC913`
+    - `x64b.rpf`（`205,651,968` bytes）：`D41040213EC06C7314A9EFE7F1010FC00547137502C20C4CF8FC08633DED27CD`
+- **存檔備份與一鍵還原**：
+  - 故事模式存檔 `4A7E2845`（`10` 檔）已備份至 `D:\GameLocalization\gtav-zh-hk\work\save_backup_20261122\4A7E2845`。
+  - 遊戲目錄已配置既有 `xinput1_4.dll`、`args.txt`（`-nobattleye -noBE`）、`RageOpenV_MoreLogs\RageOpenV.asi`（`134,144` bytes，SHA-256 `679ABF3E96E04B2066474F8758151BD3CDFF16C654120AD8606889DAFA37C872`）及正確 `[config]` + `[log]` 格式之 `RageOpenV.ini`。
+  - 一鍵安全還原腳本：`tools/uninstall_enhanced_mods.ps1`（只刪除 `RageOpenV.asi`、`RageOpenV.ini`、`RageOpenV.log` 與 `mods\`，絕不觸及原版檔案與其他既有模組）。
+- **無侵權便攜壓縮包（`tools/build_enhanced_pack.py`）**：
+  - `dist/GTAV-Enhanced-zhHK-v0.2.0-portable.zip`（`21,203,347` bytes、`1,568` 條目、含全量 `1,547` 個 `.gxt2`、去敏 `manifest_enhanced_1158_16.json`、完整設定〔含 `particle_rules.json` 及 `overrides_full_corpus.json`〕與工具文件；`0` 個 `.rpf`/`.asi`/`.dll`/`.exe`；`testzip=OK`）。
+  - `dist/SHA256SUMS-enhanced-v0.2.0.txt`：`7c5e045369d9849529aaf8692097709a96b4e297e5990fc7d939d76f40886fcc`。
+
+### 5. 實機啟動與 `RageOpenV.log` Hook 實證
+- 用戶已成功於 Windows 啟動 `GTA5_Enhanced.exe`（`1.0.1158.16`），遊戲主目錄生成的 `RageOpenV.log`（`282,851` bytes）已實證：
+  - `[06:49:58.842][info] RageOpenV Inited!`
+  - 成功將 `/x64b.rpf`、`/update/update2.rpf`、`/update/update.rpf` 重導至 `/mods/...` 並以無加密 `OPEN` 標頭解析（`not encrypted RPF found`）。
+  - 遊戲成功載入修改後的 `/update2:/x64/data/lang/chinese_rel.rpf` 及 `/update:/x64/patch/data/lang/chinese_rel.rpf`。
 
 ## `v0.1.0` 已完成結構與驗證數據
 
@@ -55,7 +135,7 @@ status: offline-verified-awaiting-windows-qa
   - `tools/verify.py` Gate 1–7 全部 `[PASS]`；`tests/test_gxt2.py` 與 `tests/test_pipeline.py` 全部通過。
   - 字庫安全審計（`data/ledger/glyph_audit.json`）：官方原生 `Tier A` 共有 **3,902 字**，本版僅引入 **2 個** Big5 一級常用字——**`茨`**（`U+8328`，22 次，用於舒爾茨／科茨中心）與 **`掣`**（`U+63A3`，29 次，用於手掣），0 個生僻字。
 
-## 已踩過的關鍵坑與處理方案（交接避坑清單）
+## 已踩過的關鍵坑與處理方案（交接與維護避坑清單）
 
 1. **`git sparse-checkout` 混合檔案與目錄**：新版 Git 預設 `--cone` 會拒絕 `labels.txt`、`LICENSE` 等單檔路徑，須改用 `--no-cone` 並以 `/path/` 錨定。
 2. **空白與含空格鍵名 `.oxt`**：`afterm.oxt`、`tmsg.oxt` 等 0 條目檔案僅得 `Version 2 30` 而沒有 `{}`；部分鍵名含空格（如 `BR BLACK_STEEL`），`read_oxt` 不可只用 `[^\s=]+`。
@@ -65,32 +145,18 @@ status: offline-verified-awaiting-windows-qa
 6. **`~a~` 並非尾隨格式標籤**：`~a~結束了。~a~。` 第一個 `。` 屬於句段中間句末而非整段結尾，只有 `~s~`、`~n~`、`~HUD_COLOUR_*~`、`<br/>` 等純格式／顏色標籤才列入 `trailing_tag_pattern`。
 7. **字庫「厘米」改用「釐米」**：`厘`（`U+5398`）屬 Big5-L2，而 `釐` 本身已存在於官方 `Tier A` 原檔內，改用 `釐米` 即可零風險通過字庫檢查。
 8. **`控制器 → 手掣` 誤傷遊戲世界物件**：GTA 內含 `魚雷控制器`（Torpedo ECU）、`警報控制器`（alarm console）、`號誌控制器`（signal box）、`右/左碼頭控制器`（Docks Control）、`控制器實驗室`（Keypad Biolab）。已在 `glossary_terms.json` 加設英文錨點 `\b(gamepad|controllers?|vibrat\w*)\b` 及前後複合詞保護（保留該 17 條為「控制器」，僅 26 條／29 處遊戲手掣轉「手掣」），並由 `verify.py` Gate 5／7 雙向監控。
+9. **Gen 9 `CodeWalker.Core` 非遞迴 `Defragment` 限制**：`GTA5Keys.LoadFromPath(..., gen9: true)` 只會填充 `PC_NG_DECRYPT_TABLES` 而不會產生 `PC_NG_ENCRYPT_TABLES`。封裝 `mods\` 時只可對已透過 `EnsureValidEncryption(..., recursive: false)` 轉為 `OPEN` 的目標 `chinese_rel.rpf` 與所屬頂層封包各別執行 `Defragment(..., recursive: false)`；若傳入 `recursive: true`，將觸及未改動的 `NG` 加密子封包（如他國語系或 DLC `NG` 子檔）並引發 `GTACrypto.EncryptNG` 例外崩潰。
+10. **`global.gxt2` 同鍵在不同 RPF 出現基準原文差異**：`x64b.rpf` 內的 `global.gxt2` `0x00F129C3` 缺乏 `~HUD_COLOUR_SOCIAL_CLUB~` 與 `/tw~s~` 標籤，與 `update2.rpf` 版本不同；`overrides_manual.json` 必須以 `(file, hash)` 列表形式並存多個 `orig_tw` 變體，避免單鍵字典後蓋前導致誤報失配。
+11. **`RageOpenV.ini` 缺少 `[log]` 區段導致開機 `0xe06d7363` 閃退**：上游 `Chiheb-Bacha/RageOpenV` 的 `inicpp` 嚴格規定 `[config]`（僅 `console`）與 `[log]`（`info`、`mods`、`rpf`、`device`）必須分開區段且全為小寫布林值；若缺少 `[log]` 或對應鍵名，`config::get_log("info")` 會對空字串執行 `.as<bool>()` 並拋出 `std::invalid_argument("field is not a bool")`，令遊戲在建立視窗前即以 `0xe06d7363` 結束。
+12. **詞彙字串局部誤撞與邊界正則守衛**：`鐵軌→路軌` 曾誤把 `地鐵軌道` 轉成 `地路軌道`（需 `exclude_next: ["道"]`），而 `電扶梯→扶手電梯` 須於 `電梯→升降機` 加設 `exclude_prev: ["扶手", "手扶"]` 並在 `verify.py` 排除 `扶手電梯` 免誤判；同時正則檢測 `點解` 會跨詞誤傷 `快點解決`（需 `點解(?!決)`）。
 
-## 另一部電腦（Windows）接手步驟
+## 當前實機複檢與下一步（Pending Live Re-QA）
 
-### 情境 A：先從 Mac 把專案傳過去（推薦）
-1. 在 Mac 將 `/Users/sunnyyylai/Documents/Agy/gtav-zh-hk` 推送至 GitHub（建議連 `dist/GTAV-zhHK-v0.1.0.oiv` 與 `GTAV-zhHK-v0.1.0-portable.zip` 另存或放 Release），或直接整個資料夾傳到 Windows。
-2. 檢查 Windows 電腦安裝的《GTA V》版本：
-   - **Legacy (Gen 8)**：先確認遊戲語言封裝是否有比 2024 年更新的鍵值；如完全對口，可直接以 OpenIV（Edit Mode + `mods` 資料夾）安裝 `.oiv`；如有新 DLC 字串，先以 CodeWalker / OpenIV 提取本機最新 `chinese_rel.rpf` 與 `american_rel.rpf` 內的 `.gxt2`，再跑 `tools/extract_from_game.ps1`。
-   - **Enhanced (Gen 9)**：切勿安裝 Legacy `.oiv` 或跨代覆蓋 `.rpf`；務必先用支援 Enhanced 的 CodeWalker / OpenRPF 從本機遊戲提取最新 `.gxt2`，透過 `tools/extract_from_game.ps1` 產出香港書面語 `.gxt2` 後再 Raw Import 回 `mods`。
-3. 啟動**單機故事模式**（**切勿進 GTA Online**）進行實機驗收：
-   - 重點檢查設定選單中的 **`掣`**（「手掣」）與任務「科茨中心」中的 **`茨`**，確認原生字型無缺字方塊。
-   - 核對序幕、地圖地標（維恩活／布連郡）、載具商店（的士／電單車）、短訊電郵，收集實機截圖與 UI 長度截斷反饋，作為 `v0.2.0` 微調依據。
-
-### 情境 B：若直接從零於另一部電腦開工／重製
-直接依本筆記的「上游語料＋核心規則＋避坑清單」，從本機 GTA V 提取最新 `chinese_rel.rpf` + `american_rel.rpf` 並對齊上述規則即可開工。
-
-## 給另一部電腦的第一段提示詞
-
-```text
-我們要繼續推進「GTA V 繁體中文（香港書面語）語言包 (`zh-Hant-HK`)」，作者署名「柔軟的蝦」。之前已經在另一部 Mac 完成可用初版 `v0.1.0`（離線 609 檔 / 264,065 條紀錄、7 項 QA 檢查、雙向 GXT2/OXT 測試全部通過，並已寫入 Obsidian 筆記 `GTAV-zh-HK/_INDEX.md`）。
-
-在開始任何修改或安裝前，請先做以下三件事並向我匯報：
-1. 確認本機目前是否有現成的 `gtav-zh-hk` 專案資料夾／Git repo，或是需要先從 Mac／GitHub 複製過來；同時檢視目前 Windows 上已安裝的 GTA V 版本（Legacy Gen 8 還是 Enhanced Gen 9、遊戲路徑、是否有 OpenIV / CodeWalker / OpenRPF / `mods` 資料夾）。
-2. 先讀取 Obsidian 內的 `GTAV-zh-HK/_INDEX.md`（如同時對照專案內的 `README.md`、`COMPATIBILITY.md`、`VALIDATION.md`），確認以下硬規範：
-   - 嚴格採用繁體中文香港書面語，禁用廣東話口語字（係、唔、嘅、咗、咁、啲、喺、嘢、佢、哋、冇、畀、嚟、睇、諗、搵）。
-   - 所有人名、綽號、地方名、街名與組織轉為香港粵語譯音（如 Michael→米高、Trevor→杜利華、Vinewood→維恩活、Blaine County→布連郡、LJT 保留而不作 LP大大）。
-   - 刪除每個句段最尾的 `。`（含引號與 `~s~`/`~n~` 等尾隨格式標籤前），保留句段中間及換行前的 `。`，並保持非 CJK 紀錄、GTA 控制碼與微空格 `µ` 守恆。
-   - 僅限單機故事模式 `mods` 資料夾測試，絕對不可在模組啟用時進入 GTA Online（BattlEye）。
-3. 針對本機 GTA V 版本列出最安全的安裝與測試路線：若本機遊戲 `.rpf` 比 `v0.1.0` 基準有更新鍵值，優先從本機提取 `chinese_rel.rpf` 與 `american_rel.rpf` 透過 `tools/extract_from_game.ps1`／`tools/localize.py` 無損套用規則重編；完成後在單機故事模式實機重點驗收 Big5 一級字「掣」（手掣）與「茨」（舒爾茨／科茨中心）字型顯示、設定選單、序幕與地圖地名，並準備 `v0.2.0` 的校對與修正清單。
-```
+1. **新版故事模式畫面與對白複檢（第二輪 Live Re-QA）**：
+   - **設定選單**：核對已統一為 **`全螢幕`**／`螢幕`（不再見 `全屏幕`）、`解像度`、`幀率`、`幀生成`、`顯示記憶體`、`HDR 校準`、`手掣`（「**掣**」字型正常無方框）。
+   - **對白與字幕質感**：抽檢劇情對白、手機短訊及網頁文案，確認台式俚語／語氣詞（如 `怪咖`、`機機歪歪`、`胡扯`、`耶/喔/咧/唷/囉/哩/欸/吼` 等）已大幅清理為自然香港書面語，句段最尾無多餘 `。`、句中及換行前保留 `。`，且無粵語口語字或異常控制碼／UI 截斷。
+   - **地圖、序幕與人名**：核對 `米高`、`杜利華`、`維恩活`、`布連郡`、`科茨中心`（「**茨**」字型與譯名無誤）。
+2. **微調與版本交付**：
+   - 收集實機畫面截圖與需微調條目，更新至 `config/overrides_manual.json`／`config/glossary_terms.json` 並視需要重編 `mods\`。
+   - 若實機驗收完成且測試穩定，建議將 `RageOpenV.ini` 的日誌關回預設或替換為標準版 `RageOpenV.asi` 以免產生大型日誌。
+   - 待確認最終版本後，於 `D:\GameLocalization\gtav-zh-hk` 執行 `git add`、`git commit` 與 `git push origin main`，視需要發布 Release 並附帶 `dist/GTAV-Enhanced-zhHK-v0.2.0-portable.zip` 及 `SHA256SUMS-enhanced-v0.2.0.txt`。

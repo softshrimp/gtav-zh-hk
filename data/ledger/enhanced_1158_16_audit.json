@@ -1,0 +1,3821 @@
+{
+  "summary": {
+    "chinese_containers": 53,
+    "chinese_gxt2_files": 1547,
+    "missing_en_counterparts": [],
+    "american_only_files": [
+      "x64w__dlcpacks_mplts_dlc_rpf_x64_data_lang_americandlc/fmltsau.gxt2"
+    ],
+    "total_entries": 706980,
+    "cjk_entries": 376867,
+    "non_cjk_entries": 330113,
+    "changed_entries": 182601,
+    "changed_content": 58412,
+    "changed_punct_only": 124189,
+    "rule_applications": {
+      "trailing_period_removed": 157635,
+      "names": 21124,
+      "orthography": 32012,
+      "terms": 15587,
+      "manual_override": 82,
+      "override_mismatch_skipped": 1
+    },
+    "enhanced_official_unique_chars": 4191,
+    "chars_in_enhanced_not_in_v01_tier_a": [
+      "\t",
+      "|",
+      "³",
+      "Í",
+      "Ñ",
+      "Ó",
+      "Ö",
+      "×",
+      "í",
+      "ó",
+      "ú",
+      "─",
+      "么",
+      "亙",
+      "亢",
+      "佇",
+      "佞",
+      "侃",
+      "侄",
+      "侘",
+      "倔",
+      "倘",
+      "倜",
+      "倩",
+      "倪",
+      "僮",
+      "儆",
+      "儉",
+      "儻",
+      "冽",
+      "凳",
+      "剮",
+      "剿",
+      "劉",
+      "勺",
+      "匈",
+      "卉",
+      "卹",
+      "厘",
+      "厝",
+      "叟",
+      "呿",
+      "咘",
+      "哏",
+      "嗅",
+      "嗤",
+      "噘",
+      "噠",
+      "噤",
+      "嚏",
+      "圳",
+      "坍",
+      "堊",
+      "壅",
+      "夯",
+      "夸",
+      "媛",
+      "媞",
+      "媲",
+      "嫵",
+      "孿",
+      "宋",
+      "尻",
+      "岐",
+      "峋",
+      "峙",
+      "峨",
+      "崁",
+      "嶙",
+      "巍",
+      "帚",
+      "幀",
+      "弭",
+      "御",
+      "忖",
+      "忪",
+      "悖",
+      "悸",
+      "愣",
+      "憧",
+      "憬",
+      "戽",
+      "戾",
+      "抒",
+      "拂",
+      "拽",
+      "捩",
+      "掣",
+      "搆",
+      "搐",
+      "摀",
+      "擻",
+      "攘",
+      "斐",
+      "旭",
+      "杉",
+      "杏",
+      "杞",
+      "柑",
+      "柚",
+      "桎",
+      "梁",
+      "梏",
+      "梢",
+      "梧",
+      "梵",
+      "棱",
+      "椽",
+      "榷",
+      "樞",
+      "橇",
+      "檀",
+      "櫛",
+      "欽",
+      "殄",
+      "殞",
+      "殯",
+      "毽",
+      "沌",
+      "沸",
+      "涓",
+      "淖",
+      "渝",
+      "渲",
+      "滄",
+      "滓",
+      "漾",
+      "潦",
+      "潸",
+      "瀝",
+      "烯",
+      "烴",
+      "煦",
+      "熙",
+      "熠",
+      "熾",
+      "猙",
+      "猝",
+      "獐",
+      "獠",
+      "獰",
+      "獾",
+      "琥",
+      "琺",
+      "瑯",
+      "璀",
+      "璞",
+      "璨",
+      "瓢",
+      "瓣",
+      "甥",
+      "甭",
+      "疆",
+      "疇",
+      "痰",
+      "眶",
+      "眷",
+      "睏",
+      "睽",
+      "瞌",
+      "瞥",
+      "瞳",
+      "矣",
+      "矽",
+      "磋",
+      "礡",
+      "窿",
+      "箋",
+      "篡",
+      "簷",
+      "粼",
+      "紈",
+      "紉",
+      "綢",
+      "綵",
+      "綻",
+      "緋",
+      "縟",
+      "繚",
+      "繹",
+      "罔",
+      "翡",
+      "翩",
+      "耿",
+      "聵",
+      "胚",
+      "膺",
+      "臼",
+      "舅",
+      "芮",
+      "茨",
+      "荼",
+      "莨",
+      "菅",
+      "菪",
+      "蔑",
+      "蔗",
+      "蔚",
+      "蕁",
+      "薇",
+      "虔",
+      "虞",
+      "蚣",
+      "蛟",
+      "蛤",
+      "蜈",
+      "蜒",
+      "蜿",
+      "螳",
+      "蟹",
+      "袱",
+      "褒",
+      "覦",
+      "覬",
+      "覷",
+      "詼",
+      "誨",
+      "諉",
+      "諛",
+      "諦",
+      "諺",
+      "謐",
+      "謾",
+      "豈",
+      "豌",
+      "貍",
+      "賁",
+      "贗",
+      "趙",
+      "跚",
+      "踰",
+      "蹊",
+      "蹚",
+      "蹣",
+      "蹩",
+      "蹭",
+      "躇",
+      "躊",
+      "躋",
+      "躡",
+      "輊",
+      "辰",
+      "迄",
+      "迸",
+      "迺",
+      "遐",
+      "遑",
+      "邱",
+      "邸",
+      "酵",
+      "醯",
+      "釦",
+      "鈷",
+      "鈸",
+      "鈽",
+      "銨",
+      "銹",
+      "鋃",
+      "錘",
+      "鏤",
+      "鐮",
+      "闌",
+      "陀",
+      "隘",
+      "隼",
+      "雹",
+      "霖",
+      "颳",
+      "颶",
+      "飴",
+      "饞",
+      "馥",
+      "馨",
+      "駿",
+      "鬣",
+      "鯛",
+      "鯡",
+      "鰻",
+      "鱒",
+      "鱘",
+      "鳩",
+      "鳶",
+      "鵲",
+      "鷲",
+      "麂",
+      "麾",
+      "黠",
+      "齁",
+      "齦",
+      "﻿"
+    ],
+    "che_in_orig_entries": 2,
+    "ci_in_orig_entries": 4,
+    "che_in_loc_entries": 42,
+    "ci_in_loc_entries": 328
+  },
+  "qa_gates": {
+    "Gate 1 (GXT2/OXT structure & parity)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 2 (Non-CJK metadata locked)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 3 (Control codes & micro-space conservation)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 4 (Trailing period removed)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 5 (Zero SC/Cantonese/target-TW residue)": {
+      "passed": false,
+      "error_count": 2,
+      "sample_errors": [
+        "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2 0x4A77B254: SC residue ['么'] in '~z~哭么！更多人來了！'",
+        "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2 0x73E07098: SC residue ['么'] in '~z~哭么，是維戈斯幫的，'"
+      ]
+    },
+    "Gate 6 (Glyph safety Tier A U Big5-L1)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    },
+    "Gate 7 (Protected words integrity)": {
+      "passed": true,
+      "error_count": 0,
+      "sample_errors": []
+    }
+  },
+  "override_mismatches": [
+    {
+      "file": "global.gxt2",
+      "override_file": "global.gxt2",
+      "hash": "0x00F129C3",
+      "expected_orig_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~。",
+      "actual_orig_tw": "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，請訪問µwww.rockstargames.com/support。",
+      "proposed_hk": "「轉移角色」選項目前無法使用，請稍後重試。如需了解定期維修及已知問題的詳情，請瀏覽µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~",
+      "en": "The Character Transfer option is unavailable right now, please try again later.  For information about scheduled maintenance and known issues, please go to www.rockstargames.com/support.",
+      "category": "typo_and_term"
+    }
+  ],
+  "sc_residue_samples": [
+    {
+      "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2",
+      "hash": "0x4A77B254",
+      "chars": "么",
+      "en": "~z~Shit! More here!",
+      "orig_tw": "~z~哭么！更多人來了！",
+      "hk": "~z~哭么！更多人來了！"
+    },
+    {
+      "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2",
+      "hash": "0x73E07098",
+      "chars": "么",
+      "en": "~z~Oh shit, it's the Vagos,",
+      "orig_tw": "~z~哭么，是維戈斯幫的，",
+      "hk": "~z~哭么，是維戈斯幫的，"
+    }
+  ],
+  "tw_candidate_counts": {
+    "喔": 3802,
+    "設定": 2716,
+    "靠": 2053,
+    "系統": 1132,
+    "吧。": 974,
+    "囉": 959,
+    "幫你": 828,
+    "儲存": 749,
+    "幹嘛": 713,
+    "阿浩": 620,
+    "預設": 615,
+    "啟用": 601,
+    "調整": 596,
+    "咧": 567,
+    "更新": 557,
+    "開啟": 502,
+    "檔案": 460,
+    "效能": 449,
+    "支援": 447,
+    "關閉": 407,
+    "資訊": 379,
+    "登入": 341,
+    "停用": 335,
+    "上傳": 328,
+    "啥": 324,
+    "下載": 299,
+    "連線": 256,
+    "載入": 224,
+    "垃圾車": 130,
+    "版本": 114,
+    "延遲": 84,
+    "呢。": 79,
+    "嗎。": 64,
+    "滑鼠": 64,
+    "摩托": 53,
+    "主機": 53,
+    "陰影": 47,
+    "震動": 41,
+    "按鍵": 37,
+    "登出": 37,
+    "相容": 36,
+    "控制器": 32,
+    "驗證": 31,
+    "視窗": 30,
+    "光線追蹤": 30,
+    "模糊": 23,
+    "反射": 19,
+    "材質": 17,
+    "資料夾": 11,
+    "搖桿": 6,
+    "畫質": 6,
+    "環境光遮蔽": 6,
+    "著色": 4,
+    "顯示卡": 4,
+    "垂直同步": 3,
+    "影格": 2,
+    "著色器": 2,
+    "哭么": 2,
+    "銳化": 1
+  },
+  "tw_candidate_samples": {
+    "喔": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x03A6957F",
+        "en": "~z~Or, how about we meet halfway, and I spend some of the green on women for us - me and you - we could share one, man.",
+        "orig_tw": "~z~或者，我們可以各退一步，我用那些白花花的鈔票叫兩個小姐來服侍我們......我們也可以玩三µPµ喔，老兄。",
+        "hk": "~z~或者，我們可以各退一步，我用那些白花花的鈔票叫兩個小姐來服侍我們......我們也可以玩三µPµ喔，老兄"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x0CECEF64",
+        "en": "~z~Agent Haines said the timings were tight.",
+        "orig_tw": "~z~海因斯探員說時間很緊迫喔。",
+        "hk": "~z~海恩斯探員說時間很緊迫喔"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x17BBFCAA",
+        "en": "~z~Yo! Leave us be, man!",
+        "orig_tw": "~z~喔！不要煩我們！",
+        "hk": "~z~喔！不要煩我們！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x3F8EBC8B",
+        "en": "~z~Hey, Taliana, right? Great move bringing an ambulance.",
+        "orig_tw": "~z~嗨，你是塔麗娜對吧？能弄到一台救護車，很厲害喔。",
+        "hk": "~z~嗨，你是塔莉安娜對吧？能弄到一台救護車，很厲害喔"
+      }
+    ],
+    "設定": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm3.gxt2",
+        "hash": "0xC69B486E",
+        "en": "~s~You can adjust the camera view of the vehicle by pressing ~INPUT_NEXT_CAMERA~ when driving. You can also adjust the vehicle camera height in the settings menu in the frontend.~s",
+        "orig_tw": "~s~在駕駛載具時，您可以按µ~INPUT_NEXT_CAMERA~µ調整載具內的視角。您也能在設定選單中調整載具的視角高度。~s~",
+        "hk": "~s~在駕駛載具時，您可以按µ~INPUT_NEXT_CAMERA~µ調整載具內的視角。您也能在設定選單中調整載具的視角高度~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/armsaud.gxt2",
+        "hash": "0x2F21B729",
+        "en": "~z~Just a reminder about the set-up, man. Plane's rigged with a multiple release mechanism.",
+        "orig_tw": "~z~提醒一下關於設定的事，老兄。飛機配備了多重空投機制。",
+        "hk": "~z~提醒一下關於設定的事，老兄。飛機配備了多重空投機制"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/credit.gxt2",
+        "hash": "0xA8BEAB6B",
+        "en": "source, and configuration files.",
+        "orig_tw": "文件原始碼和設定檔。",
+        "hk": "文件原始碼和設定檔"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/d2aaud.gxt2",
+        "hash": "0xD66E4616",
+        "en": "~z~First bomb is planted and armed. I'm moving up to the next position.",
+        "orig_tw": "~z~第一個炸彈安裝並設定好了，我要前往下一個位置。",
+        "hk": "~z~第一個炸彈安裝並設定好了，我要前往下一個位置"
+      }
+    ],
+    "靠": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x0459FE31",
+        "en": "~z~Shit.",
+        "orig_tw": "~z~我靠。",
+        "hk": "~z~我靠"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x2C2AB78A",
+        "en": "~z~Get closer, asshole! Come on.",
+        "orig_tw": "~z~再靠近點啊，王八蛋！來啊。",
+        "hk": "~z~再靠近點啊，混蛋！來啊"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x39A702FB",
+        "en": "~z~Ah crap... where's our driver?",
+        "orig_tw": "~z~啊靠...我們的車手呢？",
+        "hk": "~z~啊靠...我們的車手呢？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x40827F6A",
+        "en": "~z~Why you think Lester burned down the business? Hell, why do you think I'm doing it for nothing,",
+        "orig_tw": "~z~那你覺得萊斯特幹嘛要把公司給燒毀？靠，你覺得為什麼我要做白工，",
+        "hk": "~z~那你覺得李斯特幹嘛要把公司給燒毀？靠，你覺得為甚麼我要做白工，"
+      }
+    ],
+    "系統": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x02443DFB",
+        "en": "~z~Sprinklers brought the fire under control, but be extremely careful.",
+        "orig_tw": "~z~灑水系統已經把火勢控制住了，但還是要非常小心。",
+        "hk": "~z~灑水系統已經把火勢控制住了，但還是要非常小心"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x0B95E9F8",
+        "en": "~z~The alarm appears to be active.",
+        "orig_tw": "~z~警報系統好像已經啟動了。",
+        "hk": "~z~警報系統好像已經啟動了"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x0E85DBEC",
+        "en": "~z~Man, can the hacker shut it off?",
+        "orig_tw": "~z~駭客不能把系統關掉嗎？",
+        "hk": "~z~黑客不能把系統關掉嗎？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x1FC07E61",
+        "en": "~z~Hey we got a problem up here - sprinkler system - can't see anything.",
+        "orig_tw": "~z~我們這邊出問題了......灑水系統......什麼都看不到。",
+        "hk": "~z~我們這邊出問題了......灑水系統......甚麼都看不到"
+      }
+    ],
+    "吧。": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xAAA987BF",
+        "en": "~z~but give me a break. You and Lester. Shit.",
+        "orig_tw": "~z~但你跟萊斯特放過我可以吧。靠。",
+        "hk": "~z~但你跟李斯特放過我可以吧。靠"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xD393F5D6",
+        "en": "~z~Right, right. Uhh... cellphone. Connect it. Programs are on there.",
+        "orig_tw": "~z~好，好。呃......手機。連接上吧。程式都在那裡面了。",
+        "hk": "~z~好，好。呃......手機。連接上吧。程式都在那裏面了"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xE209AF16",
+        "en": "~z~I'm just here to help. I'm a paramedic man, come on. Come on, help me, guys!",
+        "orig_tw": "~z~我只是來幫忙而已。我懂得急救，來吧。各位，拜託幫個忙！",
+        "hk": "~z~我只是來幫忙而已。我懂得急救，來吧。各位，拜託幫個忙！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xEC96EFDF",
+        "en": "~z~Boys, I'm going to be honest. I got a semi-serious cocaine and partying habit too.",
+        "orig_tw": "~z~兄弟們，我就老實說吧。我也有稍微可以稱得上嚴重的古柯鹼和派對習慣。",
+        "hk": "~z~兄弟們，我就老實說吧。我也有稍微可以稱得上嚴重的可卡因和派對習慣"
+      }
+    ],
+    "囉": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x676F7B45",
+        "en": "~z~Hey, you want to side with Trevor? Feel free.",
+        "orig_tw": "~z~小子，你想跟崔佛一塊嗎？隨你便囉。",
+        "hk": "~z~小子，你想跟杜利華一塊嗎？隨你便囉"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x82FBEAC7",
+        "en": "~z~Coming through!",
+        "orig_tw": "~z~要過去囉！",
+        "hk": "~z~要過去囉！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/anaud.gxt2",
+        "hash": "0x74ACFCE8",
+        "en": "~z~Hello, truth seekers. This is a facsimile of my voice.",
+        "orig_tw": "~z~哈囉，真相追尋者。這是我聲音的模擬。",
+        "hk": "~z~哈囉，真相追尋者。這是我聲音的模擬"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/anaud.gxt2",
+        "hash": "0x7938CA37",
+        "en": "~z~Hello.",
+        "orig_tw": "~z~哈囉。",
+        "hk": "~z~哈囉"
+      }
+    ],
+    "幫你": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x56DAF2B0",
+        "en": "~z~I don't read scripts anyway... I'll tell you what, send me your treatment, I'll get some coverage on it.",
+        "orig_tw": "~z~反正我不讀劇本的......這樣，你把那個劇情大綱寄給我，我找些人來幫你看看。",
+        "hk": "~z~反正我不讀劇本的......這樣，你把那個劇情大綱寄給我，我找些人來幫你看看"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xAEDE61C0",
+        "en": "~z~I appreciate that. I'm trying my best for you, but...",
+        "orig_tw": "~z~我很感激你做的事。我也盡最大的努力幫你，不過......",
+        "hk": "~z~我很感激你做的事。我也盡最大的努力幫你，不過......"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xDB33BA6A",
+        "en": "~z~We hit the Bureau for you, Dave. I'm done.",
+        "orig_tw": "~z~戴夫，我們幫你攻擊 FIB 了。我做完了。",
+        "hk": "~z~戴夫，我們幫你攻擊 FIB 了。我做完了"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xFCA5806B",
+        "en": "~z~Can't save you people from yourselves - now we got to lose these guys!",
+        "orig_tw": "~z~沒辦法幫你們救自己就算了，現在還得甩掉這些傢伙！",
+        "hk": "~z~沒辦法幫你們救自己就算了，現在還得甩掉這些傢伙！"
+      }
+    ],
+    "儲存": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x3344CAD0",
+        "en": "~s~Sleeping on the bed will save the game and advance time.~s~",
+        "orig_tw": "~s~在床上睡覺可以儲存遊戲並讓時間過得快一點。~s~",
+        "hk": "~s~在床上睡覺可以儲存遊戲並讓時間過得快一點~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x9A5372EC",
+        "en": "~s~Save progress at any time off-mission using the Quick Save button on the phone.~s~",
+        "orig_tw": "~s~未執行任務時，可隨時用手機上的「快速存檔」按鍵儲存進度。~s~",
+        "hk": "~s~未執行任務時，可隨時用手機上的「快速存檔」按鍵儲存進度~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0xB33C4AB9",
+        "en": "~s~The flashing ~BLIP_SAFEHOUSE~ on the Radar shows the location of this house, progress can be saved here.",
+        "orig_tw": "~s~雷達上閃爍的µ~BLIP_SAFEHOUSE~µ代表這間房子的位置，可在此處儲存進度。",
+        "hk": "~s~雷達上閃爍的µ~BLIP_SAFEHOUSE~µ代表這間房子的位置，可在此處儲存進度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x0DF027A0",
+        "en": "Outfit saved.",
+        "orig_tw": "套裝已儲存。",
+        "hk": "套裝已儲存"
+      }
+    ],
+    "幹嘛": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x40827F6A",
+        "en": "~z~Why you think Lester burned down the business? Hell, why do you think I'm doing it for nothing,",
+        "orig_tw": "~z~那你覺得萊斯特幹嘛要把公司給燒毀？靠，你覺得為什麼我要做白工，",
+        "hk": "~z~那你覺得李斯特幹嘛要把公司給燒毀？靠，你覺得為甚麼我要做白工，"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x42737A5C",
+        "en": "~z~What was I supposed to bring? You're freaking me out, when we got to get ready for the guards?",
+        "orig_tw": "~z~不然我應該要帶什麼？你幹嘛在我們要準備迎接警衛的時候嚇我。",
+        "hk": "~z~不然我應該要帶甚麼？你幹嘛在我們要準備迎接警衛的時候嚇我"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x4F235832",
+        "en": "~z~Of course... why did I ask?",
+        "orig_tw": "~z~對喔......我幹嘛問你？",
+        "hk": "~z~對喔......我幹嘛問你？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ar2aud.gxt2",
+        "hash": "0x2CC88D7A",
+        "en": "~z~You crazy motherfucker. Why we have to pop all them people?",
+        "orig_tw": "~z~你真是他媽的瘋了。幹嘛要幹掉所有人？",
+        "hk": "~z~你真是他媽的瘋了。幹嘛要幹掉所有人？"
+      }
+    ],
+    "阿浩": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1aud.gxt2",
+        "hash": "0x054D0272",
+        "en": "~z~Eh my nigga, Hao was saying you should try some of them street racing shit. Let some of the other homies whoop yo' ass.",
+        "orig_tw": "~z~欸，黑鬼。阿浩說你真的該試一下街頭競速的。讓其他傢伙給你點顏色瞧瞧。",
+        "hk": "~z~欸，黑鬼。阿浩說你真的該試一下街頭競速的。讓其他傢伙給你點顏色瞧瞧"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1aud.gxt2",
+        "hash": "0x4B05ABE9",
+        "en": "~z~If you such a motherfuckin beast, you need to try some of that street racin Hao be hookin up.",
+        "orig_tw": "~z~媽的，如果你真他媽的強的話，你真的要去試一下阿浩搞的那些什麼鬼街頭競速的啦。",
+        "hk": "~z~如果你自認那麼厲害，就該去試試阿浩安排的那些街頭競速"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x4DBB4DF6",
+        "en": "OUTFITS: HSW RACING SUITS",
+        "orig_tw": "套裝：阿浩特製改裝賽車服",
+        "hk": "套裝：阿浩特製改裝賽車服"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x5775616A",
+        "en": "HSW T-SHIRTS",
+        "orig_tw": "阿浩特製改裝µTµ恤",
+        "hk": "阿浩特製改裝µTµ恤"
+      }
+    ],
+    "預設": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x0742B613",
+        "en": "This helmet can be set as your default bike helmet via the Appearance section of the Interaction Menu. ~a~ Pack item owned but not equipped.",
+        "orig_tw": "您可以通過互動選單裡面的「外觀」選項把此安全帽設為您的預設機車安全帽。已擁有但未裝備的~a~包物品。",
+        "hk": "您可以通過互動選單裏面的「外觀」選項把此頭盔設為您的預設電單車頭盔。已擁有但未裝備的~a~包物品"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x0CFF944C",
+        "en": "Once purchased, this helmet can be set as your default bike helmet via the Appearance section of the Interaction Menu. Part of The ~a~.",
+        "orig_tw": "購買之後，您可以通過互動選單裡面的「外觀」選項把此安全帽設為您的預設機車安全帽。係屬~a~。",
+        "hk": "購買之後，您可以通過互動選單裏面的「外觀」選項把此頭盔設為您的預設電單車頭盔。係屬~a~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x134B20E3",
+        "en": "Once purchased, this helmet can be set as your default bike helmet via the Appearance section of the Interaction Menu. Part of the ~a~ Pack.",
+        "orig_tw": "購買之後，您可以通過互動選單裡面的「外觀」選項把此安全帽設為您的預設機車安全帽。係屬~a~包。",
+        "hk": "購買之後，您可以通過互動選單裏面的「外觀」選項把此頭盔設為您的預設電單車頭盔。係屬~a~包"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x16D95540",
+        "en": "This helmet can be set as your default bike helmet via the Appearance section of the Interaction Menu. ~a~ item owned but not equipped.",
+        "orig_tw": "您可以通過互動選單裡面的「外觀」選項把此安全帽設為您的預設機車安全帽。已擁有但未裝備的~a~物品。",
+        "hk": "您可以通過互動選單裏面的「外觀」選項把此頭盔設為您的預設電單車頭盔。已擁有但未裝備的~a~物品"
+      }
+    ],
+    "啟用": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x26CDE9C3",
+        "en": "~s~The yellow bar below the Radar shows Franklin's special ability level. ~n~Press ~INPUT_SPECIAL_ABILITY~ + ~INPUT_SPECIAL_ABILITY_SECONDARY~ together to activate Franklin's abili",
+        "orig_tw": "~s~雷達下方的黃色橫條表示富蘭克林的特殊能力等級。~n~同時按µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可啟用富蘭克林的特殊能力。",
+        "hk": "~s~雷達下方的黃色橫條表示富蘭克林的特殊能力等級。~n~同時按µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可啟用富蘭克林的特殊能力"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x295FDBC6",
+        "en": "~s~The special ability bar is full, activate by pressing ~INPUT_SPECIAL_ABILITY_PC~",
+        "orig_tw": "~s~當特殊能力滿格時，按µ~INPUT_SPECIAL_ABILITY_PC~µ即可啟用",
+        "hk": "~s~當特殊能力滿格時，按µ~INPUT_SPECIAL_ABILITY_PC~µ即可啟用"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x4DFDC60F",
+        "en": "~s~The yellow bar below the Radar shows Franklin's special ability level. ~n~Press ~INPUT_SPECIAL_ABILITY_PC~ to activate Franklin's ability.",
+        "orig_tw": "~s~雷達下方的黃色橫條表示富蘭克林的特殊能力等級。~n~按µ~INPUT_SPECIAL_ABILITY_PC~µ可啟用富蘭克林的特殊能力。",
+        "hk": "~s~雷達下方的黃色橫條表示富蘭克林的特殊能力等級。~n~按µ~INPUT_SPECIAL_ABILITY_PC~µ可啟用富蘭克林的特殊能力"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x8D32855F",
+        "en": "~s~Press ~INPUT_SPECIAL_ABILITY~ + ~INPUT_SPECIAL_ABILITY_SECONDARY~ to deactivate the special ability while it is active.",
+        "orig_tw": "~s~按下µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可停用已經啟用的特殊能力。",
+        "hk": "~s~按下µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可停用已經啟用的特殊能力"
+      }
+    ],
+    "調整": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0xC4680DD8",
+        "en": "~s~Press ~INPUT_NEXT_CAMERA~ while driving to adjust the camera view.~s~",
+        "orig_tw": "~s~駕駛時，按µ~INPUT_NEXT_CAMERA~µ來調整視角。~s~",
+        "hk": "~s~駕駛時，按µ~INPUT_NEXT_CAMERA~µ來調整視角~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm2.gxt2",
+        "hash": "0x1E6DC861",
+        "en": "~s~You can adjust the camera view of the vehicle by pressing ~INPUT_NEXT_CAMERA~ when driving. You can also adjust the vehicle camera height in the Settings menu.~s~",
+        "orig_tw": "~s~您可以按µ~INPUT_NEXT_CAMERA~µ改變駕駛時的視角。您也可以在設置清單中調整駕駛載具的視角高度。~s~",
+        "hk": "~s~您可以按µ~INPUT_NEXT_CAMERA~µ改變駕駛時的視角。您也可以在設置清單中調整駕駛載具的視角高度~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm3.gxt2",
+        "hash": "0xC69B486E",
+        "en": "~s~You can adjust the camera view of the vehicle by pressing ~INPUT_NEXT_CAMERA~ when driving. You can also adjust the vehicle camera height in the settings menu in the frontend.~s",
+        "orig_tw": "~s~在駕駛載具時，您可以按µ~INPUT_NEXT_CAMERA~µ調整載具內的視角。您也能在設定選單中調整載具的視角高度。~s~",
+        "hk": "~s~在駕駛載具時，您可以按µ~INPUT_NEXT_CAMERA~µ調整載具內的視角。您也能在設定選單中調整載具的視角高度~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/chheist.gxt2",
+        "hash": "0x8E3BCECB",
+        "en": "Use ~INPUTGROUP_LOOK~ to aim the camera.",
+        "orig_tw": "使用 ~INPUTGROUP_LOOK~ 調整監視器角度。",
+        "hk": "使用 ~INPUTGROUP_LOOK~ 調整監視器角度"
+      }
+    ],
+    "咧": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xAB7CB63A",
+        "en": "~z~Boy, I'm still shaking. I'm still so fucking tense.",
+        "orig_tw": "~z~乖乖，我還在發抖咧。我還是很他媽的緊張。",
+        "hk": "~z~乖乖，我還在發抖咧。我還是很他媽的緊張"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/animlau.gxt2",
+        "hash": "0x0A3EDB39",
+        "en": "~z~Oh hell no, man, I got a tail... for real?",
+        "orig_tw": "~z~哇哩咧不會吧？我有尾巴了......真的假的？",
+        "hk": "~z~哇哩咧不會吧？我有尾巴了......真的假的？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/animlau.gxt2",
+        "hash": "0x0B418636",
+        "en": "~z~Wait a minute, I seem to want to eat some vegetables, man... shit...",
+        "orig_tw": "~z~等一下，我好像想要吃點蔬菜......我咧......",
+        "hk": "~z~等一下，我好像想要吃點蔬菜......我咧......"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/animlau.gxt2",
+        "hash": "0x33497B60",
+        "en": "~z~A gangster bunny? Not in the hood.",
+        "orig_tw": "~z~混幫派的兔子？我可沒在這一帶看過咧......",
+        "hk": "~z~混幫派的兔子？我可沒在這一帶看過咧......"
+      }
+    ],
+    "更新": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x0FE9B117",
+        "en": "Current outfit updated.",
+        "orig_tw": "當前套裝已更新。",
+        "hk": "當前套裝已更新"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x376E723D",
+        "en": "~a~ Special item owned but not equipped.",
+        "orig_tw": "已擁有但未裝備的~a~內容更新物品。",
+        "hk": "已擁有但未裝備的~a~內容更新物品"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x3AED7027",
+        "en": "Once purchased, this helmet can be set as your default bike helmet via the Appearance section of the Interaction Menu. Part of the ~a~ Special.",
+        "orig_tw": "購買之後，您可以通過互動選單裡面的「外觀」選項把此安全帽設為您的預設機車安全帽。係屬~a~內容更新。",
+        "hk": "購買之後，您可以通過互動選單裏面的「外觀」選項把此頭盔設為您的預設電單車頭盔。係屬~a~內容更新"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/clo_mnu.gxt2",
+        "hash": "0x833A933B",
+        "en": "~a~ Special item equipped.",
+        "orig_tw": "已裝備的~a~內容更新物品。",
+        "hk": "已裝備的~a~內容更新物品"
+      }
+    ],
+    "開啟": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0xAD8BD63A",
+        "en": "~a~ failed to deploy the chute in time.",
+        "orig_tw": "~a~沒有及時開啟降落傘。",
+        "hk": "~a~沒有及時開啟降落傘"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x2E37BBA3",
+        "en": "~z~Start the Down & Out app and l-let it run.",
+        "orig_tw": "~z~開啟並執行µDownµ&µOutµ應用程式。",
+        "hk": "~z~開啟並執行µDownµ&µOutµ應用程式"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x716C793B",
+        "en": "~z~Then you are ready to bring down a firewall. Brute Force, bitches. Boot it up.",
+        "orig_tw": "~z~然後你就準備就緒可以破解防火牆了。用µBruteµForceµ啊，靠。開啟程式啊。",
+        "hk": "~z~然後你就準備就緒可以破解防火牆了。用µBruteµForceµ啊，靠。開啟程式啊"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xBD73C76B",
+        "en": "~z~Come on. Open BruteForce.",
+        "orig_tw": "~z~動作快啊，開啟µBruteForce。",
+        "hk": "~z~動作快啊，開啟µBruteForce"
+      }
+    ],
+    "檔案": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0x07EEEE0D",
+        "en": "Deleting file \"N:\\Townley M\\LifeinvaderTresspass.docu\"",
+        "orig_tw": "正在刪除檔案「N:\\Townley M\\LifeinvaderTresspass.docu」",
+        "hk": "正在刪除檔案「N:\\Townley M\\LifeinvaderTresspass.docu」"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0x162F8A8E",
+        "en": "Deleting file \"N:\\Townley M\\LifeinvaderAssassination.docu\"",
+        "orig_tw": "正在刪除檔案「N:\\Townley M\\LifeinvaderAssassination.docu」",
+        "hk": "正在刪除檔案「N:\\Townley M\\LifeinvaderAssassination.docu」"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0x19971D1C",
+        "en": "Copying file \"N:\\Townley M\\GarageCriminalDamage.docu\"",
+        "orig_tw": "正在複製檔案「N:\\Townley M\\GarageCriminalDamage.docu」",
+        "hk": "正在複製檔案「N:\\Townley M\\GarageCriminalDamage.docu」"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0x280439F6",
+        "en": "Copying file \"N:\\Townley M\\LifeinvaderTresspass.docu\"",
+        "orig_tw": "正在複製檔案「N:\\Townley M\\LifeinvaderTresspass.docu」",
+        "hk": "正在複製檔案「N:\\Townley M\\LifeinvaderTresspass.docu」"
+      }
+    ],
+    "效能": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/bmark.gxt2",
+        "hash": "0x6401A233",
+        "en": "Press ~INPUT_SCRIPT_RDOWN~ to exit benchmark.",
+        "orig_tw": "按µ~INPUT_SCRIPT_RDOWN~µ離開效能測試。",
+        "hk": "按µ~INPUT_SCRIPT_RDOWN~µ離開效能測試"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0394E73F",
+        "en": "Adjusts the level of detail on objects seen in the distance beyond the recommended limits. This setting may negatively impact performance.",
+        "orig_tw": "調整遠處物件的細節層次至超出建議上限。此設定可能會對效能產生負面影響。",
+        "hk": "調整遠處物件的細節層次至超出建議上限。此設定可能會對效能產生負面影響"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x1025742A",
+        "en": "Performance Hood",
+        "orig_tw": "效能型引擎蓋",
+        "hk": "效能型引擎蓋"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x1CC6FCF4",
+        "en": "Benchmark Test",
+        "orig_tw": "效能測試",
+        "hk": "效能測試"
+      }
+    ],
+    "支援": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x2CC9B270",
+        "en": "~z~When I got the call that you needed backup, I didn't need to take it.",
+        "orig_tw": "~z~當初接到你們的電話說需要支援時，我跟本不必接下來的。",
+        "hk": "~z~當初接到你們的電話說需要支援時，我跟本不必接下來的"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x495C4021",
+        "en": "~z~Oh, right, you mean like with your deal. Um, maybe they called the military or something?",
+        "orig_tw": "~z~噢，你在說你那邊怎麼了。呃，他們好像叫了軍隊來支援還是什麼的喔？",
+        "hk": "~z~噢，你在說你那邊怎麼了。呃，他們好像叫了軍隊來支援還是甚麼的喔？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cst2aud.gxt2",
+        "hash": "0x417E0DC9",
+        "en": "~z~Hey man, you getting other cops on this shit?",
+        "orig_tw": "~z~老兄，你有找其他條子來支援喔？",
+        "hk": "~z~老兄，你有找其他條子來支援喔？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cst3aud.gxt2",
+        "hash": "0xFF5BD4C8",
+        "en": "~z~Where's my backup? I can't see you, Michael.",
+        "orig_tw": "~z~我的支援在哪？我看不到你，麥可。",
+        "hk": "~z~我的支援在哪？我看不到你，米高"
+      }
+    ],
+    "關閉": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/binkaud.gxt2",
+        "hash": "0x8315B9A3",
+        "en": "~z~And we may be shuttering schools,",
+        "orig_tw": "~z~我們可能得關閉學校、",
+        "hk": "~z~我們可能得關閉學校、"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/bustoau.gxt2",
+        "hash": "0xC70BA602",
+        "en": "~z~until it got shut down over the 'Adam's apple in the soup' controversy of 1982.",
+        "orig_tw": "~z~1982µ年的時候，因為湯裡面成分的爭議而關閉。",
+        "hk": "~z~1982µ年的時候，因為湯裏面成分的爭議而關閉"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x4A8AF3CA",
+        "en": "Off",
+        "orig_tw": "關閉",
+        "hk": "關閉"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0xA02BD4A9",
+        "en": "Enable or disable actor invincibility.",
+        "orig_tw": "開啟或關閉演員無敵狀態。",
+        "hk": "開啟或關閉演員無敵狀態"
+      }
+    ],
+    "資訊": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x2F646F9C",
+        "en": "~z~It's just information, assholes!",
+        "orig_tw": "~z~只不過是些資訊而已，王八蛋！",
+        "hk": "~z~只不過是些資訊而已，混蛋！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xFFD9BA12",
+        "en": "~z~We don't want a fight, just information!",
+        "orig_tw": "~z~我們不想開火，只是要些資訊！",
+        "hk": "~z~我們不想開火，只是要些資訊！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ambht.gxt2",
+        "hash": "0x8AE31024",
+        "en": "You have unlocked your first challenge. Complete challenges to earn additional points. ~n~Challenge progress can be found in the Mission Brief in the Pause Menu.",
+        "orig_tw": "您已經解鎖了第一個挑戰。完成挑戰就可獲得額外分數。~n~挑戰的進度可以在暫停選單的任務資訊中找到。",
+        "hk": "您已經解鎖了第一個挑戰。完成挑戰就可獲得額外分數。~n~挑戰的進度可以在暫停選單的任務資訊中找到"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ambht.gxt2",
+        "hash": "0x8C764584",
+        "en": "Press ~INPUT_SCRIPT_PAD_LEFT~ to use your elk call. ~n~Press ~INPUT_CONTEXT~ to quit hunting. ~n~Active challenges are tracked in the Mission Brief in the Pause Menu.~n~Take photos",
+        "orig_tw": "按µ~INPUT_SCRIPT_PAD_LEFT~µ來使用您的鹿笛。~n~按µ~INPUT_CONTEXT~µ退出打獵。~n~有效的挑戰都會在暫停選單的任務資訊中顯示。~n~給獵獲的動物拍照，並通過簡訊傳給克萊以獲得錢，點數，以及解鎖新的挑戰。~n~請注意山獅出沒。~n~狩獵將在黃昏結束。",
+        "hk": "按µ~INPUT_SCRIPT_PAD_LEFT~µ來使用您的鹿笛。~n~按µ~INPUT_CONTEXT~µ退出打獵。~n~有效的挑戰都會在暫停選單的任務資訊中顯示。~n~給獵獲的動物拍照，並通過短訊傳給基杜斯以獲得錢，點數，以及解鎖新的挑戰。~n~請注意山獅出沒。~n~狩獵將在黃昏結束"
+      }
+    ],
+    "登入": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x0444B54D",
+        "en": "To play as Online actors you must be logged in to Rockstar Games.",
+        "orig_tw": "若要使用線上模式演員，您必須登入µRockstarµGames。",
+        "hk": "若要使用線上模式演員，您必須登入µRockstarµGames"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmint.gxt2",
+        "hash": "0x1892ED79",
+        "en": "Go to ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com ~s~to join a Crew. You can also check your progress and see how you compare to other players.",
+        "orig_tw": "登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.comµ~s~來加入幫會。您也可以查看自己的進度並和其他玩家作比較。",
+        "hk": "登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.comµ~s~來加入幫會。您也可以查看自己的進度並和其他玩家作比較"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmint.gxt2",
+        "hash": "0xE5FF0852",
+        "en": "Go to ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com ~s~to check your progress and see how you compare to other players.",
+        "orig_tw": "登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.comµ~s~來查看自己的進度並和其他玩家作比較。",
+        "hk": "登入µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.comµ~s~來查看自己的進度並和其他玩家作比較"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x05FD4D92",
+        "en": "Unavailable - It is not possible to Publish the Race because a signed in gamer profile does not have permission to post content, due to content restriction in parental control sett",
+        "orig_tw": "無法使用：由於「副帳戶的使用限制」中的設定，已登入的玩家設定檔沒有張貼內容的權限，所以您無法發佈競速遊戲。",
+        "hk": "無法使用：由於「副帳戶的使用限制」中的設定，已登入的玩家設定檔沒有張貼內容的權限，所以您無法發佈競速遊戲"
+      }
+    ],
+    "停用": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x8D32855F",
+        "en": "~s~Press ~INPUT_SPECIAL_ABILITY~ + ~INPUT_SPECIAL_ABILITY_SECONDARY~ to deactivate the special ability while it is active.",
+        "orig_tw": "~s~按下µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可停用已經啟用的特殊能力。",
+        "hk": "~s~按下µ~INPUT_SPECIAL_ABILITY~µ+µ~INPUT_SPECIAL_ABILITY_SECONDARY~µ可停用已經啟用的特殊能力"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0xE6833310",
+        "en": "~s~Press ~INPUT_SPECIAL_ABILITY_PC~ to deactivate the special ability while it is active.",
+        "orig_tw": "~s~按µ~INPUT_SPECIAL_ABILITY_PC~µ可在特殊能力啟用時停用。",
+        "hk": "~s~按µ~INPUT_SPECIAL_ABILITY_PC~µ可在特殊能力啟用時停用"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/bsprep.gxt2",
+        "hash": "0xE677C195",
+        "en": "~s~Press ~INPUT_VEH_GRAPPLING_HOOK~ to deactivate the electromagnet.",
+        "orig_tw": "~s~按µ~INPUT_VEH_GRAPPLING_HOOK~µ停用電磁鐵。",
+        "hk": "~s~按µ~INPUT_VEH_GRAPPLING_HOOK~µ停用電磁鐵"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x28466C77",
+        "en": "Enable or disable incendiary ammo.",
+        "orig_tw": "啟用或停用烈焰彈藥。",
+        "hk": "啟用或停用烈焰彈藥"
+      }
+    ],
+    "上傳": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ext1au.gxt2",
+        "hash": "0x16CE79A6",
+        "en": "~z~We gotta upload that shit right now.",
+        "orig_tw": "~z~我們現在就要上傳這個鳥東西。",
+        "hk": "~z~我們現在就要上傳這個鳥東西"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x01CFB3A1",
+        "en": "UPLOAD CANCELLED",
+        "orig_tw": "取消上傳",
+        "hk": "取消上傳"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x44CBCF96",
+        "en": "Defend the radars from the attackers and don't allow them to upload the data from the computer in the compound basement.",
+        "orig_tw": "防衛雷達不受進攻者的攻擊，並阻止他們利用複合莊園地下樓層的電腦上傳資料。",
+        "hk": "防衛雷達不受進攻者的攻擊，並阻止他們利用複合莊園地下樓層的電腦上傳資料"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x7EBBB94A",
+        "en": "Create the Race. Issues need to be resolved before the Race can be uploaded.",
+        "orig_tw": "製作競速。必須先解決所有問題，才能將競速上傳。",
+        "hk": "製作競速。必須先解決所有問題，才能將競速上傳"
+      }
+    ],
+    "啥": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xE6AC12C4",
+        "en": "~z~Makes me think he don't got faith in his own crazy plan.",
+        "orig_tw": "~z~這讓我覺得他對自己的瘋狂計劃好像沒啥信心。",
+        "hk": "~z~這讓我覺得他對自己的瘋狂計劃好像沒啥信心"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xF9C913A3",
+        "en": "~z~What?",
+        "orig_tw": "~z~啥意思？",
+        "hk": "~z~啥意思？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ahfaud.gxt2",
+        "hash": "0x8796B0A5",
+        "en": "~z~Alright, Lester, what you got?",
+        "orig_tw": "~z~好吧，萊斯特，你想到啥方法了嗎？",
+        "hk": "~z~好吧，李斯特，你想到啥方法了嗎？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/anaud.gxt2",
+        "hash": "0x8F2095D8",
+        "en": "~z~What's happening bitch? Sorry I can't come to the phone right now, I'm probably doing some gangster shit. Leave a message.",
+        "orig_tw": "~z~爛貨，有啥事？抱歉現在不能接電話，我大概正在搞幫派的什麼鬼，留言吧。",
+        "hk": "~z~爛貨，有啥事？抱歉現在不能接電話，我大概正在搞幫派的甚麼鬼，留言吧"
+      }
+    ],
+    "下載": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0x7058AB65",
+        "en": "Hold ~INPUT_RELOAD~ to glance at the terminal and view the progress of the download.",
+        "orig_tw": "按住µ~INPUT_RELOAD~µ瞄一眼終端機，查看下載進度。",
+        "hk": "按住µ~INPUT_RELOAD~µ瞄一眼終端機，查看下載進度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3b.gxt2",
+        "hash": "0xCF23B02C",
+        "en": "Hold off the ~r~FIB~s~ while the data is downloaded.",
+        "orig_tw": "在下載資料時拖住 ~r~FIB~s~。",
+        "hk": "在下載資料時拖住 ~r~FIB~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x263698DC",
+        "en": "~z~The process ain't finished yet.",
+        "orig_tw": "~z~還沒下載完啊。",
+        "hk": "~z~還沒下載完啊"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x37FD81BD",
+        "en": "~z~I'm gonna stay here and make sure this download happens!",
+        "orig_tw": "~z~我要守在這裡，確保這玩意成功下載！",
+        "hk": "~z~我要守在這裏，確保這玩意成功下載！"
+      }
+    ],
+    "連線": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x1BE04E24",
+        "en": "~z~Okay, I'm connected.",
+        "orig_tw": "~z~好，我已經連線了。",
+        "hk": "~z~好，我已經連線了"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x3ACD5043",
+        "en": "~z~And then I'd, like, run the connector.",
+        "orig_tw": "~z~然後呢，我大概會執行連線程式。",
+        "hk": "~z~然後呢，我大概會執行連線程式"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x520DA98C",
+        "en": "~z~There's a bunch of n-network spew, but you should be able to locate this terminal by its IP.",
+        "orig_tw": "~z~這裡有一堆網路連線，不過你應該可以用µIPµ找出這部終端機。",
+        "hk": "~z~這裏有一堆網絡連線，不過你應該可以用µIPµ找出這部終端機"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x63A97541",
+        "en": "~z~Concentrate, you gotta find this terminal's IP in the network spew.",
+        "orig_tw": "~z~專心，你得在一堆網路連線中找到這部終端機的µIP。",
+        "hk": "~z~專心，你得在一堆網絡連線中找到這部終端機的µIP"
+      }
+    ],
+    "載入": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cst2aud.gxt2",
+        "hash": "0xA14E297C",
+        "en": "~z~The database is loading up. Please don't kill me.",
+        "orig_tw": "~z~系統正在載入資料庫。拜託別殺我。",
+        "hk": "~z~系統正在載入資料庫。拜託別殺我"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x44167B09",
+        "en": "You can save and load your different scenes here.",
+        "orig_tw": "您可以在此儲存和載入不同場景。",
+        "hk": "您可以在此儲存和載入不同場景"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x7B1A33EA",
+        "en": "Load Scene",
+        "orig_tw": "載入場景",
+        "hk": "載入場景"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/dir_mnu.gxt2",
+        "hash": "0x9035AA83",
+        "en": "Are you sure you want to reload the current scene? Unsaved changes will be lost and all props will be reset.",
+        "orig_tw": "您確定要重新載入目前的場景嗎？尚未儲存的變更將會遺失，而且所有道具都會被重設。",
+        "hk": "您確定要重新載入目前的場景嗎？尚未儲存的變更將會遺失，而且所有道具都會被重設"
+      }
+    ],
+    "垃圾車": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cntry1.gxt2",
+        "hash": "0x137DC99D",
+        "en": "The garbage truck was destroyed in public.",
+        "orig_tw": "垃圾車在公共場所毀壞了。",
+        "hk": "垃圾車在公共場所毀壞了"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cntry1.gxt2",
+        "hash": "0x292E0D3A",
+        "en": "Destroy the ~r~garbage truck.~s~",
+        "orig_tw": "摧毀~r~垃圾車~s~。",
+        "hk": "摧毀~r~垃圾車~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cntry1.gxt2",
+        "hash": "0x545962C3",
+        "en": "The garbage truck was destroyed.~s~",
+        "orig_tw": "垃圾車毀壞了。~s~",
+        "hk": "垃圾車毀壞了~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cntry1.gxt2",
+        "hash": "0x5EAAE10A",
+        "en": "The garbage truck got stuck.~s~",
+        "orig_tw": "垃圾車卡住了。~s~",
+        "hk": "垃圾車卡住了~s~"
+      }
+    ],
+    "版本": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/credit.gxt2",
+        "hash": "0x4209E7EE",
+        "en": "copies of the Software, and to permit persons to whom the Software is",
+        "orig_tw": "此軟體之重製版本。本條款亦允許此軟體之收受人，",
+        "hk": "此軟件之重製版本。本條款亦允許此軟件之收受人，"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/credit.gxt2",
+        "hash": "0x57AC9B0A",
+        "en": "copies of the Software, and to permit persons to whom the Software is",
+        "orig_tw": "此軟體之重製版本。本條款亦允許此軟體之收受人，",
+        "hk": "此軟件之重製版本。本條款亦允許此軟件之收受人，"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/credit.gxt2",
+        "hash": "0x7C8F7110",
+        "en": "copies of the Software, and to permit persons to whom the Software is",
+        "orig_tw": "此軟體之重製版本。本條款亦允許此軟體之收受人，",
+        "hk": "此軟件之重製版本。本條款亦允許此軟件之收受人，"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/credit.gxt2",
+        "hash": "0xD4E5DC6B",
+        "en": "copies of the Software, and to permit persons to whom the Software is",
+        "orig_tw": "此軟體之重製版本。本條款亦允許此軟體之收受人，",
+        "hk": "此軟件之重製版本。本條款亦允許此軟件之收受人，"
+      }
+    ],
+    "延遲": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0xF640BD88",
+        "en": "~z~There might be a bit of laggage or something.",
+        "orig_tw": "~z~可能會有點延遲還是什麼的吧。",
+        "hk": "~z~可能會有點延遲還是甚麼的吧"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fbi5aau.gxt2",
+        "hash": "0xDB38A807",
+        "en": "~z~It's reacting with the live tissue too quickly. If there was a delay, the effect would be more devastating.",
+        "orig_tw": "~z~它跟活組織的反應太快速了。如果能延遲的話，效果會更驚人。",
+        "hk": "~z~它跟活組織的反應太快速了。如果能延遲的話，效果會更驚人"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fh3aaud.gxt2",
+        "hash": "0x28726E05",
+        "en": "~z~We got a clean link up. There won't be any lag on your changes.",
+        "orig_tw": "~z~連線很暢通，你切換的時候不會有延遲。",
+        "hk": "~z~連線很暢通，你切換的時候不會有延遲"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fh3aaud.gxt2",
+        "hash": "0x335C192D",
+        "en": "~z~Connection is so-so. There'll be some lag on your switches, but not much.",
+        "orig_tw": "~z~連線狀況還好，你切換開關時會有點延遲的現象，但不會太嚴重。",
+        "hk": "~z~連線狀況還好，你切換開關時會有點延遲的現象，但不會太嚴重"
+      }
+    ],
+    "呢。": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ar2aud.gxt2",
+        "hash": "0x19879EBA",
+        "en": "~z~I thought you had ambitions. Go.",
+        "orig_tw": "~z~我還以為你很有野心呢。快走。",
+        "hk": "~z~我還以為你很有野心呢。快走"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/armsaud.gxt2",
+        "hash": "0xA5FA15AF",
+        "en": "~z~In and out. You're a ghost, man. No trouble, that's how I like it.",
+        "orig_tw": "~z~來去自如呢。你真是有如鬼魅，老兄。什麼麻煩都沒有，我就是喜歡這樣。",
+        "hk": "~z~來去自如呢。你真是有如鬼魅，老兄。甚麼麻煩都沒有，我就是喜歡這樣"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/chatcau.gxt2",
+        "hash": "0xBC555FAB",
+        "en": "~z~Well, I don't know. And she was having an affair. We proved that.",
+        "orig_tw": "~z~噢，該怎麼說呢。而且她還有外遇，我們有證明。",
+        "hk": "~z~噢，該怎麼說呢。而且她還有外遇，我們有證明"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/chatcau.gxt2",
+        "hash": "0xE37F6215",
+        "en": "~z~Trevor, I was worried. Where are you?",
+        "orig_tw": "~z~崔佛，我還在擔心呢。你在哪？",
+        "hk": "~z~杜利華，我還在擔心呢。你在哪？"
+      }
+    ],
+    "嗎。": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ar2aud.gxt2",
+        "hash": "0x018951E0",
+        "en": "~z~We kinda like making our presence know with this parking. Move it.",
+        "orig_tw": "~z~這樣停車不是等於告訴大家我們來了嗎。快開走。",
+        "hk": "~z~這樣停車不是等於告訴大家我們來了嗎。快開走"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/barr4au.gxt2",
+        "hash": "0x00F129D1",
+        "en": "~z~The smoke-in. I'm at City Hall. I'm the only fool here.",
+        "orig_tw": "~z~不是要哈草嗎。我在市政廳，這裡只有我一個白痴。",
+        "hk": "~z~不是要哈草嗎。我在市政廳，這裏只有我一個白痴"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/faflau.gxt2",
+        "hash": "0xFA952F1B",
+        "en": "~z~Only one motherfuckin' bullseye this nigga care about hitting. The one that keep you alive in the hood.",
+        "orig_tw": "~z~只有眼睛超利的人才會在乎有沒有射中好嗎。這一點能讓你保住小命喔。",
+        "hk": "~z~只有眼睛超利的人才會在乎有沒有射中好嗎。這一點能讓你保住小命喔"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fafmau.gxt2",
+        "hash": "0x276CF620",
+        "en": "~z~You're getting sloppy, bro. You're supposed to be meeting me for that thing. Get over there.",
+        "orig_tw": "~z~你越來越馬虎了，兄弟，我們不是講好要碰面談那件事嗎。快給我過去。",
+        "hk": "~z~你越來越馬虎了，兄弟，我們不是講好要碰面談那件事嗎。快給我過去"
+      }
+    ],
+    "滑鼠": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x09B22EC1",
+        "en": "Mouse Plane Sensitivity",
+        "orig_tw": "駕駛飛機滑鼠靈敏度",
+        "hk": "駕駛飛機滑鼠靈敏度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0A0C22D4",
+        "en": "Keyboard / Mouse",
+        "orig_tw": "鍵盤 / 滑鼠",
+        "hk": "鍵盤 / 滑鼠"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0B8E96A0",
+        "en": "MB6",
+        "orig_tw": "滑鼠按鍵6",
+        "hk": "滑鼠按鍵6"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0C134A93",
+        "en": "Mouse Flying Control Type",
+        "orig_tw": "飛行滑鼠控制類型",
+        "hk": "飛行滑鼠控制類型"
+      }
+    ],
+    "摩托": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm2.gxt2",
+        "hash": "0x670C8083",
+        "en": "The biker escaped.~s~",
+        "orig_tw": "摩托騎士逃走了。~s~",
+        "hk": "摩托騎士逃走了~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x00E11D1E",
+        "en": "~a~ and ~a~ won Caged In",
+        "orig_tw": "~a~~s~µ和µ~a~~s~µ在摩托卡位戰中獲勝",
+        "hk": "~a~~s~µ和µ~a~~s~µ在摩托卡位戰中獲勝"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x028F3819",
+        "en": "<C>~a~</C> and <C>~a~</C> tied to win Caged In.",
+        "orig_tw": "~a~µ與µ~a~µ在摩托卡位戰打成平手。",
+        "hk": "~a~µ與µ~a~µ在摩托卡位戰打成平手"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x047F59A2",
+        "en": "Caged In is no longer available.",
+        "orig_tw": "摩托卡位戰已不再開放參加。",
+        "hk": "摩托卡位戰已不再開放參加"
+      }
+    ],
+    "主機": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmaud.gxt2",
+        "hash": "0x40F3E259",
+        "en": "~z~Oh, you're right. Apart from TVs, consoles, weed, oh, and cars.",
+        "orig_tw": "~z~對。除了電視、遊戲主機、大麻跟車子之外。",
+        "hk": "~z~對。除了電視、遊戲主機、大麻跟車子之外"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmaud.gxt2",
+        "hash": "0xF7C946B0",
+        "en": "~z~Can I come out to get my console?",
+        "orig_tw": "~z~我可以出來拿我的主機了嗎？",
+        "hk": "~z~我可以出來拿我的主機了嗎？"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x04B5391C",
+        "en": "Return to the ~HUD_COLOUR_GREEN~console.~s~",
+        "orig_tw": "回到~HUD_COLOUR_GREEN~主機~s~。",
+        "hk": "回到~HUD_COLOUR_GREEN~主機~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x08FFAF00",
+        "en": "You have been signed out of Grand Theft Auto Online because your Xbox network account has been used to sign in on a different console. You will be returned to the Account Picker.",
+        "orig_tw": "您的µXboxµ網路帳戶被用來登入另一台主機，所以您已被登出µGrandµTheftµAutoµ線上模式，並將回到設定檔選擇器。",
+        "hk": "您的µXboxµ網絡帳戶被用來登入另一台主機，所以您已被登出µGrandµTheftµAutoµ線上模式，並將回到設定檔選擇器"
+      }
+    ],
+    "陰影": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x26295405",
+        "en": "Shadow",
+        "orig_tw": "陰影",
+        "hk": "陰影"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x28119C0D",
+        "en": "Shadow Terrain",
+        "orig_tw": "陰影地勢",
+        "hk": "陰影地勢"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x00B6D5B4",
+        "en": "The Shade",
+        "orig_tw": "陰影籠罩",
+        "hk": "陰影籠罩"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x29C39892",
+        "en": "Enables long shadows during sunset and sunrise.",
+        "orig_tw": "啟用日出和日落時的長陰影效果。",
+        "hk": "啟用日出和日落時的長陰影效果"
+      }
+    ],
+    "震動": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x002DDB6E",
+        "en": "Apply a shake effect to the camera.",
+        "orig_tw": "套用震動效果至攝影機。",
+        "hk": "套用震動效果至攝影機"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x086EB699",
+        "en": "Shake",
+        "orig_tw": "震動",
+        "hk": "震動"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0B47BBD7",
+        "en": "Shake Speed",
+        "orig_tw": "震動速度",
+        "hk": "震動速度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x136B9791",
+        "en": "The controller vibration will increase in intensity the closer you get to the target.",
+        "orig_tw": "當您越接近目標，您的控制器將震動得越厲害。",
+        "hk": "當您越接近目標，您的手掣將震動得越厲害"
+      }
+    ],
+    "按鍵": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/arm1.gxt2",
+        "hash": "0x9A5372EC",
+        "en": "~s~Save progress at any time off-mission using the Quick Save button on the phone.~s~",
+        "orig_tw": "~s~未執行任務時，可隨時用手機上的「快速存檔」按鍵儲存進度。~s~",
+        "hk": "~s~未執行任務時，可隨時用手機上的「快速存檔」按鍵儲存進度~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fam2aud.gxt2",
+        "hash": "0xDC93F328",
+        "en": "~z~You're not button mashing now, kid.",
+        "orig_tw": "~z~你現在沒辦法按鍵出絕招了，小子。",
+        "hk": "~z~你現在沒辦法按鍵出絕招了，小子"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0xA521B060",
+        "en": "Initiate the Snap when desired on a button press. The track piece will Snap to the closest available point.",
+        "orig_tw": "視需求使用按鍵貼齊。賽道會在有效的最接近點貼齊。",
+        "hk": "視需求使用按鍵貼齊。賽道會在有效的最接近點貼齊"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0B8E96A0",
+        "en": "MB6",
+        "orig_tw": "滑鼠按鍵6",
+        "hk": "滑鼠按鍵6"
+      }
+    ],
+    "登出": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x08FFAF00",
+        "en": "You have been signed out of Grand Theft Auto Online because your Xbox network account has been used to sign in on a different console. You will be returned to the Account Picker.",
+        "orig_tw": "您的µXboxµ網路帳戶被用來登入另一台主機，所以您已被登出µGrandµTheftµAutoµ線上模式，並將回到設定檔選擇器。",
+        "hk": "您的µXboxµ網絡帳戶被用來登入另一台主機，所以您已被登出µGrandµTheftµAutoµ線上模式，並將回到設定檔選擇器"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0C47FF99",
+        "en": "You were logged out of Rockstar Games.",
+        "orig_tw": "您已登出µRockstarµGames。",
+        "hk": "您已登出µRockstarµGames"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0CFAB7B6",
+        "en": "~BLIP_WARNING~ SIGNED OUT",
+        "orig_tw": "~BLIP_WARNING~ 已登出",
+        "hk": "~BLIP_WARNING~ 已登出"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0D51C366",
+        "en": "~BLIP_WARNING~ SIGNED OUT",
+        "orig_tw": "~BLIP_WARNING~ 已登出",
+        "hk": "~BLIP_WARNING~ 已登出"
+      }
+    ],
+    "相容": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0xA11F0C6E",
+        "en": "Note: Your race contains checkpoints which will respawn players in incompatible vehicles (eg. respawning as a car on an Air Checkpoint). Checkpoints with potentially problematic re",
+        "orig_tw": "請注意：您的競速中包含可以使玩家在不相容載具中重生的檢查點（例如，在空中檢查點以汽車的形式重生）。可能出現問題的重生檢查點會在製作器中顯示為橘色。",
+        "hk": "請注意：您的競速中包含可以使玩家在不相容載具中重生的檢查點（例如，在空中檢查點以汽車的形式重生）。可能出現問題的重生檢查點會在製作器中顯示為橘色"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0xC1F8D5D9",
+        "en": "Note: Your race contains checkpoints which would respawn players in incompatible vehicles (e.g. Respawning as a car on an Air Checkpoint). Any players respawning on these checkpoin",
+        "orig_tw": "請注意：您的競速中包含讓玩家重生在不相容載具的檢查點（例如：在空中檢查點重生為車輛）。任何在這些檢查點重生的玩家，將會重生在他們經過的最後一個合適的檢查點。導致不相容重生的檢查點在製作器中將會顯示為橘色。",
+        "hk": "請注意：您的競速中包含讓玩家重生在不相容載具的檢查點（例如：在空中檢查點重生為車輛）。任何在這些檢查點重生的玩家，將會重生在他們經過的最後一個合適的檢查點。導致不相容重生的檢查點在製作器中將會顯示為橘色"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x083363D7",
+        "en": "Timed out when matchmaking for a compatible GTA Online session to join.",
+        "orig_tw": "配對相容的µGTAµ線上模式戰局供您參與時發生逾時狀況。",
+        "hk": "配對相容的µGTAµ線上模式戰局供您參與時發生逾時狀況"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0E6FDE04",
+        "en": "Your Bodyguards are not engaged in a compatible activity.",
+        "orig_tw": "您的保鏢目前沒有參與任何相容的活動。",
+        "hk": "您的保鏢目前沒有參與任何相容的活動"
+      }
+    ],
+    "控制器": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/bsprep.gxt2",
+        "hash": "0x4C319F5B",
+        "en": "~s~Get to the ~y~signal box.",
+        "orig_tw": "~s~前往~y~號誌控制器 ~s~。",
+        "hk": "~s~前往~y~號誌控制器 ~s~"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x0A85F6B9",
+        "en": "Docks Control R",
+        "orig_tw": "右碼頭控制器",
+        "hk": "右碼頭控制器"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x1120E489",
+        "en": "Keypad Biolab",
+        "orig_tw": "控制器實驗室",
+        "hk": "控制器實驗室"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x941289D4",
+        "en": "Docks Control L",
+        "orig_tw": "左碼頭控制器",
+        "hk": "左碼頭控制器"
+      }
+    ],
+    "驗證": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x0F3DC369",
+        "en": "Set the comparison type for this lives condition when checking eligibility for the Modifier Set.~n~Equal is the highest priority, if there are multiple Modifier Sets being checked ",
+        "orig_tw": "設定驗證調整組合的資格時，在此項生命數條件要比較的類型。~n~如果玩家需要驗證多項調整組合，「等於」的優先等級最高。",
+        "hk": "設定驗證調整組合的資格時，在此項生命數條件要比較的類型。~n~如果玩家需要驗證多項調整組合，「等於」的優先等級最高"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x2098C323",
+        "en": "Score to Check",
+        "orig_tw": "驗證分數值",
+        "hk": "驗證分數值"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x4EEB4F46",
+        "en": "Set the amount of time that needs to have passed when checking eligibility for the Modifier Set.",
+        "orig_tw": "設定驗證調整組合的資格所要經過的時間。",
+        "hk": "設定驗證調整組合的資格所要經過的時間"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x60A29832",
+        "en": "Set the lives value to compare against when checking eligibility for the Modifier Set.",
+        "orig_tw": "設定驗證調整組合的資格所要比較的生命數值。",
+        "hk": "設定驗證調整組合的資格所要比較的生命數值"
+      }
+    ],
+    "視窗": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/fmmc.gxt2",
+        "hash": "0x1C81CBCA",
+        "en": "How the settings are applied can be seen in any Modifier Set menu with the summary window on the right.",
+        "orig_tw": "您可以在任何「調整組合」選單右側的摘要視窗中，查看設定的適用條件。",
+        "hk": "您可以在任何「調整組合」選單右側的摘要視窗中，查看設定的適用條件"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x18EC72D6",
+        "en": "Displays the game window on the desired monitor.",
+        "orig_tw": "將遊戲視窗顯示於欲使用的顯示器。",
+        "hk": "將遊戲視窗顯示於欲使用的顯示器"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x1D5614C3",
+        "en": "This window contains all of your uploaded videos. When you upload a video, you will enter your video's tags and description in this window.",
+        "orig_tw": "此視窗包含您所有上傳的影片。上傳影片時，您必須在此視窗中輸入影片標籤和描述。",
+        "hk": "此視窗包含您所有上傳的影片。上傳影片時，您必須在此視窗中輸入影片標籤和描述"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x2B8D6054",
+        "en": "Sets the type of window used to display the game.",
+        "orig_tw": "設定用來顯示遊戲的視窗模式。",
+        "hk": "設定用來顯示遊戲的視窗模式"
+      }
+    ],
+    "光線追蹤": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x115CEFD0",
+        "en": "Ray Traced Reflections",
+        "orig_tw": "光線追蹤反射效果",
+        "hk": "光線追蹤反射效果"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x1384F98B",
+        "en": "Ray Tracing Scene BVH Quality",
+        "orig_tw": "光線追蹤場景的包圍體階層品質",
+        "hk": "光線追蹤場景的包圍體階層質素"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x21FE9393",
+        "en": "Ray Traced Vehicles",
+        "orig_tw": "光線追蹤載具效果",
+        "hk": "光線追蹤載具效果"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x272E3692",
+        "en": "Enables rendering of ray traced reflections at the internal scene full resolution. This setting requires Ray Traced Reflections to be enabled.",
+        "orig_tw": "在內部場景以完整解析度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用。",
+        "hk": "在內部場景以完整解像度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用"
+      }
+    ],
+    "模糊": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0AB92733",
+        "en": "Blurring the lines between an automobile and an English aristocrat's mansion, this is a car that could even give a nu-metal fan an air of class and taste. The bumbling manufacturer",
+        "orig_tw": "汽車和英國貴族豪宅之間的界線，因為這款汽車而模糊了。此車款的設計，甚至可以讓後現代金屬迷多一點高級品味。裝模作樣的製造商以非常差勁的方式為這款車做了很爛的空氣動力設計，而且底盤還重得不得了，就連雙渦輪引擎都拉不太動，不過這就是英倫風情的精髓所在。",
+        "hk": "汽車和英國貴族豪宅之間的界線，因為這款汽車而模糊了。此車款的設計，甚至可以讓後現代金屬迷多一點高級品味。裝模作樣的製造商以非常差勁的方式為這款車做了很爛的空氣動力設計，而且底盤還重得不得了，就連雙渦輪引擎都拉不太動，不過這就是英倫風情的精髓所在"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x1752894A",
+        "en": "Motion Blur Strength",
+        "orig_tw": "動態模糊強度",
+        "hk": "動態模糊強度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x24AD9B9E",
+        "en": "Adjusts the intensity of the motion blur effect.",
+        "orig_tw": "調整動態模糊效果的強度。",
+        "hk": "調整動態模糊效果的強度"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x2FCF579B",
+        "en": "Unknowing The Truth",
+        "orig_tw": "模糊真理",
+        "hk": "模糊真理"
+      }
+    ],
+    "反射": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/ah3baud.gxt2",
+        "hash": "0x611AF731",
+        "en": "~z~That was a reflex!",
+        "orig_tw": "~z~那只是反射動作！",
+        "hk": "~z~那只是反射動作！"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x0026E7F8",
+        "en": "Adjusts the quality of water refraction, reflection, and physics.",
+        "orig_tw": "調整水折射、反射和物理的品質。",
+        "hk": "調整水折射、反射和物理的質素"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x115CEFD0",
+        "en": "Ray Traced Reflections",
+        "orig_tw": "光線追蹤反射效果",
+        "hk": "光線追蹤反射效果"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x272E3692",
+        "en": "Enables rendering of ray traced reflections at the internal scene full resolution. This setting requires Ray Traced Reflections to be enabled.",
+        "orig_tw": "在內部場景以完整解析度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用。",
+        "hk": "在內部場景以完整解像度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用"
+      }
+    ],
+    "材質": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x55FD9F58",
+        "en": "Innovative, high tech fabrics for watching sport in from Prolaps.",
+        "orig_tw": "愛露服飾，創意、高科技材質製作，最適合觀看運動比賽時穿著。",
+        "hk": "愛露服飾，創意、高科技材質製作，最適合觀看運動比賽時穿着"
+      },
+      {
+        "file": "update_update__x64_patch_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xB5E7B771",
+        "en": "Now that the private jet market is open to every middle-class American willing to harvest their children's organs for cash, you need a new way to stand out. Forget standard light-w",
+        "orig_tw": "既然現在美國的中產階級只要拿自己孩子的器官去賣就可以買私人噴射機了，想要更顯自己與眾不同，就得想想新法子。別用標準的輕量、高延展性、防火的航空結構材質了，現在您要用的是黃金！該是讓全世界知道您有多大牌的時候了！免費的香檳和雪茄應該會讓您的乘客嗨到連下次遇到太陽風暴時飛機會整個融化都無所謂。~n~~n~-µ適用飛彈鎖定干擾器（個人飛行載具限定）",
+        "hk": "既然現在美國的中產階級只要拿自己孩子的器官去賣就可以買私人噴射機了，想要更顯自己與眾不同，就得想想新法子。別用標準的輕量、高延展性、防火的航空結構材質了，現在您要用的是黃金！該是讓全世界知道您有多大牌的時候了！免費的香檳和雪茄應該會讓您的乘客嗨到連下次遇到太陽風暴時飛機會整個融化都無所謂。~n~~n~-µ適用導彈鎖定干擾器（個人飛行載具限定）"
+      },
+      {
+        "file": "update_update__x64_patch_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xF8AE8C13",
+        "en": "Underneath the hipster chic, you always suspected the Issi had a bad case of small car syndrome. Well, now the flat whites and ironic power pop are out, and the roll cage, carbon f",
+        "orig_tw": "您一定會懷疑，天威是不是空有騷包新潮的外型，骨子裡卻只是輛停車方便的小不點而已。但請看看：過氣的白咖啡和強力流行音樂已經消失不見，取而代之的則是防滾架、碳纖材質內裝，和渦輪增壓四汽缸引擎。總之別提起它的高度就好。~n~~n~-µ適用飛彈鎖定干擾器",
+        "hk": "您一定會懷疑，天威是不是空有騷包新潮的外型，骨子裏卻只是輛停車方便的小不點而已。但請看看：過氣的白咖啡和強力流行音樂已經消失不見，取而代之的則是防滾架、碳纖材質內裝，和渦輪增壓四汽缸引擎。總之別提起它的高度就好。~n~~n~-µ適用導彈鎖定干擾器"
+      },
+      {
+        "file": "update_x64_dlcpacks_mpheist_dlc__x64_data_lang_chinesedlc/global.gxt2",
+        "hash": "0xBABA51ED",
+        "en": "The Japanese-made Intruder was launched by Karin to compete in the same market as German high-performance luxury cars (i.e. by copying them exactly using substandard parts and sell",
+        "orig_tw": "日製入侵者是卡林的另一款車型，主要就是衝著與德國高性能豪華汽車對打而來µ(也就是完全複製對手的車型設計，不過使用次等材質，而且售價也折半)。",
+        "hk": "日製入侵者是卡林的另一款車型，主要就是衝着與德國高性能豪華汽車對打而來µ(也就是完全複製對手的車型設計，不過使用次等材質，而且售價也折半)"
+      }
+    ],
+    "資料夾": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x10F14CB1",
+        "en": "The selected save game data cannot be loaded because it is damaged. There may be a valid backup save game for your GTA5 profile in your Documents folder.",
+        "orig_tw": "已選擇的儲存遊戲資料已經損毀，所以無法載入。在「文件」資料夾中可能有您µGTA5µ設定檔可用的有效備份儲存遊戲。",
+        "hk": "已選擇的儲存遊戲資料已經損毀，所以無法載入。在「文件」資料夾中可能有您µGTA5µ設定檔可用的有效備份儲存遊戲"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x20CDAB8B",
+        "en": "Two save game files with the same name exist in this folder.",
+        "orig_tw": "此資料夾中有兩個相同檔名的遊戲存檔。",
+        "hk": "此資料夾中有兩個相同檔名的遊戲存檔"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x3118256D",
+        "en": "The most recent save game appears to be damaged and cannot be loaded. There may be a valid backup save game for your GTA5 profile in your Documents folder.",
+        "orig_tw": "最新儲存的遊戲似乎已經損毀，所以無法載入。在「文件」資料夾中可能有您µGTA5µ設定檔可用的有效備份儲存遊戲。",
+        "hk": "最新儲存的遊戲似乎已經損毀，所以無法載入。在「文件」資料夾中可能有您µGTA5µ設定檔可用的有效備份儲存遊戲"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x3C8283B2",
+        "en": "More files than expected in the save game folder for this profile.",
+        "orig_tw": "此設定檔的遊戲儲存資料夾中的檔案數量超出預期。",
+        "hk": "此設定檔的遊戲儲存資料夾中的檔案數量超出預期"
+      }
+    ],
+    "搖桿": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/cst2aud.gxt2",
+        "hash": "0xC3A6DAC3",
+        "en": "~z~You can use the sticks to move the camera, zoom in and out.",
+        "orig_tw": "~z~你可以用搖桿移動或縮放相機。",
+        "hk": "~z~你可以用搖桿移動或縮放相機"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x007114A2",
+        "en": "L - STICK (PRESS)",
+        "orig_tw": "左搖桿（按）",
+        "hk": "左搖桿（按）"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x24D2E4C2",
+        "en": "R - STICK (DIRECTION)",
+        "orig_tw": "右搖桿（方向）",
+        "hk": "右搖桿（方向）"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x6AC0016C",
+        "en": "R - STICK (PRESS)",
+        "orig_tw": "右搖桿（按）",
+        "hk": "右搖桿（按）"
+      }
+    ],
+    "畫質": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x2491D810",
+        "en": "High Detail Streaming While Flying",
+        "orig_tw": "飛行時啟用高畫質串流",
+        "hk": "飛行時啟用高畫質串流"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/lfi_f.gxt2",
+        "hash": "0x74978431",
+        "en": "The Sloppy Poppy meltdown continues! And Team Beverly was there to capture in all in HD!",
+        "orig_tw": "放蕩波比的名聲大崩壞還在持續！比佛利隊在場以高畫質捕捉一切！",
+        "hk": "放蕩波比的名聲大崩壞還在持續！比華利隊在場以高畫質捕捉一切！"
+      },
+      {
+        "file": "update_x64_dlcpacks_mp2024_02_dlc__x64_data_lang_chinesedlc/x24jau.gxt2",
+        "hash": "0x0538D845",
+        "en": "~z~Alright, receiving scan now. High definition Trotman is hard to look at.",
+        "orig_tw": "~z~好，正在接收掃描。高畫質的托特曼好噁。",
+        "hk": "~z~好，正在接收掃描。高畫質的托特曼好噁"
+      },
+      {
+        "file": "update_x64_dlcpacks_mp2024_02_dlc__x64_data_lang_chinesedlc/x24jau.gxt2",
+        "hash": "0x5B27E0FA",
+        "en": "~z~I do not want to see you obliterated in ultra-high definition...",
+        "orig_tw": "~z~我不想用超高畫質看你被幹掉的畫面......",
+        "hk": "~z~我不想用超高畫質看你被幹掉的畫面......"
+      }
+    ],
+    "環境光遮蔽": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x4314D1B5",
+        "en": "Creates shadows where two surfaces meet. Sets the technique used for ambient occlusion. This setting has no effect when ray traced ambient occlusion is enabled.",
+        "orig_tw": "在兩個表面相接處產生陰影。設定用於環境光遮蔽的技術。當光線追蹤環境光遮蔽啟用時，此設定無效果。",
+        "hk": "在兩個表面相接處產生陰影。設定用於環境光遮蔽的技術。當光線追蹤環境光遮蔽啟用時，此設定無效果"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x73DB923D",
+        "en": "Creates shadows where two surfaces meet. Adjusts the quality of ray traced ambient occlusion and the distance at which ambient occlusion is applied.",
+        "orig_tw": "在兩個表面相接處產生陰影。調整光線追蹤環境光遮蔽的品質，以及應用環境光遮蔽的距離。",
+        "hk": "在兩個表面相接處產生陰影。調整光線追蹤環境光遮蔽的質素，以及應用環境光遮蔽的距離"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xAC1F0F26",
+        "en": "HBAO",
+        "orig_tw": "水平環境光遮蔽",
+        "hk": "水平環境光遮蔽"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xC3C05E40",
+        "en": "Ray Traced Ambient Occlusion",
+        "orig_tw": "光線追蹤環境光遮蔽",
+        "hk": "光線追蹤環境光遮蔽"
+      }
+    ],
+    "著色": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x11739C25",
+        "en": "Shader Quality",
+        "orig_tw": "著色器品質",
+        "hk": "著色器質素"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/kungaud.gxt2",
+        "hash": "0xE49F318F",
+        "en": "~z~Fighting evil in multi-colored",
+        "orig_tw": "~z~穿著色彩繽紛、",
+        "hk": "~z~穿著色彩繽紛、"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/global.gxt2",
+        "hash": "0x11739C25",
+        "en": "Shader Quality",
+        "orig_tw": "著色器品質",
+        "hk": "著色器質素"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/kungaud.gxt2",
+        "hash": "0xE49F318F",
+        "en": "~z~Fighting evil in multi-colored",
+        "orig_tw": "~z~穿著色彩繽紛、",
+        "hk": "~z~穿著色彩繽紛、"
+      }
+    ],
+    "顯示卡": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x7A8614C2",
+        "en": "Using more than your allotted graphics card memory can result in serious performance drops and stability issues. Proceed with caution.",
+        "orig_tw": "請注意！使用超過您顯示卡的記憶體可能會造成效能及穩定度的減退。",
+        "hk": "請注意！使用超過您顯示卡的記憶體可能會造成效能及穩定度的減退"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xCC5B6C80",
+        "en": "Video Memory Exceeded. The selected settings require more video memory than is available on your current graphics card. Please lower your settings.",
+        "orig_tw": "已超過視訊記憶體限制。目前設定需求的視訊記憶體超過了顯示卡所具備的記憶體大小。請降低您的設定。",
+        "hk": "已超過視訊記憶體限制。目前設定需求的視訊記憶體超過了顯示卡所具備的記憶體大小。請降低您的設定"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/global.gxt2",
+        "hash": "0x7A8614C2",
+        "en": "Using more than your allotted graphics card memory can result in serious performance drops and stability issues. Proceed with caution.",
+        "orig_tw": "請注意！使用超過您顯示卡的記憶體可能會造成效能及穩定度的減退。",
+        "hk": "請注意！使用超過您顯示卡的記憶體可能會造成效能及穩定度的減退"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/global.gxt2",
+        "hash": "0xCC5B6C80",
+        "en": "Video Memory Exceeded. The selected settings require more video memory than is available on your current graphics card. Please lower your settings.",
+        "orig_tw": "已超過視訊記憶體限制。目前設定需求的視訊記憶體超過了顯示卡所具備的記憶體大小。請降低您的設定。",
+        "hk": "已超過視訊記憶體限制。目前設定需求的視訊記憶體超過了顯示卡所具備的記憶體大小。請降低您的設定"
+      }
+    ],
+    "垂直同步": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x51ACB942",
+        "en": "Sets the maximum frame rate (frames per second). When enabled, it is recommended to set VSync to \"Off\" for the best experience.",
+        "orig_tw": "設定最高影格率（每秒影格數）。啟用時，建議將垂直同步設為「關」，以達到最佳體驗。",
+        "hk": "設定最高影格率（每秒影格數）。啟用時，建議將垂直同步設為「關」，以達到最佳體驗"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0xFB0E70C2",
+        "en": "VSync",
+        "orig_tw": "垂直同步",
+        "hk": "垂直同步"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/global.gxt2",
+        "hash": "0xFB0E70C2",
+        "en": "VSync",
+        "orig_tw": "垂直同步",
+        "hk": "垂直同步"
+      }
+    ],
+    "影格": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x086F7743",
+        "en": "Sets the method used for frame generation to boost frame rate. Hardware-accelerated GPU scheduling must be enabled. The \"Fullscreen\" Screen Type setting is not supported.",
+        "orig_tw": "設定畫格生成所使用的方法以增強影格率。需要硬體加速µGPUµ排程被啟用。不支援「全螢幕」的顯示模式類型。",
+        "hk": "設定幀生成所使用的方法以增強影格率。需要硬件加速µGPUµ排程被啟用。不支援「全屏幕」的顯示模式類型"
+      },
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x51ACB942",
+        "en": "Sets the maximum frame rate (frames per second). When enabled, it is recommended to set VSync to \"Off\" for the best experience.",
+        "orig_tw": "設定最高影格率（每秒影格數）。啟用時，建議將垂直同步設為「關」，以達到最佳體驗。",
+        "hk": "設定最高影格率（每秒影格數）。啟用時，建議將垂直同步設為「關」，以達到最佳體驗"
+      }
+    ],
+    "著色器": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x11739C25",
+        "en": "Shader Quality",
+        "orig_tw": "著色器品質",
+        "hk": "著色器質素"
+      },
+      {
+        "file": "x64b__data_lang_chinese_rel/global.gxt2",
+        "hash": "0x11739C25",
+        "en": "Shader Quality",
+        "orig_tw": "著色器品質",
+        "hk": "著色器質素"
+      }
+    ],
+    "哭么": [
+      {
+        "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2",
+        "hash": "0x4A77B254",
+        "en": "~z~Shit! More here!",
+        "orig_tw": "~z~哭么！更多人來了！",
+        "hk": "~z~哭么！更多人來了！"
+      },
+      {
+        "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowfiau.gxt2",
+        "hash": "0x73E07098",
+        "en": "~z~Oh shit, it's the Vagos,",
+        "orig_tw": "~z~哭么，是維戈斯幫的，",
+        "hk": "~z~哭么，是維戈斯幫的，"
+      }
+    ],
+    "銳化": [
+      {
+        "file": "update_update2__x64_data_lang_chinese_rel/global.gxt2",
+        "hash": "0x51A8135A",
+        "en": "Adjusts the image sharpening intensity.",
+        "orig_tw": "調整影像銳化強度。",
+        "hk": "調整影像銳化強度"
+      }
+    ]
+  },
+  "enhanced_keyword_samples": [
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "ah3baud.gxt2",
+      "hash": "0x611AF731",
+      "en": "~z~That was a reflex!",
+      "orig_tw": "~z~那只是反射動作！",
+      "hk": "~z~那只是反射動作！"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "armsaud.gxt2",
+      "hash": "0x6293C93A",
+      "en": "~z~Diversification, the only way to survive in today's shadow economy.",
+      "orig_tw": "~z~多樣化經營，是現在這種黯淡景氣下唯一的生存之道。",
+      "hk": "~z~多樣化經營，是現在這種黯淡景氣下唯一的生存之道"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "clo_mnu.gxt2",
+      "hash": "0x0AC92AC7",
+      "en": "UPSCALE ARMOR",
+      "orig_tw": "高檔護甲",
+      "hk": "高檔護甲"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "clo_mnu.gxt2",
+      "hash": "0x4025EC05",
+      "en": "Upscale Armor",
+      "orig_tw": "高檔護甲",
+      "hk": "高檔護甲"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "d1aud.gxt2",
+      "hash": "0x62C40865",
+      "en": "~z~The folks waging outsourced shadow wars in twenty countries around the globe,",
+      "orig_tw": "~z~你是說在受雇全球二十個國家暗中發動戰爭，",
+      "hk": "~z~你是說在受雇全球二十個國家暗中發動戰爭，"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fbi1aud.gxt2",
+      "hash": "0x7FBE7A01",
+      "en": "~z~There's a big target out there. Something in the shadows. The data... algorithms are reading off the charts.",
+      "orig_tw": "~z~那裡有個重要的目標，有什麼東西在暗中進行。資料......運算讀取到的數據都破表了。",
+      "hk": "~z~那裏有個重要的目標，有甚麼東西在暗中進行。資料......運算讀取到的數據都破表了"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fbis4au.gxt2",
+      "hash": "0x038EE11D",
+      "en": "~z~I'm your shadow, Michael.",
+      "orig_tw": "~z~我會像影子一樣跟著你，麥可。",
+      "hk": "~z~我會像影子一樣跟着你，米高"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fmmc.gxt2",
+      "hash": "0x0179615A",
+      "en": "Shadow",
+      "orig_tw": "暗影",
+      "hk": "暗影"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fmmc.gxt2",
+      "hash": "0x26295405",
+      "en": "Shadow",
+      "orig_tw": "陰影",
+      "hk": "陰影"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fmmc.gxt2",
+      "hash": "0x28119C0D",
+      "en": "Shadow Terrain",
+      "orig_tw": "陰影地勢",
+      "hk": "陰影地勢"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "fmmc.gxt2",
+      "hash": "0xDC89047F",
+      "en": "An HSW Race is a race that uses vehicles upgraded using Hao's Special Works mods.",
+      "orig_tw": "阿浩特製改裝競速是使用阿浩特製改裝的升級載具競速。",
+      "hk": "阿浩特製改裝競速是使用阿浩特製改裝的升級載具競速"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x00266AED",
+      "en": "This vehicle can be upgraded by Hao's Special Works. It is available to purchase from legendarymotorsport.net",
+      "orig_tw": "這輛載具可在阿浩特製改裝升級。您可以在µlegendarymotorsport.netµ購買此載具",
+      "hk": "這輛載具可在阿浩特製改裝升級。您可以在µlegendarymotorsport.netµ購買此載具"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0026E7F8",
+      "en": "Adjusts the quality of water refraction, reflection, and physics.",
+      "orig_tw": "調整水折射、反射和物理的品質。",
+      "hk": "調整水折射、反射和物理的質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0241D855",
+      "en": "Complete Operation Paper Trail Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「飛跡行動」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「飛跡行動」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x025554CE",
+      "en": "Complete Smuggler's Run Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「走私大暴走」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「走私大暴走」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x04B5CE40",
+      "en": "Shadow Silver",
+      "orig_tw": "暗影銀",
+      "hk": "暗影銀"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0682F5F9",
+      "en": "Complete After Hours Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「不夜洛聖都」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「不夜洛聖都」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x06D3F67F",
+      "en": "You have unclaimed Career Progress rewards. Access Career in the Pause Menu to claim these.",
+      "orig_tw": "您有尚未領取的生涯進度獎勵。前往暫停選單中的「生涯」領取獎勵。",
+      "hk": "您有尚未領取的生涯進度獎勵。前往暫停選單中的「生涯」領取獎勵"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0713E857",
+      "en": "Unavailable. Collect Hao's car from his garage in Vinewood and use it to beat his par time in order to unlock Hao's Special Works Upgrade Service.",
+      "orig_tw": "無法使用。到阿浩位於好麥塢的車庫拿他的車，並以這輛車打破阿浩的標準時間，即可解鎖阿浩特製改裝的升級服務。",
+      "hk": "無法使用。到阿浩位於維恩活的車庫拿他的車，並以這輛車打破阿浩的標準時間，即可解鎖阿浩特製改裝的升級服務"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x086F7743",
+      "en": "Sets the method used for frame generation to boost frame rate. Hardware-accelerated GPU scheduling must be enabled. The \"Fullscreen\" Screen Type setting is not supported.",
+      "orig_tw": "設定畫格生成所使用的方法以增強影格率。需要硬體加速µGPUµ排程被啟用。不支援「全螢幕」的顯示模式類型。",
+      "hk": "設定幀生成所使用的方法以增強影格率。需要硬件加速µGPUµ排程被啟用。不支援「全屏幕」的顯示模式類型"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x098F2D3B",
+      "en": "Complete Tier 4 in 25 areas of Career Progress to unlock this item.",
+      "orig_tw": "在生涯進度的µ25µ個區塊完成第µ4µ級以解鎖此項目。",
+      "hk": "在生涯進度的µ25µ個區塊完成第µ4µ級以解鎖此項目"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0A3CE752",
+      "en": "Manage your GTA Online characters. You can rename or delete your existing characters, or create a new one. You can have up to two characters in GTA Online.~n~~n~Visit ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~ for more information about v",
+      "orig_tw": "管理您的µGTAµ線上模式角色。您可以重新命名或刪除現有角色，也可以建立新角色。您在µGTAµ線上模式中最多可擁有兩個角色。~n~~n~請造訪µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~，了解如何查看µGTAµ線上模式角色的生涯進度。",
+      "hk": "管理您的µGTAµ線上模式角色。您可以重新命名或刪除現有角色，也可以建立新角色。您在µGTAµ線上模式中最多可擁有兩個角色。~n~~n~請造訪µ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com~s~，了解如何查看µGTAµ線上模式角色的生涯進度"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0F359786",
+      "en": "Complete Tier 4 in 35 areas of Career Progress.",
+      "orig_tw": "在生涯進度的µ35µ個區塊完成第µ4µ級。",
+      "hk": "在生涯進度的µ35µ個區塊完成第µ4µ級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0FAFDFF7",
+      "en": "An error has occurred with BattlEye: Unknown error",
+      "orig_tw": "BattlEyeµ發生錯誤：未知的錯誤",
+      "hk": "BattlEyeµ發生錯誤：未知的錯誤"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x0FFD1521",
+      "en": "You were blocked by BattlEye.",
+      "orig_tw": "BattlEyeµ已將您封鎖。",
+      "hk": "BattlEyeµ已將您封鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x115CEFD0",
+      "en": "Ray Traced Reflections",
+      "orig_tw": "光線追蹤反射效果",
+      "hk": "光線追蹤反射效果"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1384F98B",
+      "en": "Ray Tracing Scene BVH Quality",
+      "orig_tw": "光線追蹤場景的包圍體階層品質",
+      "hk": "光線追蹤場景的包圍體階層質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x145FC98D",
+      "en": "An upgrade is now available for the Declasse Vigero ZX Convertible at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出絕緻活力夠µZXµ敞篷版的升級。",
+      "hk": "阿浩特製改裝現已推出絕緻活力夠µZXµ敞篷版的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x14768D43",
+      "en": "Complete Adversary Modes Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「競爭模式」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「競爭模式」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x15BE2D53",
+      "en": "Hao's Special Works Modification",
+      "orig_tw": "阿浩特製改裝項目",
+      "hk": "阿浩特製改裝項目"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x16865AC9",
+      "en": "CAREER PROGRESS CAPS, BACK",
+      "orig_tw": "進度獎勵鴨舌帽（反戴）",
+      "hk": "進度獎勵鴨舌帽（反戴）"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x17B5274B",
+      "en": "Carbon Shadow",
+      "orig_tw": "神秘幽影 - 碳纖型",
+      "hk": "神秘幽影 - 碳纖型"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x17F0071A",
+      "en": "An upgrade is now available for the Pegassi Horus at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出佩嘉西荷魯斯的升級。",
+      "hk": "阿浩特製改裝現已推出佩嘉西荷魯斯的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x18915645",
+      "en": "You were kicked from the session by BattlEye: ~1~",
+      "orig_tw": "BattlEyeµ已將您踢出戰局：~1~",
+      "hk": "BattlEyeµ已將您踢出戰局：~1~"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x19C1AD65",
+      "en": "Anisotropic Filtering",
+      "orig_tw": "各向異性過濾",
+      "hk": "各向異性過濾"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1A724F0A",
+      "en": "An error has occurred with BattlEye: Unknown error: ~a~",
+      "orig_tw": "BattlEyeµ發生錯誤：未知的錯誤：~a~",
+      "hk": "BattlEyeµ發生錯誤：未知的錯誤：~a~"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1AC3AE7E",
+      "en": "An upgrade is now available for the Bravado Buffalo EVX at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出冒險家猛牛µEVXµ的升級。",
+      "hk": "阿浩特製改裝現已推出冒險家猛牛µEVXµ的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1B3BDCAE",
+      "en": "No matter where you are in the city, you're in Hao's house. So buckle up and pop your Dollar Pills haul: it's time to gain some ground and smash some records. Time trial for Hao's Special Works vehicles only.",
+      "orig_tw": "不管您在城裡何處，都是阿浩的場子。繫好安全帶，吞些錢幣製藥的貨：準備上路奔馳，打破紀錄。阿浩特製改裝載具專屬時間挑戰賽。",
+      "hk": "不管您在城裏何處，都是阿浩的場子。繫好安全帶，吞些錢幣製藥的貨：準備上路奔馳，打破紀錄。阿浩特製改裝載具專屬時間挑戰賽"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1D259143",
+      "en": "Complete Heists Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「搶劫任務」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「搶劫任務」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x1FA59391",
+      "en": "The Shadow",
+      "orig_tw": "如影隨形",
+      "hk": "如影隨形"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x26E7D16F",
+      "en": "Complete Oscar Guzman Flies Again Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「奧斯卡．格茲曼重返天際」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「奧斯卡．格茲曼重返天際」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x272E3692",
+      "en": "Enables rendering of ray traced reflections at the internal scene full resolution. This setting requires Ray Traced Reflections to be enabled.",
+      "orig_tw": "在內部場景以完整解析度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用。",
+      "hk": "在內部場景以完整解像度啟用光線追蹤反射效果。此設定需要光線追蹤反射效果被啟用"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x27CFF8EC",
+      "en": "Second Ray Traced Global Illumination Bounce",
+      "orig_tw": "次要光線追蹤全域照明反彈",
+      "hk": "次要光線追蹤全域照明反彈"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x285BFE74",
+      "en": "CAREER PROGRESS CAPS, FWD",
+      "orig_tw": "進度獎勵鴨舌帽（正戴）",
+      "hk": "進度獎勵鴨舌帽（正戴）"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x28F24ADB",
+      "en": "An upgrade is now available for the Penaud La Coureuse at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出佩諾奔馳者的升級。",
+      "hk": "阿浩特製改裝現已推出佩諾奔馳者的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x29B63393",
+      "en": "This vehicle can be upgraded by Hao's Special Works. It is available to purchase from warstock-cache-and-carry.com",
+      "orig_tw": "這輛載具可在阿浩特製改裝升級。您可以在µwarstock-cache-and-carry.comµ購買此載具",
+      "hk": "這輛載具可在阿浩特製改裝升級。您可以在µwarstock-cache-and-carry.comµ購買此載具"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x29C39892",
+      "en": "Enables long shadows during sunset and sunrise.",
+      "orig_tw": "啟用日出和日落時的長陰影效果。",
+      "hk": "啟用日出和日落時的長陰影效果"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2AD77BE5",
+      "en": "There are time trials, and then there are HSW time trials. The difference? Just check your speedometer as you nosedive into the Vespucci Beach public bathrooms. Time trial for Hao's Special Works vehicles only.",
+      "orig_tw": "時間挑戰賽跟阿浩特製改裝時間挑戰賽的差別是？看您衝進威斯普奇海灘公廁時的計速表就知道了。阿浩特製改裝載具專屬時間挑戰賽。",
+      "hk": "時間挑戰賽跟阿浩特製改裝時間挑戰賽的差別是？看您衝進韋斯普奇海灘公廁時的計速表就知道了。阿浩特製改裝載具專屬時間挑戰賽"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2B56F0CE",
+      "en": "Darnell Bros garment factory is prepped for a brand-new shadow operation. Work with Jodi Marshall and Pavel to gain backdoor access to federal files and hit every major authority in the state.",
+      "orig_tw": "準備在達尼爾兄弟成衣工廠展開一場全新的影子行動。與喬蒂．馬紹爾和帕沃攜手合作，走後門取得聯邦的檔案，鎖定本州的大咖們一一下手。",
+      "hk": "準備在達尼爾兄弟成衣工廠展開一場全新的影子行動。與喬蒂．馬紹爾和巴維爾攜手合作，走後門取得聯邦的檔案，鎖定本州的大咖們一一下手"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2BC28545",
+      "en": "CAREER PROGRESS TOPS",
+      "orig_tw": "進度獎勵上衣",
+      "hk": "進度獎勵上衣"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2BCD02B7",
+      "en": "Career Progress Caps, Forward",
+      "orig_tw": "進度獎勵鴨舌帽（正戴）",
+      "hk": "進度獎勵鴨舌帽（正戴）"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2C78A8E6",
+      "en": "The Shadow Outfit",
+      "orig_tw": "如影隨形套裝",
+      "hk": "如影隨形套裝"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2D43736B",
+      "en": "Complete Tier 4 in 10 areas of Career Progress to unlock this item.",
+      "orig_tw": "在生涯進度的µ10µ個區塊完成第µ4µ級以解鎖此項目。",
+      "hk": "在生涯進度的µ10µ個區塊完成第µ4µ級以解鎖此項目"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2DCBD46A",
+      "en": "Frame Generator",
+      "orig_tw": "畫格生成",
+      "hk": "幀生成"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x2F65EEBA",
+      "en": "Once upon a time, Darnell Bros garment factory launched the greatest heist Los Santos had ever known. Now, this legendary HQ is prepped for a brand-new shadow operation. The crew: one ex-FIB operative and one excited submariner, armed with ",
+      "orig_tw": "很久以前，洛聖都最偉大的搶劫計畫就在達尼爾兄弟成衣工廠展開。現在，一場全新的影子行動即將在這座傳奇的總部展開。成員包括：一位前µFIBµ行動探員和一位興奮的潛水艇員。他們能走後門取得聯邦的檔案，準備鎖定本州的大咖們一一下手。與前探員喬蒂．馬紹爾和舵手帕沃一起秘密行動、偷取軍事機密、揭發µIAAµ的貪腐內幕、找回失竊的藝術品，並搞垮市值數十億元的大企業。",
+      "hk": "很久以前，洛聖都最偉大的搶劫計劃就在達尼爾兄弟成衣工廠展開。現在，一場全新的影子行動即將在這座傳奇的總部展開。成員包括：一位前µFIBµ行動探員和一位興奮的潛水艇員。他們能走後門取得聯邦的檔案，準備鎖定本州的大咖們一一下手。與前探員喬蒂．馬紹爾和舵手巴維爾一起秘密行動、偷取軍事機密、揭發µIAAµ的貪腐內幕、找回失竊的藝術品，並搞垮市值數十億元的大企業"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x30860474",
+      "en": "Reflection MSAA",
+      "orig_tw": "反射效果µMSAA",
+      "hk": "反射效果µMSAA"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x30A2DA03",
+      "en": "HAO'S SPECIAL WORKS",
+      "orig_tw": "阿浩特製改裝",
+      "hk": "阿浩特製改裝"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x30D84967",
+      "en": "Complete San Andreas Mercenaries Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「聖安地列斯傭兵」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「聖安地列斯傭兵」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x31E75AF5",
+      "en": "Ray Traced Global Illumination",
+      "orig_tw": "光線追蹤全域照明",
+      "hk": "光線追蹤全域照明"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x32313D35",
+      "en": "Complete The Doomsday Heist Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「末日搶劫」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「末日搶劫」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x34117672",
+      "en": "HDR Calibration",
+      "orig_tw": "HDRµ調校",
+      "hk": "HDRµ調校"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x353F9F8F",
+      "en": "Adjusts the shadow quality of the sun, moon, and local lights. This setting also affects the types of objects that can cast shadows, like clouds and particles.",
+      "orig_tw": "調整太陽、月亮與所在地燈光的陰影品質。此設定也會影響可以投射陰影的物件類型，例如雲和粒子。",
+      "hk": "調整太陽、月亮與所在地燈光的陰影質素。此設定也會影響可以投射陰影的物件類型，例如雲和粒子"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x3611F0C4",
+      "en": "Complete Money Fronts Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「金流錢線」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「金流錢線」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x3778ABA6",
+      "en": "One free Hao's Special Works upgrade.",
+      "orig_tw": "一項免費的阿浩特製改裝升級。",
+      "hk": "一項免費的阿浩特製改裝升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x37FAF1CF",
+      "en": "Looking for luxury? Then you need Italian marble flooring so perfectly polished that, when you're not looking at your beautiful cars, you're flirting with your beautiful reflection. Narcissism isn't a disorder. It's a personality.",
+      "orig_tw": "追求奢華？那您需要拋光至極致的義大利大理石地板。讓您沒在盯著那些美麗車子看的時候，就是在跟自己的美麗倒影調情。自戀並不是一種疾病，而是一種個性。",
+      "hk": "追求奢華？那您需要拋光至極致的義大利大理石地板。讓您沒在盯着那些美麗車子看的時候，就是在跟自己的美麗倒影調情。自戀並不是一種疾病，而是一種個性"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4042376D",
+      "en": "An upgrade is now available for the Principe Deveste Eight at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出準則強滅捌的升級。",
+      "hk": "阿浩特製改裝現已推出準則強滅捌的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4314D1B5",
+      "en": "Creates shadows where two surfaces meet. Sets the technique used for ambient occlusion. This setting has no effect when ray traced ambient occlusion is enabled.",
+      "orig_tw": "在兩個表面相接處產生陰影。設定用於環境光遮蔽的技術。當光線追蹤環境光遮蔽啟用時，此設定無效果。",
+      "hk": "在兩個表面相接處產生陰影。設定用於環境光遮蔽的技術。當光線追蹤環境光遮蔽啟用時，此設定無效果"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x43BD11F3",
+      "en": "Complete Further Adventures in Finance and Felony Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「富貴險中求」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「富貴險中求」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x43C7CF9E",
+      "en": "Race through the checkpoints ~HUD_COLOUR_YELLOW~~BLIP_OBJECTIVE~~s~ to Cypress Flats and beat Hao's time to receive a free upgrade for Hao's Special Works at his mod shop inside the LS Car Meet.",
+      "orig_tw": "全速通過所有檢查點µ~HUD_COLOUR_YELLOW~~BLIP_OBJECTIVE~~s~µ到達扁柏平地，只要打破阿浩的時間紀錄，即可在洛聖都車聚的阿浩特製改裝商店免費獲得一個升級項目。",
+      "hk": "全速通過所有檢查點µ~HUD_COLOUR_YELLOW~~BLIP_OBJECTIVE~~s~µ到達柏樹平地，只要打破阿浩的時間紀錄，即可在洛聖都車聚的阿浩特製改裝商店免費獲得一個升級項目"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x44C1C87D",
+      "en": "Your current reward ~a~~s~ must be collected before claiming this vehicle from Career Progress.",
+      "orig_tw": "您必須先取得目前的獎勵「~a~~s~」，才能在生涯進度領取此載具。",
+      "hk": "您必須先取得目前的獎勵「~a~~s~」，才能在生涯進度領取此載具"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x44D4C2EE",
+      "en": "Hao's Special Works content unlocked:~n~- HSW Race Series~n~- HSW Time Trials~n~- White HSW Racing Tee",
+      "orig_tw": "已解鎖的阿浩特製改裝內容：~n~-µ阿浩特製改裝競速系列賽~n~-µ阿浩特製改裝時間挑戰賽~n~-µ阿浩特製改裝白色競速µTµ恤",
+      "hk": "已解鎖的阿浩特製改裝內容：~n~-µ阿浩特製改裝競速系列賽~n~-µ阿浩特製改裝時間挑戰賽~n~-µ阿浩特製改裝白色競速µTµ恤"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x450CDD9C",
+      "en": "BattlEye requires a restart to play GTA Online. Please restart Grand Theft Auto V.",
+      "orig_tw": "BattlEyeµ需要重新啟動才能遊玩µGTAµ線上模式。請重新啟動µGrandµTheftµAutoµV。",
+      "hk": "BattlEyeµ需要重新啟動才能遊玩µGTAµ線上模式。請重新啟動µGrandµTheftµAutoµV"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x47F67469",
+      "en": "Hao's Special Works service allows you to upgrade select existing vehicles, like the Turismo Classic, into HSW custom variants.",
+      "orig_tw": "阿浩特製改裝服務能讓您將特定已推出的載具，像是經典披治，升級為阿浩特製改裝客製化版本。",
+      "hk": "阿浩特製改裝服務能讓您將特定已推出的載具，像是經典披治，升級為阿浩特製改裝自訂版本"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x485BE9D0",
+      "en": "Complete The Diamond Casino & Resort Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「鑽石賭場度假村」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「鑽石賭場度假村」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x48B89C64",
+      "en": "BattlEye requires an update to play GTA Online. Please restart Grand Theft Auto V.",
+      "orig_tw": "BattlEyeµ需要更新才能遊玩µGTAµ線上模式。請重新啟動µGrandµTheftµAutoµV。",
+      "hk": "BattlEyeµ需要更新才能遊玩µGTAµ線上模式。請重新啟動µGrandµTheftµAutoµV"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x49F73F0B",
+      "en": "Career Progress Caps, Backward",
+      "orig_tw": "進度獎勵鴨舌帽（反戴）",
+      "hk": "進度獎勵鴨舌帽（反戴）"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4B424AB2",
+      "en": "An upgrade is now available for the Declasse Tampa GT at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出絕緻坦帕µGTµ的升級。",
+      "hk": "阿浩特製改裝現已推出絕緻坦帕µGTµ的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4BFE7808",
+      "en": "Increases the draw distance of shadows beyond the recommended limits. Enabling this setting requires \"Very High\" shadow quality.",
+      "orig_tw": "將陰影的繪製距離增加至超出建議上限。啟用此設定需要「非常高」的陰影品質。",
+      "hk": "將陰影的繪製距離增加至超出建議上限。啟用此設定需要「非常高」的陰影質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4E080762",
+      "en": "Performance RT",
+      "orig_tw": "效能配合光線追蹤",
+      "hk": "效能配合光線追蹤"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x4ECD134A",
+      "en": "Unlocks ray tracing features on supported GPUs.",
+      "orig_tw": "解鎖支援的µGPUµ的光線追蹤功能。",
+      "hk": "解鎖支援的µGPUµ的光線追蹤功能"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x50BF376E",
+      "en": "Complete Racing Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「競速」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「競速」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5127018A",
+      "en": "AMD FSR 3 Frame Generation Mode",
+      "orig_tw": "AMD FSR 3 畫格生成模式",
+      "hk": "AMD FSR 3 幀生成模式"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x53973453",
+      "en": "Complete Arena War Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「決戰鬥技場」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「決戰鬥技場」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5445E9EC",
+      "en": "Upscale Armor",
+      "orig_tw": "高檔護甲",
+      "hk": "高檔護甲"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x54C56C04",
+      "en": "Push Hao's Special Works vehicles to the limit in a series of breakneck HSW Races.",
+      "orig_tw": "在一系列風馳電掣、驚險刺激的阿浩特製改裝競速中，將阿浩特製改裝載具催到極限。",
+      "hk": "在一系列風馳電掣、驚險刺激的阿浩特製改裝競速中，將阿浩特製改裝載具催到極限"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x569031A9",
+      "en": "Frame Generation Mode",
+      "orig_tw": "畫格生成模式",
+      "hk": "幀生成模式"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x58696280",
+      "en": "Complete Los Santos Drug Wars Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「洛聖都毒梟大戰」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「洛聖都毒梟大戰」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5A3E6064",
+      "en": "Complete Weapons Expert Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「武器專家」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「武器專家」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5B3B3012",
+      "en": "Complete Deathmatches Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「死鬥遊戲」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「死鬥遊戲」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5BD1BE41",
+      "en": "Simulates indirect light from light sources. Adjusts the quality of ray traced global illumination and the distance at which global illumination is applied in the scene.",
+      "orig_tw": "模擬來自光源的間接光。調整光線追蹤全域照明的品質，以及在場景中應用全域照明的距離。",
+      "hk": "模擬來自光源的間接光。調整光線追蹤全域照明的質素，以及在場景中應用全域照明的距離"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5D9AE652",
+      "en": "Outfits: Career Progress",
+      "orig_tw": "套裝：生涯進度",
+      "hk": "套裝：生涯進度"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x5FB212DD",
+      "en": "Complete The Chop Shop Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「贓車拆解」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「贓車拆解」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x60345FFA",
+      "en": "An upgrade is now available for the Annis Euros X32 at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出愛尼仕歐羅斯µX32µ的升級。",
+      "hk": "阿浩特製改裝現已推出愛尼仕歐羅斯µX32µ的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x624D9DF7",
+      "en": "Shadow Silver Paint",
+      "orig_tw": "暗影銀噴漆",
+      "hk": "暗影銀噴漆"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x64DFE0B0",
+      "en": "Complete The Diamond Casino Heist Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「鑽石賭場搶劫」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「鑽石賭場搶劫」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x6589ED41",
+      "en": "HAO'S SPECIAL WORKS",
+      "orig_tw": "阿浩特製改裝",
+      "hk": "阿浩特製改裝"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x66192A54",
+      "en": "An upgrade is now available for the Grotti Brioso R/A at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出古羅帝精力霸µR/Aµ的升級。",
+      "hk": "阿浩特製改裝現已推出古羅帝精力霸µR/Aµ的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x6785B9FB",
+      "en": "Select plaques to display on your Career Progress wall.",
+      "orig_tw": "選擇要在您生涯進度牆上顯示的飾板。",
+      "hk": "選擇要在您生涯進度牆上顯示的飾板"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x688502B3",
+      "en": "Complete Survivals Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「生存戰」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「生存戰」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x695FC8BE",
+      "en": "Shadow Silver",
+      "orig_tw": "暗影銀",
+      "hk": "暗影銀"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x71480572",
+      "en": "Complete Tier 4 in 5 areas of Career Progress to unlock this item.",
+      "orig_tw": "在生涯進度的µ5µ個區塊完成第µ4µ級以解鎖此項目。",
+      "hk": "在生涯進度的µ5µ個區塊完成第µ4µ級以解鎖此項目"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x7195B319",
+      "en": "Complete Gerald's Last Play Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「傑瑞德金盆洗手」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「謝拉特金盆洗手」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x72948DF1",
+      "en": "An upgrade is now available for the Vapid Firebolt ASP at Hao's Special Works.",
+      "orig_tw": "阿浩特製改裝現已推出威皮火焰箭µASPµ的升級。",
+      "hk": "阿浩特製改裝現已推出威皮火焰箭µASPµ的升級"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x73C258A0",
+      "en": "Soft Shadows",
+      "orig_tw": "柔和陰影",
+      "hk": "柔和陰影"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x73DB923D",
+      "en": "Creates shadows where two surfaces meet. Adjusts the quality of ray traced ambient occlusion and the distance at which ambient occlusion is applied.",
+      "orig_tw": "在兩個表面相接處產生陰影。調整光線追蹤環境光遮蔽的品質，以及應用環境光遮蔽的距離。",
+      "hk": "在兩個表面相接處產生陰影。調整光線追蹤環境光遮蔽的質素，以及應用環境光遮蔽的距離"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x74F73ED3",
+      "en": "Shadow Quality",
+      "orig_tw": "陰影品質",
+      "hk": "陰影質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x7580F53A",
+      "en": "Ray Traced Shadows",
+      "orig_tw": "光線追蹤陰影效果",
+      "hk": "光線追蹤陰影效果"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x792ECCBA",
+      "en": "Hao's Special Works Races",
+      "orig_tw": "阿浩特製改裝競速",
+      "hk": "阿浩特製改裝競速"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x7CDA269B",
+      "en": "CAREER PROGRESS NECKLACES",
+      "orig_tw": "進度獎勵項鍊",
+      "hk": "進度獎勵項鍊"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x7E1DDBE0",
+      "en": "Complete Premium Deluxe Repo Work Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「尊榮車業回收工作」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「尊榮車業回收工作」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x80A66ADC",
+      "en": "Adjusts the quantity of objects included in the ray traced scene. Increases the quality of all ray tracing features by including more objects in reflections, shadows, and lighting.",
+      "orig_tw": "調整光線追蹤場景中所包含的物件數量。透過在反射、陰影和光線中包含更多物件來提高所有光線追蹤功能的品質。",
+      "hk": "調整光線追蹤場景中所包含的物件數量。透過在反射、陰影和光線中包含更多物件來提高所有光線追蹤功能的質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x869C8345",
+      "en": "Hao's Special Works Vehicle List",
+      "orig_tw": "阿浩特製改裝載具清單",
+      "hk": "阿浩特製改裝載具清單"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x86D06D5F",
+      "en": "Simulates realistic reflections. Adjusts the quality of ray traced reflections and the distance at which objects can be seen in reflections.",
+      "orig_tw": "模擬真實的反射效果。調整光線追蹤反射效果的品質，以及在反射中可以看到的物體的距離。",
+      "hk": "模擬真實的反射效果。調整光線追蹤反射效果的質素，以及在反射中可以看到的物體的距離"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x86EF17B9",
+      "en": "BattlEye is required to play GTA Online. Please restart Grand Theft Auto V to enable BattlEye.",
+      "orig_tw": "遊玩µGTAµ線上模式需要µBattlEye。請重新啟動µGrandµTheftµAutoµVµ以啟用µBattlEye。",
+      "hk": "遊玩µGTAµ線上模式需要µBattlEye。請重新啟動µGrandµTheftµAutoµVµ以啟用µBattlEye"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x873BD40C",
+      "en": "AMD FSR 3 Quality",
+      "orig_tw": "AMD FSR 3 品質",
+      "hk": "AMD FSR 3 質素"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x877BD916",
+      "en": "Anti-Aliasing",
+      "orig_tw": "反鋸齒",
+      "hk": "抗鋸齒"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x880DD9AC",
+      "en": "Career Progress",
+      "orig_tw": "生涯進度",
+      "hk": "生涯進度"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x8A894711",
+      "en": "Complete Los Santos Tuners Tier 4 in Career Progress to unlock this.",
+      "orig_tw": "在生涯進度完成「洛聖都改裝車」第µ4µ級以解鎖。",
+      "hk": "在生涯進度完成「洛聖都改裝車」第µ4µ級以解鎖"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x8BDFDD74",
+      "en": "GTA+ Members can play GTA Online to claim the following until April 27, 2022:~n~~n~-\tVehicle: The Principe Deveste Eight~n~-\tVehicle Upgrade: A Hao's Special Works upgrade for the Principe Deveste Eight~n~-\tProperty: The La Mesa Auto Shop~n",
+      "orig_tw": "2022µ年µ4µ月µ27µ日前，GTA+µ會員遊玩µGTAµ線上模式即可領取以下福利：~n~~n~-µ載具：準則強滅捌~n~-µ載具升級：一項準則強滅捌阿浩特製改裝升級~n~-µ房地產：梅薩改裝鋪~n~-µ房地產：一項水瓶號超級遊艇升級~n~-µ獎勵：免費的洛聖都車聚會籍，於車聚領取~n~-µ獎勵：進行阿浩聯絡人任務自動獲得雙倍µGTAµ遊戲幣~n~-µ獎勵：參加街頭競速系列賽自動獲得雙倍µGTAµ遊戲幣及聲望值~n~~n~定期服務會每月自動續訂，可以隨時取消。請造訪µ~H",
+      "hk": "2022µ年µ4µ月µ27µ日前，GTA+µ會員遊玩µGTAµ線上模式即可領取以下福利：~n~~n~-µ載具：準則強滅捌~n~-µ載具升級：一項準則強滅捌阿浩特製改裝升級~n~-µ房地產：梅薩改裝店~n~-µ房地產：一項水瓶號超級遊艇升級~n~-µ獎勵：免費的洛聖都車聚會籍，於車聚領取~n~-µ獎勵：進行阿浩聯絡人任務自動獲得雙倍µGTAµ遊戲幣~n~-µ獎勵：參加街頭競速系列賽自動獲得雙倍µGTAµ遊戲幣及聲望值~n~~n~定期服務會每月自動續訂，可以隨時取消。請造訪µ~H"
+    },
+    {
+      "archive": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "file": "global.gxt2",
+      "hash": "0x8BF93B1A",
+      "en": "Career Progress Necklaces",
+      "orig_tw": "進度獎勵項鍊",
+      "hk": "進度獎勵項鍊"
+    }
+  ],
+  "archives": [
+    {
+      "slug": "update_update2__x64_data_lang_chinese_rel",
+      "top_rpf": "update\\update2.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinese_rel.rpf",
+      "encryption": "NG",
+      "files": 610,
+      "total": 284945,
+      "cjk": 168365,
+      "non_cjk": 116580,
+      "changed": 88567
+    },
+    {
+      "slug": "update_update__x64_patch_data_lang_chinese_rel",
+      "top_rpf": "update\\update.rpf",
+      "nested_rpf": "x64\\patch\\data\\lang\\chinese_rel.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 698,
+      "cjk": 697,
+      "non_cjk": 1,
+      "changed": 378
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2023_01_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2023_01\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 10,
+      "total": 5560,
+      "cjk": 2774,
+      "non_cjk": 2786,
+      "changed": 875
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2023_02_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2023_02\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 17,
+      "total": 10943,
+      "cjk": 4650,
+      "non_cjk": 6293,
+      "changed": 2129
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2024_01_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2024_01\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 11,
+      "total": 7105,
+      "cjk": 3176,
+      "non_cjk": 3929,
+      "changed": 986
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2024_02_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2024_02\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 13,
+      "total": 7640,
+      "cjk": 2977,
+      "non_cjk": 4663,
+      "changed": 1252
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2025_01_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2025_01\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 16,
+      "total": 6385,
+      "cjk": 2588,
+      "non_cjk": 3797,
+      "changed": 987
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2025_02_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2025_02\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 15,
+      "total": 4388,
+      "cjk": 2015,
+      "non_cjk": 2373,
+      "changed": 851
+    },
+    {
+      "slug": "update_x64_dlcpacks_mp2026_01_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mp2026_01\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 8,
+      "total": 6954,
+      "cjk": 2555,
+      "non_cjk": 4399,
+      "changed": 1455
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpapartment_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpapartment\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 4,
+      "total": 747,
+      "cjk": 538,
+      "non_cjk": 209,
+      "changed": 186
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpassault_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpassault\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 638,
+      "cjk": 633,
+      "non_cjk": 5,
+      "changed": 30
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpbattle_dlc1__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpbattle\\dlc1.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 5,
+      "total": 10089,
+      "cjk": 3929,
+      "non_cjk": 6160,
+      "changed": 1959
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpbiker_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpbiker\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 3,
+      "total": 3548,
+      "cjk": 2213,
+      "non_cjk": 1335,
+      "changed": 632
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpchristmas2017_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpchristmas2017\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 18,
+      "total": 10683,
+      "cjk": 4901,
+      "non_cjk": 5782,
+      "changed": 1993
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpchristmas2018_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpchristmas2018\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 4,
+      "total": 6250,
+      "cjk": 3991,
+      "non_cjk": 2259,
+      "changed": 1169
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpchristmas2_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpchristmas2\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 204,
+      "cjk": 203,
+      "non_cjk": 1,
+      "changed": 9
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpchristmas3_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpchristmas3\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 20,
+      "total": 8168,
+      "cjk": 4681,
+      "non_cjk": 3487,
+      "changed": 1023
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpexecutive_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpexecutive\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 5,
+      "total": 4494,
+      "cjk": 1837,
+      "non_cjk": 2657,
+      "changed": 970
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpg9ec_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpg9ec\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 2,
+      "total": 797,
+      "cjk": 549,
+      "non_cjk": 248,
+      "changed": 88
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpgunrunning_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpgunrunning\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 11,
+      "total": 5057,
+      "cjk": 3218,
+      "non_cjk": 1839,
+      "changed": 728
+    },
+    {
+      "slug": "update_x64_dlcpacks_mphalloween_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mphalloween\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 166,
+      "cjk": 164,
+      "non_cjk": 2,
+      "changed": 7
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpheist3_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpheist3\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 10,
+      "total": 11175,
+      "cjk": 5020,
+      "non_cjk": 6155,
+      "changed": 1990
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpheist4_dlc1__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpheist4\\dlc1.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 12,
+      "total": 16114,
+      "cjk": 6336,
+      "non_cjk": 9778,
+      "changed": 3217
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpheist_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpheist\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 35,
+      "total": 10011,
+      "cjk": 4277,
+      "non_cjk": 5734,
+      "changed": 2245
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpimportexport_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpimportexport\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 11,
+      "total": 5430,
+      "cjk": 2618,
+      "non_cjk": 2812,
+      "changed": 980
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpjanuary2016_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpjanuary2016\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 2,
+      "total": 272,
+      "cjk": 251,
+      "non_cjk": 21,
+      "changed": 30
+    },
+    {
+      "slug": "update_x64_dlcpacks_mplowrider2_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mplowrider2\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 503,
+      "cjk": 501,
+      "non_cjk": 2,
+      "changed": 21
+    },
+    {
+      "slug": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mplowrider\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 12,
+      "total": 4196,
+      "cjk": 2086,
+      "non_cjk": 2110,
+      "changed": 925
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpluxe2_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpluxe2\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 488,
+      "cjk": 485,
+      "non_cjk": 3,
+      "changed": 47
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpluxe_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpluxe\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 1061,
+      "cjk": 1060,
+      "non_cjk": 1,
+      "changed": 185
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpsecurity_dlc1__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpsecurity\\dlc1.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 15,
+      "total": 12065,
+      "cjk": 5682,
+      "non_cjk": 6383,
+      "changed": 2329
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpsmuggler_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpsmuggler\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 3,
+      "total": 3173,
+      "cjk": 2164,
+      "non_cjk": 1009,
+      "changed": 374
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpspecialraces_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpspecialraces\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 204,
+      "cjk": 201,
+      "non_cjk": 3,
+      "changed": 21
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpstunt_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpstunt\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 650,
+      "cjk": 645,
+      "non_cjk": 5,
+      "changed": 182
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpsum2_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpsum2\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 13,
+      "total": 7391,
+      "cjk": 4421,
+      "non_cjk": 2970,
+      "changed": 1057
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpsum2_g9ec_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpSum2_G9EC\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 77,
+      "cjk": 76,
+      "non_cjk": 1,
+      "changed": 2
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpsum_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpsum\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 2,
+      "total": 2627,
+      "cjk": 2200,
+      "non_cjk": 427,
+      "changed": 140
+    },
+    {
+      "slug": "update_x64_dlcpacks_mptuner_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mptuner\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 18,
+      "total": 10981,
+      "cjk": 5496,
+      "non_cjk": 5485,
+      "changed": 1777
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpvalentines2_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpvalentines2\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 200,
+      "cjk": 198,
+      "non_cjk": 2,
+      "changed": 2
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpvinewood_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpvinewood\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 13,
+      "total": 6814,
+      "cjk": 3720,
+      "non_cjk": 3094,
+      "changed": 1004
+    },
+    {
+      "slug": "update_x64_dlcpacks_mpxmas_604490_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\mpxmas_604490\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 144,
+      "cjk": 142,
+      "non_cjk": 2,
+      "changed": 7
+    },
+    {
+      "slug": "update_x64_dlcpacks_patchday1ng_dlc__x64_data_lang_chinesedlc",
+      "top_rpf": "update\\x64\\dlcpacks\\patchday1ng\\dlc.rpf",
+      "nested_rpf": "x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 39,
+      "cjk": 38,
+      "non_cjk": 1,
+      "changed": 24
+    },
+    {
+      "slug": "update_x64_dlcpacks_patchday1ng_dlc__x64_patch_data_lang_chinese",
+      "top_rpf": "update\\x64\\dlcpacks\\patchday1ng\\dlc.rpf",
+      "nested_rpf": "x64\\patch\\data\\lang\\chinese.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 39,
+      "cjk": 38,
+      "non_cjk": 1,
+      "changed": 24
+    },
+    {
+      "slug": "x64b__data_lang_chinese_rel",
+      "top_rpf": "x64b.rpf",
+      "nested_rpf": "data\\lang\\chinese_rel.rpf",
+      "encryption": "NG",
+      "files": 604,
+      "total": 223769,
+      "cjk": 108901,
+      "non_cjk": 114868,
+      "changed": 58944
+    },
+    {
+      "slug": "x64w__dlcpacks_mpbeach_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mpbeach\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 290,
+      "cjk": 289,
+      "non_cjk": 1,
+      "changed": 16
+    },
+    {
+      "slug": "x64w__dlcpacks_mpbusiness2_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mpbusiness2\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 234,
+      "cjk": 233,
+      "non_cjk": 1,
+      "changed": 47
+    },
+    {
+      "slug": "x64w__dlcpacks_mpbusiness_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mpbusiness\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 552,
+      "cjk": 550,
+      "non_cjk": 2,
+      "changed": 37
+    },
+    {
+      "slug": "x64w__dlcpacks_mphipster_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mphipster\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 665,
+      "cjk": 664,
+      "non_cjk": 1,
+      "changed": 79
+    },
+    {
+      "slug": "x64w__dlcpacks_mpindependence_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mpindependence\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 322,
+      "cjk": 321,
+      "non_cjk": 1,
+      "changed": 72
+    },
+    {
+      "slug": "x64w__dlcpacks_mplts_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mplts\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 546,
+      "cjk": 545,
+      "non_cjk": 1,
+      "changed": 88
+    },
+    {
+      "slug": "x64w__dlcpacks_mppilot_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mppilot\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 3,
+      "total": 1300,
+      "cjk": 869,
+      "non_cjk": 431,
+      "changed": 439
+    },
+    {
+      "slug": "x64w__dlcpacks_mpvalentines_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\mpvalentines\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 139,
+      "cjk": 137,
+      "non_cjk": 2,
+      "changed": 15
+    },
+    {
+      "slug": "x64w__dlcpacks_spupgrade_dlc_rpf_x64_data_lang_chinesedlc",
+      "top_rpf": "x64w.rpf",
+      "nested_rpf": "dlcpacks\\spupgrade\\dlc.rpf\\x64\\data\\lang\\chinesedlc.rpf",
+      "encryption": "NG",
+      "files": 1,
+      "total": 50,
+      "cjk": 49,
+      "non_cjk": 1,
+      "changed": 7
+    }
+  ]
+}

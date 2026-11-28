@@ -1,5 +1,6 @@
 data/upstream/
 dist/
+work/
 __pycache__/
 *.pyc
 *.pyo

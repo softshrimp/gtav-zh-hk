@@ -1,0 +1,42 @@
+{
+  "total_sampled": 500,
+  "pro_ok": 389,
+  "pro_fix": 111,
+  "residual_issue_rate_pct": 22.2,
+  "applied_fixes": 110,
+  "tech_rejected": 1,
+  "by_bucket": {
+    "core3_dialogue": {
+      "total": 250,
+      "pro_fix": 60,
+      "pro_ok": 190,
+      "issue_rate_pct": 24.0
+    },
+    "core3_global": {
+      "total": 150,
+      "pro_fix": 27,
+      "pro_ok": 123,
+      "issue_rate_pct": 18.0
+    },
+    "core3_other": {
+      "total": 100,
+      "pro_ok": 76,
+      "pro_fix": 24,
+      "issue_rate_pct": 24.0
+    }
+  },
+  "by_pass1_verdict": {
+    "FIX": {
+      "total": 271,
+      "pro_ok": 199,
+      "pro_fix": 72,
+      "issue_rate_pct": 26.57
+    },
+    "OK": {
+      "total": 229,
+      "pro_fix": 39,
+      "pro_ok": 190,
+      "issue_rate_pct": 17.03
+    }
+  }
+}

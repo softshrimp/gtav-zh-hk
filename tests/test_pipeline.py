@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import shutil
 import struct
 import sys
@@ -64,17 +66,18 @@ def test_zhe_protection() -> None:
     loc = Localizer()
     src = "這名著名作者的著作非常顯著，他正執著地看著手裡的原著。"
     got, _, _ = loc.localize_entry("test.oxt", 1, src, "author")
-    expected = "這名著名作者的著作非常顯著，他正執著地看着手裏的原著"
+    expected = "這名著名作者的著作非常顯著，他正執著地看著手裏的原著"
     assert got == expected, f"Zhe protection failed:\n  got: {got}\n  exp: {expected}"
 
     # Verify 穿著名 -> 穿着名
     got2, _, _ = loc.localize_entry("test.oxt", 2, "穿著名貴衣服。", "wearing")
-    assert got2 == "穿着名貴衣服", f"穿著名 failed: {got2}"
-    print("PASS: 著 -> 着 conversion & protected literary compounds")
+    assert got2 == "穿著名貴衣服", f"穿著名 failed: {got2}"
+    print("PASS: 著 preserved (着 absent from MHeiHK-Bold font)")
 
 
 def test_en_anchored_names_and_slang() -> None:
     loc = Localizer()
+    loc.full_corpus_overrides = {}
     # Nicknames unconditional
     g1, _, _ = loc.localize_entry("proaud.oxt", 0x11111111, "~z~老崔，小布去哪裡了？", "~z~he left.")
     assert g1 == "~z~老杜，阿畢去哪裏了？", g1
@@ -118,7 +121,9 @@ def test_en_anchored_names_and_slang() -> None:
 
 def test_oiv_package_integrity() -> None:
     oiv_path = ROOT / "dist" / "GTAV-zhHK-v0.1.0.oiv"
-    assert oiv_path.is_file(), f"OIV file missing: {oiv_path}"
+    if not oiv_path.is_file():
+        print(f"SKIP: OIV file absent on fresh clone ({oiv_path})")
+        return
     with zipfile.ZipFile(oiv_path, "r") as zf:
         assert zf.testzip() is None
         names = set(zf.namelist())
@@ -137,6 +142,43 @@ def test_oiv_package_integrity() -> None:
     print("PASS: OIV 2.2 archive, 128x128 icon.png, XML & 1218 file mappings")
 
 
+def test_enhanced_override_stem_and_fallback() -> None:
+    loc = Localizer()
+    # arm1aud.oxt 0x2DAB8969 should match when invoked as arm1aud.gxt2
+    got, st, cat = loc.localize_entry(
+        "arm1aud.gxt2",
+        0x2DAB8969,
+        "~z~媽的，我不知道。兩邊都不是啊。",
+        "~z~Shit, I dunno. They both look hard.",
+        strict_override=False,
+    )
+    assert got == "~z~該死，我不知道，兩部車都很有型", got
+    assert st["manual_override"] == 1 and cat == "semantic_mistranslation"
+
+    # Mismatched orig_tw with strict_override=False should log and fall back to general rules
+    mismatches: list[dict] = []
+    got_fb, st_fb, cat_fb = loc.localize_entry(
+        "arm1aud.gxt2",
+        0x2DAB8969,
+        "~z~麥可開計程車。",
+        "~z~Michael drives a taxi.",
+        strict_override=False,
+        mismatch_log=mismatches,
+    )
+    assert got_fb == "~z~米高開的士", got_fb
+    assert st_fb["override_mismatch_skipped"] == 1 and cat_fb is None
+    assert len(mismatches) == 1 and mismatches[0]["hash"] == "0x2DAB8969"
+
+    # strict_override=True must still raise ValueError
+    try:
+        loc.localize_entry("arm1aud.gxt2", 0x2DAB8969, "~z~變動測試", strict_override=True)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Expected ValueError for strict_override=True mismatch")
+    print("PASS: stem override match & non-strict mismatch fallback")
+
+
 def test_external_directory_mode() -> None:
     loc = Localizer()
     with tempfile.TemporaryDirectory() as tmp:
@@ -144,23 +186,197 @@ def test_external_directory_mode() -> None:
         in_dir = tmp_path / "in"
         en_dir = tmp_path / "en"
         out_dir = tmp_path / "out"
-        in_dir.mkdir()
-        en_dir.mkdir()
+        sub_in = in_dir / "update2__chinese_rel"
+        sub_en = en_dir / "update2__chinese_rel"
+        sub_in.mkdir(parents=True)
+        sub_en.mkdir(parents=True)
 
         sample_h = joaat("TEST_LABEL")
-        write_gxt2_file(in_dir / "sample.gxt2", {sample_h: "麥可坐在計程車裡。"})
-        write_gxt2_file(en_dir / "sample.gxt2", {sample_h: "Michael sits in the taxi."})
+        write_gxt2_file(sub_in / "sample.gxt2", {sample_h: "麥可坐在計程車裡。"})
+        write_gxt2_file(sub_en / "sample.gxt2", {sample_h: "Michael sits in the taxi."})
+        write_gxt2_file(sub_in / "arm1aud.gxt2", {0x2DAB8969: "~z~媽的，我不知道。兩邊都不是啊。"})
 
         write_oxt(in_dir / "sample.oxt", [("0x12345678", "前往好麥塢看品質。")])
         write_oxt(en_dir / "sample.oxt", [("0x12345678", "Go to Vinewood for quality.")])
 
-        localize_directory(loc, in_dir, out_dir, en_dir)
+        ledger_file = tmp_path / "ledger.json"
+        localize_directory(loc, in_dir, out_dir, en_dir, ledger_path=ledger_file)
 
-        gxt_out = read_gxt2_file(out_dir / "sample.gxt2")
+        gxt_out = read_gxt2_file(out_dir / "update2__chinese_rel" / "sample.gxt2")
         assert gxt_out[sample_h] == "米高坐在的士裏", gxt_out
+        arm_out = read_gxt2_file(out_dir / "update2__chinese_rel" / "arm1aud.gxt2")
+        assert arm_out[0x2DAB8969] == "~z~該死，我不知道，兩部車都很有型", arm_out
         _, oxt_out = read_oxt(out_dir / "sample.oxt")
         assert oxt_out[0x12345678] == "前往維恩活看質素", oxt_out
-    print("PASS: --input-dir external GXT2/OXT batch mode")
+        assert ledger_file.is_file()
+    print("PASS: --input-dir recursive GXT2/OXT batch mode")
+
+
+def test_v020_enhanced_multivariant_and_glossary() -> None:
+    loc = Localizer()
+    # Both Legacy/update2 and Enhanced x64b variants of global.gxt2 0x00F129C3 must match cleanly
+    tw_upd2 = (
+        "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，"
+        "請訪問µ~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~。"
+    )
+    tw_x64b = (
+        "「轉移角色」選項目前無法使用，請稍後重試。若想知道關於定期維修和已知問題的的相關消息，"
+        "請訪問µwww.rockstargames.com/support。"
+    )
+    for orig, expected_suffix in (
+        (tw_upd2, "~HUD_COLOUR_SOCIAL_CLUB~www.rockstargames.com/support/tw~s~"),
+        (tw_x64b, "www.rockstargames.com/support"),
+    ):
+        for fname in ("global.gxt2", "global.oxt"):
+            got, st, cat = loc.localize_entry(fname, 0x00F129C3, orig, strict_override=True)
+            assert st["manual_override"] == 1 and cat == "typo_and_term", (fname, st, cat)
+            assert got.endswith("請瀏覽µ" + expected_suffix), got
+
+    # Enhanced glossary terms & slang
+    got_rate, _, _ = loc.localize_entry("sample.gxt2", 0x1, "提高影格率與視訊記憶體上限。", "Boost frame rate and video memory.")
+    assert got_rate == "提高幀率與顯示記憶體上限", got_rate
+
+    got_slang, _, _ = loc.localize_entry("lowfiau.gxt2", 0x4A77B254, "~z~哭么！更多人來了！", "~z~Shit, more coming!")
+    assert got_slang == "~z~見鬼！更多人來了！", got_slang
+
+    got_visit, _, _ = loc.localize_entry("sample.gxt2", 0x2, "請造訪µwww.rockstargames.com。", "Please visit www.rockstargames.com.")
+    assert got_visit == "請瀏覽µwww.rockstargames.com", got_visit
+
+    got_biker, _, _ = loc.localize_entry("sample.gxt2", 0x3, "摩托騎士正在追逐。")
+    assert got_biker == "電單車騎士正在追逐", got_biker
+
+    # Enhanced Gen 9 graphics & HDR overrides
+    got_hdr, _, _ = loc.localize_entry("global.gxt2", 0x34117672, "HDRµ調校", "HDR Calibration", strict_override=True)
+    assert got_hdr == "HDRµ校準", got_hdr
+    print("PASS: v0.2.0 multi-variant overrides & Enhanced glossary/slang rules")
+
+
+def test_screen_and_collision_fixes() -> None:
+    loc = Localizer()
+    cases = [
+        ("切換全屏幕顯示。", "切換全螢幕顯示"),
+        ("全螢幕模式", "全螢幕模式"),
+        ("螢幕保護程式", "螢幕保護程式"),
+        ("~z~穿過地鐵軌道，左轉再上電扶梯。", "~z~穿過地鐵軌道，左轉再上扶手電梯"),
+        ("~a~係屬萬聖節驚喜。", "~a~屬於萬聖節驚喜"),
+        ("~z~就好象大香腸一樣。", "~z~就好像大香腸一樣"),
+        ("搭乘電梯前往頂樓。", "搭乘升降機前往頂樓"),
+    ]
+    for src, exp in cases:
+        got, _, _ = loc.localize_entry("test.gxt2", 0x1, src)
+        assert got == exp, f"Collision/term fix failed ({src!r}): got {got!r}, exp {exp!r}"
+    print("PASS: screen unification & 地鐵軌道/電扶梯/扶手電梯/係屬/好象 fixes")
+
+
+def test_particle_rules_and_protections() -> None:
+    loc = Localizer()
+    loc.full_corpus_overrides = {}
+    rewrite_cases = [
+        ("~z~哎唷，你來了耶。", "~z~哎呀，你來了"),
+        ("~z~唉唷，太棒了喔！", "~z~哎呀，太棒了！"),
+        ("~z~哇哩咧，怎麼這樣咧？", "~z~天啊，怎麼這樣呢？"),
+        ("~z~對喔，就是這樣囉。", "~z~對啊，就是這樣了"),
+        ("~z~這樣還不錯喔。", "~z~這樣還不錯啊"),
+        ("~z~好耶！我們走吧！", "~z~太好了！我們走吧！"),
+        ("~z~我們玩三µPµ喔。", "~z~我們玩三µPµ"),
+        ("~z~這樣好酷喔！", "~z~這樣好酷！"),
+        ("~z~酷喔！", "~z~真酷！"),
+        ("~z~欸，老兄，等一下哩。", "~z~喂，老兄，等一下"),
+    ]
+    for src, exp in rewrite_cases:
+        got, st, _ = loc.localize_entry("sub.gxt2", 0x2, src)
+        assert got == exp, f"Particle rewrite failed ({src!r}): got {got!r}, exp {exp!r} (stats={dict(st)})"
+
+    protected_cases = [
+        ("西門．耶塔利安正在等你。", "西門．耶塔利安正在等你"),
+        ("我的天，耶穌基督！", "我的天，耶穌基督！"),
+        ("梅耶思先生好。", "梅耶思先生好"),
+        ("他咧嘴一笑。", "他咧嘴一笑"),
+        ("不要再囉唆了。", "不要再囉唆了"),
+        ("哈囉，大家好！", "哈囉，大家好！"),
+        ("他只是一個小嘍囉。", "他只是一個小嘍囉"),
+        ("還要開幾哩路。", "還要開幾哩路"),
+        ("距離目的地還有~1~µ哩。", "距離目的地還有~1~µ哩"),
+        ("野獸在怒吼！", "野獸在怒吼！"),
+        ("耶！我們贏了！", "耶！我們贏了！"),
+        ("噢耶！太好了！", "噢耶！太好了！"),
+    ]
+    for src, exp in protected_cases:
+        got, _, _ = loc.localize_entry("sub.gxt2", 0x3, src)
+        assert got == exp, f"Particle protection failed ({src!r}): got {got!r}, exp {exp!r}"
+    print("PASS: particle normalization & proper-noun/verb/unit protections")
+
+
+def test_slang_and_false_positive_guards() -> None:
+    loc = Localizer()
+    loc.full_corpus_overrides = {}
+    cases = [
+        ("那個怪咖又在胡扯了。", "那個怪人又在胡說了"),
+        ("不要一直機機歪歪。", "不要一直囉囉唆唆"),
+        ("歡迎來到機歪天堂！", "歡迎來到暗面天堂！"),
+        ("少在那邊鬼扯蛋。", "少在那邊廢話"),
+        ("把到手的車開走。", "把到手的車開走"),
+        ("你會介意下水啦嗎？", "你會介意下水啦嗎？"),
+        ("希望您還滿意這次服務。", "希望你還滿意這次服務"),
+        ("這傢伙真是沒品味。", "這傢伙真是沒品味"),
+        ("今天實在太讚啦！", "今天實在太棒了！"),
+        ("車庫已經有夠多車了。", "車庫已經有夠多車了"),
+        ("讓我靠近一點看看。", "讓我靠近一點看看"),
+        ("我操他們的計劃。", "我操他們的計劃"),
+        ("鎖定空白目標位置。", "鎖定空白目標位置"),
+        ("駕駛小蠻牛直升機。", "駕駛小蠻牛直升機"),
+        ("前往瓜達拉哈拉酒吧。", "前往瓜達拉哈拉酒吧"),
+        ("一輛銀色娘炮µ8。", "一輛銀色娘炮µ8"),
+        ("快跟本大爺走！", "快跟本大爺走！"),
+        ("這任務實在是有夠麻煩。", "這任務實在太麻煩"),
+    ]
+    for src, exp in cases:
+        got, _, _ = loc.localize_entry("sub.gxt2", 0x4, src)
+        assert got == exp, f"Slang/guard failed ({src!r}): got {got!r}, exp {exp!r}"
+    print("PASS: TW slang rewrites & false-positive guards")
+
+
+def test_full_corpus_overrides_sha256() -> None:
+    real_loc = Localizer()
+    assert len(real_loc.full_corpus_overrides) > 8000, len(real_loc.full_corpus_overrides)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        cfg_dir = Path(tmp) / "cfg"
+        shutil.copytree(ROOT / "config", cfg_dir)
+
+        cjk_src = "這是一句測試怪咖對話。"
+        manual_tw = "~z~媽的，我不知道。兩邊都不是啊。"
+        non_cjk_src = "~INPUT_CONTEXT~"
+
+        fc_entries = {
+            hashlib.sha256(cjk_src.encode("utf-8")).hexdigest(): {
+                "hk": "這是一句精修對話",
+                "reason": "test_cjk",
+            },
+            hashlib.sha256(manual_tw.encode("utf-8")).hexdigest(): {
+                "hk": "不應覆蓋手動覆寫",
+                "reason": "test_precedence",
+            },
+            hashlib.sha256(non_cjk_src.encode("utf-8")).hexdigest(): {
+                "hk": "不應改動非CJK",
+                "reason": "test_non_cjk_lock",
+            },
+        }
+        (cfg_dir / "overrides_full_corpus.json").write_text(
+            json.dumps({"entries": fc_entries}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        loc = Localizer(config_dir=cfg_dir)
+
+        got_cjk, st_cjk, cat_cjk = loc.localize_entry("any.gxt2", 0x1, cjk_src)
+        assert got_cjk == "這是一句精修對話" and st_cjk["full_corpus_override"] == 1 and cat_cjk == "full_corpus"
+
+        got_man, st_man, cat_man = loc.localize_entry("arm1aud.gxt2", 0x2DAB8969, manual_tw, strict_override=True)
+        assert got_man == "~z~該死，我不知道，兩部車都很有型" and st_man["manual_override"] == 1 and cat_man != "full_corpus"
+
+        got_ncjk, st_ncjk, cat_ncjk = loc.localize_entry("any.gxt2", 0x2, non_cjk_src)
+        assert got_ncjk == non_cjk_src and not st_ncjk and cat_ncjk is None
+    print("PASS: overrides_full_corpus.json SHA-256 lookup, manual precedence, & non-CJK lock")
 
 
 def main() -> int:
@@ -169,7 +385,13 @@ def main() -> int:
     test_zhe_protection()
     test_en_anchored_names_and_slang()
     test_oiv_package_integrity()
+    test_enhanced_override_stem_and_fallback()
+    test_v020_enhanced_multivariant_and_glossary()
     test_external_directory_mode()
+    test_screen_and_collision_fixes()
+    test_particle_rules_and_protections()
+    test_slang_and_false_positive_guards()
+    test_full_corpus_overrides_sha256()
     print("ALL PHASE 4 PIPELINE TESTS PASSED")
     return 0
 

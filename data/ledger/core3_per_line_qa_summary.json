@@ -1,0 +1,42 @@
+{
+  "core3_batches_completed": 3181,
+  "core3_unique_cjk": 138901,
+  "coverage_pct": 100.0,
+  "missing_verdicts": 0,
+  "verdicts": {
+    "ok": 69566,
+    "fix": 69294,
+    "micro_repaired": 724,
+    "tech_fallback": 41
+  },
+  "buckets": {
+    "core3_dialogue": {
+      "batches": 905,
+      "total": 40681,
+      "fix": 26297,
+      "ok": 14381,
+      "tech_fallback": 3
+    },
+    "core3_global": {
+      "batches": 1304,
+      "total": 56110,
+      "ok": 35245,
+      "fix": 20833,
+      "tech_fallback": 32
+    },
+    "core3_other": {
+      "batches": 972,
+      "total": 42110,
+      "fix": 22164,
+      "ok": 19940,
+      "tech_fallback": 6
+    }
+  },
+  "overrides_written": {
+    "core3_v2_overrides": 70758,
+    "dlc_v1_preserved": 3113,
+    "total": 73871,
+    "manual_override_overlap_count": 53,
+    "manual_override_overlap_with_fix": 18
+  }
+}
