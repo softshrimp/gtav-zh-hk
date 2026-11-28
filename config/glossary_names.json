@@ -6,12 +6,11 @@
     {"source": "麥可", "target": "米高", "category": "character"},
     {"source": "老麥", "target": "米高", "category": "nickname"},
 
-    {"source": "崔佛．菲利普企業", "target": "杜利華．菲臘斯實業", "category": "org"},
+    {"source": "崔佛．菲利普企業", "target": "崔利華．菲臘斯實業", "category": "org"},
     {"source": "菲利普企業", "target": "菲臘斯實業", "category": "org"},
-    {"source": "崔佛．菲利普", "target": "杜利華．菲臘斯", "category": "character"},
-    {"source": "崔佛", "target": "杜利華", "category": "character"},
+    {"source": "崔佛．菲利普", "target": "崔利華．菲臘斯", "category": "character"},
+    {"source": "崔佛", "target": "崔利華", "category": "character"},
     {"source": "菲利普", "target": "菲臘斯", "category": "character"},
-    {"source": "老崔", "target": "老杜", "category": "nickname"},
 
     {"source": "萊斯特．克瑞斯特", "target": "李斯特．克雷斯特", "category": "character"},
     {"source": "萊斯特", "target": "李斯特", "category": "character"},

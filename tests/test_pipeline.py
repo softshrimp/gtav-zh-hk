@@ -47,7 +47,7 @@ def test_trailing_period_rules() -> None:
     cases = [
         ("去那裡。", "去那裏"),
         ("「去那裡。」", "「去那裏」"),
-        ("~s~等待~b~崔佛~s~上車。~s~", "~s~等待~b~杜利華~s~上車~s~"),
+        ("~s~等待~b~崔佛~s~上車。~s~", "~s~等待~b~崔利華~s~上車~s~"),
         ("第一句。第二句。", "第一句。第二句"),
         ("第一行。~n~第二行。", "第一行。~n~第二行"),
         ("第一行。~n~", "第一行~n~"),
@@ -80,7 +80,7 @@ def test_en_anchored_names_and_slang() -> None:
     loc.full_corpus_overrides = {}
     # Nicknames unconditional
     g1, _, _ = loc.localize_entry("proaud.oxt", 0x11111111, "~z~老崔，小布去哪裡了？", "~z~he left.")
-    assert g1 == "~z~老杜，阿畢去哪裏了？", g1
+    assert g1 == "~z~老崔，阿畢去哪裏了？", g1
 
     g2, _, _ = loc.localize_entry("global.gxt2", 0x11111112, "焦慮小羅", "Nervous Ron")
     assert g2 == "焦慮阿朗", g2

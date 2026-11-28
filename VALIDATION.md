@@ -4,7 +4,7 @@
 
 | 項目 | 結果 |
 | :--- | :--- |
-| 版本定位 | 純詞彙轉換初版檢查點（保留官方通用譯文，僅轉換人名地名、港式詞彙、正字、粗口與標點） |
+| 版本定位 | 純詞彙轉換初版檢查點（保留官方通用譯文，僅轉換人名地名、港式詞彙、正字、粗口與標點；Trevor 為「崔利華／老崔」） |
 | 差量補丁體積（`GTAVHKP1`） | `core3_update2.hkp`（`6.01 MB`）＋`core3_x64b.hkp`（`4.33 MB`）＋`core3_update.hkp`（`0.10 MB`），合計 **`10.45 MB`** |
 | EXE 內嵌資源校驗 | `GTAV-Enhanced-zhHK-Setup-0.10.exe --verify-payload` 退出碼 `0`（`SHA256SUMS.txt` 逐檔吻合） |
 | 沙盒安裝／還原實測 | 模擬遊戲目錄執行 `InstallCore.ps1 -Mode Install` 後，`mods\update\update2.rpf`、`mods\x64b.rpf`、`mods\update\update.rpf` SHA-256 與本機成品 **100% 逐位元吻合**；執行 `Uninstall` 後乾淨移除 `mods\` 與設定檔 |
