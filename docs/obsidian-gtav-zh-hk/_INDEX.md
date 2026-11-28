@@ -1,6 +1,6 @@
 ---
 date: 2026-11-22
-updated: 2026-11-25
+updated: 2026-11-28
 tags:
   - moc
   - gtav
@@ -10,13 +10,23 @@ tags:
   - enhanced
 project: gtav-zh-hk
 author: 柔軟的蝦
-version: v0.2.2
+version: 0.10
 status: enhanced-v2-core3-complete-dlc-phase2-in-progress
 ---
 
 # GTA V 繁體中文（香港書面語）語言包 (`GTAV-zh-HK`) — MOC 與跨機進度總覽
 
 > 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.2.0` 基礎封裝並成功首輪啟動 **GTA V Enhanced (Gen 9)**。目前 **v2「零詞表、零豁免、強制 100% 逐句獨立判定（`OK`/`FIX`）」** 已 100% 完成 **Core 3（單機故事模式＋主介面 `138,901` 條／`3,181` 批）** 與 500 句盲測 `pro` 二審、重編 7-Gate QA、重封 `mods\` Core 3 RPF（`1,215` 檔）及重建便攜包，現正續跑 Phase 2 DLC 獨有 `68,733` 條／`1,542` 批。
+
+## 最新進度（2026-11-28）— 公開初版檢查點 `0.10`（EXE + BAT 安裝版，崔利華／老崔）
+
+- **定位**：將純詞彙／正字／譯名／粗口轉換、保留官方通用譯文（如 `Namaste`＝`平安喜樂`）之狀態凍結為公開初版檢查點 **`0.10`**，並已將 Trevor 譯名調整為「**崔利華／老崔**」。
+- **GitHub 公開倉庫**：`https://github.com/softshrimp/gtav-zh-hk`（**PUBLIC**，`main` 分支，tag `v0.10`）。
+- **GitHub Release**：`https://github.com/softshrimp/gtav-zh-hk/releases/tag/v0.10`（Pre-release）：
+  - `GTAV-Enhanced-zhHK-Setup-0.10.exe`（`10,500,096` bytes，SHA-256 `320f4277911d20c41f84c34f7dd449b385528ee33d97084478308b3210b52e5e`）
+  - `GTAV-Enhanced-zhHK-0.10-portable.zip`（`10,482,408` bytes，SHA-256 `c57efb8c7ab58e2c26635921ae4bf99017275bf62ce9094ec882c12417041b26`，內附 `Install.bat`／`Uninstall.bat`）
+  - `SHA256SUMS.txt` & `verification.json`
+- **技術驗證**：512-byte 區塊差量格式 `GTAVHKP1`（`10.45 MB`）；`Setup.exe --verify-payload` 通過；沙盒實測 `InstallCore.ps1` 安裝／卸載及 `CwRpfCli verify-rpf`（`1,215` 檔零錯誤），原版 RPF SHA-256 不變。
 
 ## 最新進度（2026-11-25 後段）— v0.2.2 回退越界改動
 
