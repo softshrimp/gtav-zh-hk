@@ -111,6 +111,20 @@ class Localizer:
             self.overrides.setdefault((fn, h), []).append(item)
             self.overrides_by_stem.setdefault((Path(fn).stem.lower(), h), []).append(item)
 
+        reg_path = config_dir / "overrides_register_020.json"
+        if reg_path.is_file():
+            reg_cfg = json.loads(reg_path.read_text(encoding="utf-8"))
+            self.register_overrides: dict[str, dict[str, Any]] = reg_cfg.get("entries", {})
+        else:
+            self.register_overrides = {}
+
+        semantic_path = config_dir / "overrides_semantic.json"
+        if semantic_path.is_file():
+            sem_cfg = json.loads(semantic_path.read_text(encoding="utf-8"))
+            self.semantic_overrides: dict[str, dict[str, Any]] = sem_cfg.get("entries", {})
+        else:
+            self.semantic_overrides = {}
+
         full_corpus_path = config_dir / "overrides_full_corpus.json"
         if full_corpus_path.is_file():
             fc_cfg = json.loads(full_corpus_path.read_text(encoding="utf-8"))
@@ -336,6 +350,22 @@ class Localizer:
         if not is_cjk(tw_text):
             return tw_text, stats, None
 
+        if self.register_overrides:
+            en_clean = en_text.strip() if en_text else ""
+            reg_key = hashlib.sha256((tw_text + "\0" + en_clean).encode("utf-8")).hexdigest()
+            reg_hit = self.register_overrides.get(reg_key)
+            if reg_hit is not None:
+                stats["register_override"] += 1
+                return reg_hit["hk"], stats, "register_020"
+
+        if self.semantic_overrides:
+            en_clean = en_text.strip() if en_text else ""
+            sem_key = hashlib.sha256((tw_text + "\0" + en_clean).encode("utf-8")).hexdigest()
+            sem_hit = self.semantic_overrides.get(sem_key)
+            if sem_hit is not None:
+                stats["semantic_override"] += 1
+                return sem_hit["hk"], stats, "semantic"
+
         if self.full_corpus_overrides:
             tw_sha = hashlib.sha256(tw_text.encode("utf-8")).hexdigest()
             fc_hit = self.full_corpus_overrides.get(tw_sha)
@@ -426,6 +456,7 @@ def localize_corpus(localizer: Localizer) -> None:
                     and st.get("orthography", 0) == 0
                     and st.get("particles", 0) == 0
                     and st.get("manual_override", 0) == 0
+                    and st.get("semantic_override", 0) == 0
                     and st.get("full_corpus_override", 0) == 0
                 )
                 if only_punct:

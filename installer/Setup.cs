@@ -10,9 +10,9 @@ using System.Windows.Forms;
 using System.Threading.Tasks;
 
 [assembly: AssemblyTitle("GTA V Enhanced 繁體中文（香港書面語）語言包安裝程式")]
-[assembly: AssemblyDescription("GTA V Enhanced zh-Hant-HK 0.10 lexical conversion checkpoint installer")]
-[assembly: AssemblyVersion("0.10.0.0")]
-[assembly: AssemblyFileVersion("0.10.0.0")]
+[assembly: AssemblyDescription("GTA V Enhanced zh-Hant-HK 0.20 full lexical & semantic checkpoint installer")]
+[assembly: AssemblyVersion("0.20.0.0")]
+[assembly: AssemblyFileVersion("0.20.0.0")]
 
 internal static class Package {
     internal static string DirectoryPath;
@@ -119,20 +119,20 @@ internal sealed class InstallerForm : Form {
     bool busy;
 
     internal InstallerForm() {
-        Text = "GTA V Enhanced 繁體中文（香港書面語）語言包 0.10";
+        Text = "GTA V Enhanced 繁體中文（香港書面語）語言包 0.20";
         ClientSize = new Size(780, 560);
         MinimumSize = new Size(796, 599);
         Font = new Font("Microsoft JhengHei UI", 10F);
         StartPosition = FormStartPosition.CenterScreen;
 
         var title = new Label {
-            Text = "GTA V Enhanced 繁體中文（香港書面語）語言包 0.10",
+            Text = "GTA V Enhanced 繁體中文（香港書面語）語言包 0.20",
             Font = new Font(Font.FontFamily, 16F, FontStyle.Bold),
             AutoSize = true,
             Location = new Point(24, 20)
         };
         var description = new Label {
-            Text = "0.10 詞彙轉換初版檢查點（僅轉換人名、地名、港式詞彙與粗口，保留官方譯文結構）\r\n僅限單機故事模式使用；安裝程式絕不修改原版 RPF，亦不會自動啟動遊戲。",
+            Text = "0.20 詞彙級全面本地化表述檢查點（涵蓋全庫錯譯修正、香港語氣詞彙本地化及編輯尺度統一）\r\n僅限單機故事模式使用；安裝程式絕不修改原版 RPF，亦不會自動啟動遊戲。",
             AutoSize = true,
             Location = new Point(26, 62)
         };
@@ -156,7 +156,7 @@ internal sealed class InstallerForm : Form {
             }
         };
 
-        install.Text = "安裝 0.10";
+        install.Text = "安裝 0.20";
         install.SetBounds(28, 200, 180, 40);
         install.Click += async (sender, e) => await Execute("Install");
 
@@ -231,7 +231,7 @@ internal static class Program {
                 Console.Error.WriteLine(error.Message);
                 return 1;
             }
-            MessageBox.Show(error.Message, "GTA V Enhanced 香港繁中語言包 0.10", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(error.Message, "GTA V Enhanced 香港繁中語言包 0.20", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         } finally {
             Package.Cleanup();

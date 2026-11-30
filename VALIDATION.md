@@ -1,5 +1,17 @@
 # 品質保證與驗證報告 (`VALIDATION.md`)
 
+## 0000. `0.20` 檢查點驗證（2026-11-30，詞彙級全面本地化表述）
+
+| 項目 | 結果 |
+| :--- | :--- |
+| 版本定位 | 詞彙級全面本地化表述檢查點（涵蓋全庫 `5,315` 項英中錯譯修正、`y.sunnylai` 251 項與 AI 24,994 項港式對白／詞彙追蹤修訂匯入） |
+| 追蹤修訂無損匯入 | `tools/import_sdlxliff_020.py` 對比 75 份 `.sdlxliff` 共 `219,073` 句段，`Alignment errors = 0`、`Validation errors = 0`，產出 `25,244` 條複合鍵覆寫（`枱燈` 自動維持 `檯燈`） |
+| 本地化統計（`1,547` 檔／`706,980` 條） | CJK `376,867`、非 CJK 鎖定 `330,113`、實際異動 `214,058`（內容 `133,489`＋標點 `80,569`）；`register_override=40,152`、`semantic_override=7,717`、`full_corpus_override=28,478`、`override_mismatches=0` |
+| 七項 QA Gate（`tools/verify.py`） | **Gate 1–7 全數 `PASS`**（`0` 錯誤；真實 `MHeiHK-Bold` 13,485 碼位字庫核對 **新引入缺字 `0`**） |
+| `mods\` Core 3 RPF 回讀 | `CwRpfCli verify-rpf`：`checked 1215 file(s), scan_errors=0, mismatches=0`；原版 `update2.rpf`、`x64b.rpf`、`update.rpf` SHA-256 維持不變 |
+| 差量補丁體積（`GTAVHKP1`） | `core3_update2.hkp`（`6.01 MB`）＋`core3_x64b.hkp`（`4.33 MB`）＋`core3_update.hkp`（`0.10 MB`），合計 **`10.45 MB`** |
+| EXE／沙盒安裝還原驗證 | `GTAV-Enhanced-zhHK-Setup-0.20.exe --verify-payload` 退出碼 `0`；隔離沙盒實測 `InstallCore.ps1` 安裝與卸載，重建後之 Core 3 RPF 與 `mods\` 成品 SHA-256 **100% 吻合** |
+
 ## 000. `0.10` 公開初版檢查點驗證（2026-11-28，EXE + BAT 安裝版）
 
 | 項目 | 結果 |

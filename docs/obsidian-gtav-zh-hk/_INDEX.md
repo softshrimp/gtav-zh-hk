@@ -1,6 +1,6 @@
 ---
 date: 2026-11-22
-updated: 2026-11-28
+updated: 2026-11-30
 tags:
   - moc
   - gtav
@@ -10,23 +10,43 @@ tags:
   - enhanced
 project: gtav-zh-hk
 author: 柔軟的蝦
-version: 0.10
-status: enhanced-v2-core3-complete-dlc-phase2-in-progress
+version: 0.20
+status: v0.20-public-release-and-local-deployed
 ---
 
 # GTA V 繁體中文（香港書面語）語言包 (`GTAV-zh-HK`) — MOC 與跨機進度總覽
 
-> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.2.0` 基礎封裝並成功首輪啟動 **GTA V Enhanced (Gen 9)**。目前 **v2「零詞表、零豁免、強制 100% 逐句獨立判定（`OK`/`FIX`）」** 已 100% 完成 **Core 3（單機故事模式＋主介面 `138,901` 條／`3,181` 批）** 與 500 句盲測 `pro` 二審、重編 7-Gate QA、重封 `mods\` Core 3 RPF（`1,215` 檔）及重建便攜包，現正續跑 Phase 2 DLC 獨有 `68,733` 條／`1,542` 批。
+> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.10`（公開純詞彙初版）及 **`v0.20`（詞彙級全面本地化表述檢查點，已公開發布並部署至本機 `mods\`）**。
 
-## 最新進度（2026-11-28）— 公開初版檢查點 `0.10`（EXE + BAT 安裝版，崔利華／老崔）
+## 最新進度（2026-11-30）— 公開檢查點 `0.20`（詞彙級全面本地化表述，EXE + BAT + 本機已部署）
 
-- **定位**：將純詞彙／正字／譯名／粗口轉換、保留官方通用譯文（如 `Namaste`＝`平安喜樂`）之狀態凍結為公開初版檢查點 **`0.10`**，並已將 Trevor 譯名調整為「**崔利華／老崔**」。
-- **GitHub 公開倉庫**：`https://github.com/softshrimp/gtav-zh-hk`（**PUBLIC**，`main` 分支，tag `v0.10`）。
+- **定位**：在 `0.10` 純詞彙轉換初版基礎上，完成**詞彙級全面香港本地化表述**與**全庫英中錯譯修正**（`5,315` 項實質錯譯修正＋編輯 `y.sunnylai` 251 項與 AI 24,994 項港式對白／用語追蹤修訂無損匯入）。
+- **GitHub 公開倉庫**：`https://github.com/softshrimp/gtav-zh-hk`（**PUBLIC**，`main` 分支，tag `v0.20`）。
+- **GitHub Release**：`https://github.com/softshrimp/gtav-zh-hk/releases/tag/v0.20`（Pre-release）：
+  - `GTAV-Enhanced-zhHK-Setup-0.20.exe`（`10,496,512` bytes，SHA-256 `c312ee65ecedf2ca5c2bc9406e99c99c22f182057178975f6ace2a044f41d47f`）
+  - `GTAV-Enhanced-zhHK-0.20-portable.zip`（`10,479,161` bytes，SHA-256 `0e875f77a327c472d1f2e43dee764c58377ca3f768641ec62eb7b9d4e7c90d28`）
+  - `SHA256SUMS.txt` & `verification.json`
+- **驗證與本機部署**：
+  - `1,547` 檔／`706,980` 條（異動 `214,058` 條；`register_override=40,152`、`semantic_override=7,717`）**Gate 1–7 全數 PASS**（`MHeiHK-Bold` 0 缺字，`枱燈` 自動維持 `檯燈`）。
+  - 本機 `GTA V Enhanced` 已透過 `0.20` 官方 `InstallCore.ps1` 部署至 `mods\`（`mods\.gtav_zhhk_installed.json` = `0.20`），`CwRpfCli verify-rpf` `1,215` 檔 `scan_errors=0, mismatches=0`，原版 RPF SHA-256 不變，待自行啟動單機故事模式實機複檢。
+
+## 最新進度（2026-11-28 後段）— 官方錯譯全量雙階段審核完成（待發布檢視）
+
+- **審核範圍**：全庫 `219,374` 條唯一 `(原文, 英文)` 配對（Core 3 `147,611` 條／`821` 批 ＋ DLC `71,763` 條／`399` 批）。
+- **雙階段把關**：Stage 1（`flash` 初篩 `5,477` 條）→ Stage 2（`pro` 反方辯護逐條核證＋程式閘門過濾），最終確立 **`5,315` 條出師有名的實質錯譯修正**（Core 3 `3,722` ＋ DLC `1,593`），實際命中全庫 **`8,887` 條紀錄**。
+- **錯譯分類**：詞義誤譯 `3,181`、漏譯／無中生有 `948`、慣用語死譯 `434`、正反立場顛倒 `304`、主受詞錯置 `233`、介面／機制誤導 `215`。
+- **輸出與複合鍵機制**：[localize.py](tools/localize.py) 已支援 `sha256(orig_tw + "\0" + en)` 複合鍵（[overrides_semantic.json](config/overrides_semantic.json)），徹底杜絕多義短句撞車；完整證據清冊存於 [semantic-corrections.json](docs/semantic-corrections.json)。
+- **驗證與本機 `mods\`**：單元測試通過；`1,547` 檔／`706,980` 條 Gate 1–7 全數 **PASS**（0 缺字）；`CwRpfCli verify-rpf` `1,215` 檔零錯誤；原版 RPF SHA-256 不變。**未 `git push`、未覆蓋 `v0.10`、未啟動遊戲**，待實機抽查與確認下一版號後發布。
+
+## 最新進度（2026-11-28）— 公開初版檢查點 `0.10`（EXE + BAT 安裝版）
+
+- **定位**：將 `v0.2.2`（純詞彙／正字／譯名／粗口轉換、保留官方通用譯文如 `Namaste`＝`平安喜樂`）凍結為公開初版檢查點 **`0.10`**。
+- **GitHub 公開倉庫**：`https://github.com/softshrimp/gtav-zh-hk`（已轉為 **PUBLIC**，`main` commit `c27c0e1→已更新為崔利華／老崔`，tag `v0.10`）。
 - **GitHub Release**：`https://github.com/softshrimp/gtav-zh-hk/releases/tag/v0.10`（Pre-release）：
   - `GTAV-Enhanced-zhHK-Setup-0.10.exe`（`10,500,096` bytes，SHA-256 `320f4277911d20c41f84c34f7dd449b385528ee33d97084478308b3210b52e5e`）
   - `GTAV-Enhanced-zhHK-0.10-portable.zip`（`10,482,408` bytes，SHA-256 `c57efb8c7ab58e2c26635921ae4bf99017275bf62ce9094ec882c12417041b26`，內附 `Install.bat`／`Uninstall.bat`）
   - `SHA256SUMS.txt` & `verification.json`
-- **技術驗證**：512-byte 區塊差量格式 `GTAVHKP1`（`10.45 MB`）；`Setup.exe --verify-payload` 通過；沙盒實測 `InstallCore.ps1` 安裝／卸載及 `CwRpfCli verify-rpf`（`1,215` 檔零錯誤），原版 RPF SHA-256 不變。
+- **技術驗證**：512-byte 區塊差量格式 `GTAVHKP1`（`10.45 MB`）；`Setup.exe --verify-payload` 通過；沙盒實測 `InstallCore.ps1` 安裝／卸載，重建 Core 3 `mods\` RPF SHA-256 逐位元 100% 吻合，原版 RPF SHA-256 不變。
 
 ## 最新進度（2026-11-25 後段）— v0.2.2 回退越界改動
 
@@ -53,7 +73,7 @@ status: enhanced-v2-core3-complete-dlc-phase2-in-progress
 | GitHub 私人儲存庫 | `https://github.com/softshrimp/gtav-zh-hk`（`main` 分支） |
 | Windows 本機專案路徑 | `D:\GameLocalization\gtav-zh-hk`（工作區目前保留本機未提交改動，待實機驗收後整理提交） |
 | Windows 目標遊戲 | **Steam `Grand Theft Auto V Enhanced` (`1.0.1158.16`, BuildID `25971420`)**<br>路徑：`C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V Enhanced` |
-| Mac 來源專案（`v0.1.0`） | Git `main` commit `a20284d` |
+| Mac 來源專案路徑（`v0.1.0`） | `/Users/sunnyyylai/Documents/Agy/gtav-zh-hk`（Git `main` commit `a20284d`） |
 | 參考前作與規範 | `softshrimp/Modern-Warfare-HK`、`softshrimp/ac-black-flag-resynced-zh-hk`、`[[GLOSSARY]]` |
 | 上游語料 `lollolong/gxt2` (MIT) | Commit `450292f5a01a94926a32a1a911ef02429a26678b`（新版 `global.gxt2`：繁中 63,383／簡中 63,390／美式英文 63,382 ＋ `labels.txt`） |
 | 上游語料 `Katock-Cricket/GTAV-CNDub-Agent` (MIT) | Commit `f7cc258f273e2400c8e592d67400f4f989cc0fbc`（全套 609 個故事模式 `.oxt`；為 `global` 補回 82 條獨有舊鍵，合計 63,465 條） |

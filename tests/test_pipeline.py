@@ -379,6 +379,103 @@ def test_full_corpus_overrides_sha256() -> None:
     print("PASS: overrides_full_corpus.json SHA-256 lookup, manual precedence, & non-CJK lock")
 
 
+def test_semantic_overrides_composite_key() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        cfg_dir = Path(tmp) / "cfg"
+        shutil.copytree(ROOT / "config", cfg_dir)
+
+        # 1. Backward compatibility when overrides_semantic.json is absent
+        sem_path = cfg_dir / "overrides_semantic.json"
+        if sem_path.exists():
+            sem_path.unlink()
+        loc_absent = Localizer(config_dir=cfg_dir)
+        assert loc_absent.semantic_overrides == {}
+
+        # 2. Backward compatibility when overrides_semantic.json has empty entries
+        sem_path.write_text(json.dumps({"entries": {}}, ensure_ascii=False), encoding="utf-8")
+        loc_empty = Localizer(config_dir=cfg_dir)
+        assert loc_empty.semantic_overrides == {}
+
+        # 3. Composite (orig_tw, en) disambiguation & precedence
+        shared_tw = "請選擇你的控制器。"
+        en_gamepad = "  Please select your controller.  "
+        en_npc = "Please select your air traffic controller."
+        manual_tw = "~z~媽的，我不知道。兩邊都不是啊。"
+        non_cjk_src = "~INPUT_CONTEXT~"
+
+        sem_key_gamepad = hashlib.sha256((shared_tw + "\0" + en_gamepad.strip()).encode("utf-8")).hexdigest()
+        sem_key_manual = hashlib.sha256((manual_tw + "\0" + "~z~Shit, I dunno. They both look hard.").encode("utf-8")).hexdigest()
+        sem_key_non_cjk = hashlib.sha256((non_cjk_src + "\0" + "Context").encode("utf-8")).hexdigest()
+
+        sem_entries = {
+            sem_key_gamepad: {"hk": "請選擇你的手掣", "reason": "disambiguate gamepad"},
+            sem_key_manual: {"hk": "不應覆蓋手動覆寫", "reason": "test manual precedence"},
+            sem_key_non_cjk: {"hk": "不應改動非CJK", "reason": "test non-cjk lock"},
+        }
+        sem_path.write_text(json.dumps({"entries": sem_entries}, ensure_ascii=False), encoding="utf-8")
+
+        fc_entries = {
+            hashlib.sha256(shared_tw.encode("utf-8")).hexdigest(): {
+                "hk": "全庫舊版控制器",
+                "reason": "test semantic precedence over full_corpus",
+            }
+        }
+        (cfg_dir / "overrides_full_corpus.json").write_text(
+            json.dumps({"entries": fc_entries}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+        loc = Localizer(config_dir=cfg_dir)
+
+        # Matching en_text receives semantic override (and wins over full_corpus_overrides)
+        got_gp, st_gp, cat_gp = loc.localize_entry("sample.gxt2", 0x1, shared_tw, en_gamepad)
+        assert got_gp == "請選擇你的手掣", got_gp
+        assert st_gp["semantic_override"] == 1 and cat_gp == "semantic"
+
+        # Identical orig_tw with different en_text does NOT receive semantic override
+        got_npc, st_npc, cat_npc = loc.localize_entry("sample.gxt2", 0x2, shared_tw, en_npc)
+        assert got_npc == "全庫舊版控制器", got_npc
+        assert st_npc.get("semantic_override", 0) == 0 and cat_npc == "full_corpus"
+
+        # Manual override still takes precedence over semantic override
+        got_man, st_man, cat_man = loc.localize_entry(
+            "arm1aud.gxt2",
+            0x2DAB8969,
+            manual_tw,
+            "~z~Shit, I dunno. They both look hard.",
+            strict_override=True,
+        )
+        assert got_man == "~z~該死，我不知道，兩部車都很有型"
+        assert st_man["manual_override"] == 1 and cat_man != "semantic"
+
+        # Non-CJK lock still holds
+        got_ncjk, st_ncjk, cat_ncjk = loc.localize_entry("any.gxt2", 0x3, non_cjk_src, "Context")
+        assert got_ncjk == non_cjk_src and not st_ncjk and cat_ncjk is None
+    print("PASS: overrides_semantic.json composite (orig_tw, en) disambiguation & precedence")
+
+
+def test_register_020_overrides_precedence() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        cfg_dir = Path(tmp) / "config"
+        shutil.copytree(ROOT / "config", cfg_dir)
+        tw = "前往夜店。"
+        en = "Go to the Nightclub."
+        key = hashlib.sha256((tw + "\0" + en).encode("utf-8")).hexdigest()
+        (cfg_dir / "overrides_semantic.json").write_text(
+            json.dumps({"entries": {key: {"hk": "前往夜店（語義）"}}}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        (cfg_dir / "overrides_register_020.json").write_text(
+            json.dumps({"entries": {key: {"hk": "前往夜總會", "src": "antigravity"}}}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        loc = Localizer(config_dir=cfg_dir)
+        got, st, cat = loc.localize_entry("sample.gxt2", 0x1, tw, en)
+        assert got == "前往夜總會", got
+        assert st["register_override"] == 1 and cat == "register_020"
+    print("PASS: overrides_register_020.json precedence over semantic_overrides")
+
+
 def main() -> int:
     test_protected_spans_preserved()
     test_trailing_period_rules()
@@ -392,6 +489,8 @@ def main() -> int:
     test_particle_rules_and_protections()
     test_slang_and_false_positive_guards()
     test_full_corpus_overrides_sha256()
+    test_semantic_overrides_composite_key()
+    test_register_020_overrides_precedence()
     print("ALL PHASE 4 PIPELINE TESTS PASSED")
     return 0
 
