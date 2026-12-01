@@ -8,7 +8,7 @@
 
 ## 下載正式版（v1.0）
 
-[前往 v1.0 正式版發佈頁](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.0) · [下載 EXE 圖形安裝版（推薦）](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/GTAV-Enhanced-zhHK-Setup-1.0.exe) · [下載 BAT 便攜版 ZIP](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/GTAV-Enhanced-zhHK-1.0-portable.zip) · [SHA256 校驗碼](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/SHA256SUMS.txt)
+[線上互動體驗（EN → 官方繁中 vs 香港化模擬）](https://softshrimp.github.io/gtav-zh-hk/) · [前往 v1.0 正式版發佈頁](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.0) · [下載 EXE 圖形安裝版（推薦）](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/GTAV-Enhanced-zhHK-Setup-1.0.exe) · [下載 BAT 便攜版 ZIP](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/GTAV-Enhanced-zhHK-1.0-portable.zip) · [SHA256 校驗碼](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.0/SHA256SUMS.txt)
 
 > **安全警示**：本語言包**僅限單機故事模式（Story Mode）**搭配 `mods\` 資料夾使用。安裝程式會自動為 `args.txt` 加上 `-nobattleye -noBE`；絕對不可在載入 `mods\` 或 ASI 模組的狀態下進入 GTA Online，進入線上模式前請先還原原版並移除第三方載入器。
 

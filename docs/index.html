@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA V Enhanced｜EN → 官方繁中 vs 香港化 v1.0 互動體驗</title>
+  <meta name="description" content="未玩過 GTA V 都可以兩分鐘親身模擬體驗：同一句英文如何由台灣官方繁中變成香港電影字幕、街頭對話與港式系統介面。" />
+  <style>
+    :root {
+      --bg: #0d1420;
+      --bg-soft: #111b2b;
+      --card: #152032;
+      --card-2: #1a283e;
+      --border: #273954;
+      --text: #eef3fa;
+      --muted: #9eb0c9;
+      --gold: #e5c15e;
+      --gold-dim: rgba(229, 193, 94, 0.14);
+      --crimson: #d44646;
+      --crimson-dim: rgba(212, 70, 70, 0.16);
+      --teal: #3fb3b8;
+      --teal-dim: rgba(63, 179, 184, 0.15);
+      --green: #46c27b;
+      --green-dim: rgba(70, 194, 123, 0.14);
+      --shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #18273e 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: "Microsoft JhengHei UI", "PingFang HK", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(13, 20, 32, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.2px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--gold), #c79a2b);
+      color: #0e1622;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .nav-btn:hover { border-color: var(--gold); background: var(--card-2); text-decoration: none; }
+
+    .mild-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      color: var(--muted);
+      user-select: none;
+    }
+    .mild-toggle.active {
+      border-color: var(--teal);
+      color: var(--text);
+      background: var(--teal-dim);
+    }
+    .mild-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--crimson);
+    }
+    .mild-toggle.active .mild-dot { background: var(--teal); }
+
+    /* Hero */
+    .hero {
+      padding: 34px 0 26px;
+    }
+    .hero-card {
+      background: linear-gradient(135deg, rgba(21, 32, 50, 0.96), rgba(16, 25, 40, 0.98));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.45rem, 2.7vw, 2.15rem);
+      line-height: 1.28;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #cfa135);
+      color: #0e1522;
+      font-weight: 700;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary:hover { filter: brightness(1.06); text-decoration: none; }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: var(--gold); text-decoration: none; }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .stat-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+    .stat-lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Section */
+    section { padding: 26px 0; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-sub { color: var(--muted); font-size: 0.92rem; margin: 4px 0 0; }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Simulator Controls */
+    .sim-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab-group, .lang-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill-btn {
+      background: var(--bg-soft);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-btn:hover { color: var(--text); border-color: #466089; }
+    .pill-btn.active {
+      background: var(--gold-dim);
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+    .lang-btn.active[data-lang="en"] { background: rgba(158, 176, 201, 0.16); color: #eef3fa; border-color: #9eb0c9; }
+    .lang-btn.active[data-lang="tw"] { background: var(--teal-dim); color: #7be3e8; border-color: var(--teal); }
+    .lang-btn.active[data-lang="hk"] { background: var(--crimson-dim); color: #ff8e8e; border-color: var(--crimson); }
+    .lang-btn.active[data-lang="all"] { background: var(--gold-dim); color: var(--gold); border-color: var(--gold); }
+
+    /* Cinema Tab */
+    .cinema-stage {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #2e4260;
+      background: #070b12;
+      aspect-ratio: 16 / 9;
+      max-height: 490px;
+      width: 100%;
+    }
+    .cinema-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.84) contrast(1.05);
+    }
+    .cinema-letterbox-top, .cinema-letterbox-bot {
+      position: absolute;
+      left: 0; right: 0;
+      height: 8%;
+      background: rgba(5, 8, 14, 0.9);
+      pointer-events: none;
+    }
+    .cinema-letterbox-top { top: 0; }
+    .cinema-letterbox-bot { bottom: 0; }
+    .cinema-hud {
+      position: absolute;
+      top: 11%;
+      left: 18px;
+      right: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+    .hud-tag {
+      background: rgba(9, 14, 22, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--gold);
+      backdrop-filter: blur(4px);
+    }
+    .subtitle-box {
+      position: absolute;
+      left: 5%;
+      right: 5%;
+      bottom: 11%;
+      text-align: center;
+      background: linear-gradient(to top, rgba(6, 10, 16, 0.88), rgba(6, 10, 16, 0.56));
+      padding: 14px 20px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .sub-line {
+      font-size: clamp(1.02rem, 2.1vw, 1.48rem);
+      font-weight: 700;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+      line-height: 1.45;
+    }
+    .sub-stack {
+      display: grid;
+      gap: 6px;
+      text-align: left;
+      font-size: clamp(0.86rem, 1.4vw, 1.02rem);
+    }
+    .sub-stack .tag-pill {
+      display: inline-block;
+      min-width: 56px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 8px;
+      text-align: center;
+    }
+    .tag-en { background: rgba(158, 176, 201, 0.25); color: #dce7f7; }
+    .tag-tw { background: rgba(63, 179, 184, 0.28); color: #84edf2; }
+    .tag-hk { background: rgba(212, 70, 70, 0.34); color: #ffb2b2; }
+
+    .scene-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .scene-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .scene-pill {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .scene-pill.active {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: var(--gold-dim);
+      font-weight: 700;
+    }
+
+    .breakdown-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .lang-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .lang-card.is-hk { border-color: rgba(212, 70, 70, 0.55); background: rgba(212, 70, 70, 0.06); }
+    .lang-card.is-tw { border-color: rgba(63, 179, 184, 0.45); }
+    .lang-card-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .lang-card.is-hk .lang-card-label { color: #ff9c9c; }
+    .lang-card.is-tw .lang-card-label { color: #7ce3e8; }
+    .note-banner {
+      margin-top: 12px;
+      background: var(--gold-dim);
+      border: 1px solid rgba(229, 193, 94, 0.36);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      color: #f6e7b8;
+    }
+
+    /* Menu Simulator Tab */
+    .menu-sim {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .gta-menu {
+      background: #0a0f18;
+      border: 1px solid #2d405e;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .gta-menu-header {
+      background: linear-gradient(90deg, #1b365d, #11223b);
+      padding: 12px 16px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--gold);
+    }
+    .gta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: background 0.12s;
+      font-size: 0.94rem;
+    }
+    .gta-row:hover { background: rgba(255, 255, 255, 0.06); }
+    .gta-row.active {
+      background: #eef3fa;
+      color: #0b111a;
+      font-weight: 700;
+    }
+    .gta-row .val { color: var(--gold); font-size: 0.88rem; }
+    .gta-row.active .val { color: #9c2b2b; }
+
+    /* Phone Bleeter Tab */
+    .phone-wrap {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .phone-frame {
+      background: #090d14;
+      border: 3px solid #304463;
+      border-radius: 28px;
+      padding: 16px 14px 20px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
+    }
+    .phone-notch {
+      width: 110px;
+      height: 16px;
+      background: #1b283d;
+      border-radius: 10px;
+      margin: 0 auto 12px;
+    }
+    .phone-app-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      background: #132238;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #63d2ff;
+    }
+    .bleet-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .bleet-item:hover, .bleet-item.active { border-color: var(--gold); }
+    .bleet-meta {
+      font-size: 0.76rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .bleet-body { font-size: 0.89rem; line-height: 1.48; }
+
+    /* Quiz */
+    .quiz-box {
+      display: grid;
+      gap: 16px;
+    }
+    .quiz-progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .quiz-prompt {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: grid;
+      gap: 8px;
+    }
+    .quiz-options {
+      display: grid;
+      gap: 10px;
+    }
+    .quiz-opt {
+      text-align: left;
+      background: var(--bg-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--gold); background: var(--card-2); }
+    .quiz-opt.correct { border-color: var(--green); background: var(--green-dim); color: #bff5d4; }
+    .quiz-opt.wrong { border-color: var(--crimson); background: var(--crimson-dim); color: #ffc2c2; }
+    .quiz-feedback {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.93rem;
+    }
+
+    /* Explorer */
+    .explorer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .search-input {
+      background: var(--bg-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 0.92rem;
+      min-width: 260px;
+      flex: 1;
+      max-width: 380px;
+    }
+    .search-input:focus { outline: none; border-color: var(--gold); }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .ex-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ex-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .cat-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--gold-dim);
+      color: var(--gold);
+    }
+    .copy-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 0.76rem;
+      cursor: pointer;
+    }
+    .copy-btn:hover { color: var(--text); border-color: var(--gold); }
+    .ex-row { font-size: 0.89rem; }
+    .ex-row strong { font-size: 0.76rem; display: inline-block; min-width: 68px; color: var(--muted); }
+    .ex-row.hk strong { color: #ff9c9c; }
+    .ex-row.hk span { color: #ffffff; font-weight: 600; }
+    .ex-note { font-size: 0.82rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 7px; margin-top: 2px; }
+
+    .hidden { display: none !important; }
+
+    footer {
+      margin-top: 30px;
+      border-top: 1px solid var(--border);
+      padding: 24px 0 38px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-card, .menu-sim, .phone-wrap, .breakdown-grid, .cards-grid {
+        grid-template-columns: 1fr;
+      }
+      .phone-frame { max-width: 420px; margin: 0 auto; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">v1.0</span>
+        <span>GTA V Enhanced 繁中香港化｜互動對比體驗</span>
+      </div>
+      <div class="nav-links">
+        <a class="nav-btn" href="#simulator">實機模擬器</a>
+        <a class="nav-btn" href="#quiz">錯譯小測驗</a>
+        <a class="nav-btn" href="#explorer">48 條語料探索</a>
+        <button id="mildToggle" class="mild-toggle" type="button" title="切換是否遮蔽強粗口字眼">
+          <span class="mild-dot"></span>
+          <span id="mildLabel">尺度：原汁原味</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-card">
+        <div>
+          <h1>未玩過 GTA V？<br /><span>兩分鐘體驗 EN → 官方繁中 vs 香港化</span></h1>
+          <p>
+            同一句英文，台灣官方譯文與香港地道字幕可以差幾遠？切換下面嘅實機字幕、遊戲設定選單同洛聖都手機動態，親手感受《GTA V Enhanced》<code>v1.0</code> 全面香港化重譯點樣修正 <code>5,315</code> 項錯譯、掃除歐化腔調，變成自然貼地嘅港產對白。
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#simulator">立即開始模擬體驗 ↓</a>
+            <a class="btn-ghost" href="https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.0" target="_blank" rel="noopener">下載 v1.0 語言包（GitHub）</a>
+            <a class="btn-ghost" href="https://github.com/softshrimp/gtav-zh-hk" target="_blank" rel="noopener">查看原始碼與規格</a>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-num">300,427</div>
+            <div class="stat-lbl">實機修訂條目（全庫 706,980 條）</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">5,315 項</div>
+            <div class="stat-lbl">英中實質錯譯修正</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">171,126</div>
+            <div class="stat-lbl">v1.0 覆寫規則（命中 277,199 處）</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">0 缺字</div>
+            <div class="stat-lbl">實測 MHeiHK-Bold 13,485 碼位</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Simulator -->
+    <section id="simulator">
+      <div class="sec-head">
+        <div>
+          <h2>1. 三場景實機模擬器</h2>
+          <p class="sec-sub">先揀場景，再即時切換「英文原文」、「官方繁中（台版）」同「v1.0 香港化」，睇畫面點樣即時變身。</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="sim-toolbar">
+          <div class="tab-group" role="tablist">
+            <button class="pill-btn tab-btn active" data-tab="cinema" type="button">🎬 電影過場字幕</button>
+            <button class="pill-btn tab-btn" data-tab="menu" type="button">⚙️ 遊戲設定選單</button>
+            <button class="pill-btn tab-btn" data-tab="phone" type="button">📱 洛聖都手機動態</button>
+          </div>
+          <div class="lang-group" aria-label="模擬語言切換">
+            <button class="pill-btn lang-btn" data-lang="en" type="button">🇬🇧 英文原文 (EN)</button>
+            <button class="pill-btn lang-btn" data-lang="tw" type="button">🇹🇼 官方繁中 (ZHTW)</button>
+            <button class="pill-btn lang-btn active" data-lang="hk" type="button">🇭🇰 v1.0 香港化 (ZHHK)</button>
+            <button class="pill-btn lang-btn" data-lang="all" type="button">🔀 三語同屏對照</button>
+          </div>
+        </div>
+
+        <!-- Tab A: Cinema -->
+        <div id="tab-cinema" class="tab-pane">
+          <div class="cinema-stage">
+            <img src="./cover.jpg" alt="Los Santos sunset scene" />
+            <div class="cinema-letterbox-top"></div>
+            <div class="cinema-letterbox-bot"></div>
+            <div class="cinema-hud">
+              <span class="hud-tag" id="cinemaSceneBadge">場景 1 / 6 · 貪腐對罵</span>
+              <span class="hud-tag" id="cinemaLangBadge">目前顯示：v1.0 香港化 (ZHHK)</span>
+            </div>
+            <div class="subtitle-box" id="cinemaSubBox"></div>
+          </div>
+
+          <div class="scene-nav">
+            <div class="scene-pills" id="cinemaPills"></div>
+            <div style="display:flex;gap:8px;">
+              <button class="nav-btn" id="prevSceneBtn" type="button">← 上一句</button>
+              <button class="nav-btn" id="nextSceneBtn" type="button">下一句 →</button>
+            </div>
+          </div>
+
+          <div class="breakdown-grid" id="cinemaBreakdown"></div>
+          <div class="note-banner" id="cinemaNote"></div>
+        </div>
+
+        <!-- Tab B: Menu -->
+        <div id="tab-menu" class="tab-pane hidden">
+          <div class="menu-sim">
+            <div class="gta-menu">
+              <div class="gta-menu-header">
+                <span id="menuHeaderTitle">設定 / 常用詞彙</span>
+                <span id="menuHeaderLang" style="color:var(--gold);font-size:0.84rem;">ZHHK v1.0</span>
+              </div>
+              <div id="menuRows"></div>
+            </div>
+            <div>
+              <div class="lang-card" style="margin-bottom:12px;">
+                <div class="lang-card-label">已選項目三語對照（點擊左側任何一行）</div>
+                <div id="menuDetail"></div>
+              </div>
+              <div class="note-banner" id="menuNote"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab C: Phone -->
+        <div id="tab-phone" class="tab-pane hidden">
+          <div class="phone-wrap">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-app-bar">
+                <span>Bleeter &amp; 短訊動態</span>
+                <span id="phoneLangTag" style="color:var(--gold);font-size:0.78rem;">ZHHK</span>
+              </div>
+              <div id="phoneFeed"></div>
+            </div>
+            <div>
+              <div class="lang-card" style="margin-bottom:12px;">
+                <div class="lang-card-label">點擊左側任何一則貼文／短訊查看逐字對比</div>
+                <div id="phoneDetail"></div>
+              </div>
+              <div class="note-banner" id="phoneNote"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz">
+      <div class="sec-head">
+        <div>
+          <h2>2. 「睇下官方原譯邊度錯？」小測驗</h2>
+          <p class="sec-sub">就算未玩過遊戲，對照英文原文都可以一眼捉到官方繁中譯錯咗啲乜。共 6 題真實遊戲句子。</p>
+        </div>
+      </div>
+
+      <div class="panel quiz-box">
+        <div class="quiz-progress">
+          <span id="quizCounter">第 1 / 6 題</span>
+          <span id="quizScore">目前得分：0 / 6</span>
+        </div>
+        <div class="quiz-prompt" id="quizPrompt"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback hidden" id="quizFeedback"></div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;">
+          <button class="nav-btn hidden" id="quizNextBtn" type="button">下一題 →</button>
+          <button class="btn-primary hidden" id="quizRestartBtn" type="button">重新挑戰</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corpus Explorer -->
+    <section id="explorer">
+      <div class="sec-head">
+        <div>
+          <h2>3. 精選實機語料探索器（48 條真實對照）</h2>
+          <p class="sec-sub">可按分類篩選或輸入關鍵字搜尋（支援英文、官方原繁中及香港化譯文），一鍵複製對比。</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="explorer-controls">
+          <div class="tab-group" id="explorerCats"></div>
+          <input id="explorerSearch" class="search-input" type="search" placeholder="搜尋關鍵字，例如：選美、臭四、手掣、試駕、搜索..." />
+        </div>
+        <div id="explorerCount" style="font-size:0.84rem;color:var(--muted);margin-bottom:12px;"></div>
+        <div class="cards-grid" id="explorerGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>作者：<strong>柔軟的蝦</strong> · GTA V Enhanced 繁體中文（香港化）語言包 <code>v1.0</code></div>
+      <div style="margin-top:6px;">
+        <a href="https://github.com/softshrimp/gtav-zh-hk" target="_blank" rel="noopener">GitHub 倉庫</a> ·
+        <a href="https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.0" target="_blank" rel="noopener">v1.0 正式版下載</a> ·
+        <a href="https://github.com/softshrimp/gtav-zh-hk/blob/main/docs/semantic-corrections.json" target="_blank" rel="noopener">5,315 項錯譯完整證據清冊</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const SCENES = [
+        {
+          id: "corrupt",
+          title: "1. 貪腐對罵",
+          en: "Corrupt-ass bitch!",
+          tw: "王八的腐敗婊子！",
+          hk: "貪到出汁，臭四！",
+          note: "官方直譯「王八的腐敗婊子」偏台式生硬；v1.0 用「貪到出汁」配港式市井稱呼「臭四」，神韻十足又無字庫缺字。"
+        },
+        {
+          id: "psycho",
+          title: "2. 街頭開火",
+          en: "What the fuck you talking about? You a psychotic motherfucker.",
+          tw: "你他媽的在說些什麼屁話？操你媽的你瘋啦？",
+          hk: "仆街，你講甚麼鬼？你這個痴線佬！",
+          note: "去除重覆台式粗口「他媽的／操你媽」，轉成香港街頭與電影字幕自然對罵節奏。"
+        },
+        {
+          id: "cheat",
+          title: "3. 家庭互串",
+          en: "Trust you to cheat, Dad. Great example.",
+          tw: "就知道你會作弊，老爸。好個以身作則啊。",
+          hk: "就知你會出術，爸。真是好榜樣",
+          note: "英文 cheat 在家庭日常語境譯作「出術」，比「作弊」更貼近香港父子／父女對話。"
+        },
+        {
+          id: "nail",
+          title: "4. 捉姦爆發",
+          en: "You come into my house, take my money, and nail my wife? Are you fucking kiddin' me?",
+          tw: "誰叫你進我的家、拿我的錢、上我的老婆？你他媽的在玩我嗎？",
+          hk: "入我屋，收我錢，還搞我老婆？你玩我啊？",
+          note: "將冗長「誰叫你進我的家…」壓縮成三拍短句「入我屋，收我錢，還搞我老婆？」，節奏更凌厲。"
+        },
+        {
+          id: "ballas",
+          title: "5. 江湖兄弟",
+          en: "Man, ain't nobody controlling Lamar. Not me, not you. Man, you know what, fuck the Ballas.",
+          tw: "沒人管得了拉瑪，兄弟。我管不了，你也管不了。兄弟，我跟你講......去他的巴勒幫。",
+          hk: "拉瑪誰也管不了。我管不了，你也管不了。巴拉斯幫？叫他們收皮吧",
+          note: "鎖定幫派專名「巴拉斯幫」，並以「叫他們收皮吧」代替機械死譯「去他的」。"
+        },
+        {
+          id: "blown",
+          title: "6. 穿崩甩警",
+          en: "Shit! Cover blown, honcho. Gotta lose the cops before the next drop.",
+          tw: "靠！形跡敗露，老大。在前往下一個投放點前，要先甩掉條子。",
+          hk: "仆街，老大，我們穿崩了。去下一個投放點前，先甩掉警察",
+          note: "台式「靠／形跡敗露／條子」全面轉為港式「穿崩／甩掉警察」，語氣立體自然。"
+        }
+      ];
+
+      const MENU_ITEMS = [
+        { en: "Resolution", tw: "解析度", hk: "解像度", enVal: "3840 x 2160", twVal: "3840 x 2160", hkVal: "3840 x 2160", note: "香港電腦及遊戲標準用詞「解像度」。" },
+        { en: "Frame Rate", tw: "畫面播放速率", hk: "幀率", enVal: "120 Hz", twVal: "120 Hz", hkVal: "120 Hz", note: "直接精簡為玩家慣用的「幀率」（已核對「幀」字在字庫內）。" },
+        { en: "Video Memory", tw: "視訊記憶體", hk: "顯示記憶體", enVal: "8192 MB", twVal: "8192 MB", hkVal: "8192 MB", note: "「視訊」屬台灣用語，港式硬件統一作「顯示記憶體」。" },
+        { en: "Shader Quality", tw: "著色器品質", hk: "著色器質素", enVal: "Very High", twVal: "非常高", hkVal: "非常高", note: "台灣「品質」統一轉為香港「質素」。" },
+        { en: "Water Quality", tw: "水波紋品質", hk: "水面效果質素", enVal: "High", twVal: "高", hkVal: "高", note: "更準確反映 Water Quality 整體水面渲染設定。" },
+        { en: "Population Density", tw: "人口密集程度", hk: "人口密度", enVal: "100%", twVal: "100%", hkVal: "100%", note: "簡潔精準的香港系統標籤。" },
+        { en: "Distance Scaling", tw: "視野調整", hk: "視距調整", enVal: "100%", twVal: "100%", hkVal: "100%", note: "Distance Scaling 調整繪製距離，譯作「視距調整」更明確。" },
+        { en: "Gamepad", tw: "控制器", hk: "手掣", enVal: "Configured", twVal: "已設定", hkVal: "已設定", note: "遊戲操作裝置統一作「手掣」，同時保護場景物件（如魚雷控制器）不誤改。" },
+        { en: "Restore Defaults", tw: "恢復為預設值", hk: "還原預設值", enVal: "[Space]", twVal: "[Space]", hkVal: "[Space]", note: "貼近香港軟件及遊戲介面習慣。" },
+        { en: "Taxi", tw: "計程車", hk: "的士", enVal: "Call Cab", twVal: "呼叫計程車", hkVal: "召的士", note: "配合英文語境區分：taxi → 的士；rental car → 租車。" },
+        { en: "Motorcycle", tw: "機車", hk: "電單車", enVal: "2-Wheel", twVal: "兩輪載具", hkVal: "兩輪車輛", note: "全面替換「機車／摩托車」為香港「電單車」。" },
+        { en: "Vinewood Hills", tw: "好麥塢山", hk: "維恩活山", enVal: "District", twVal: "地區", hkVal: "地區", note: "全庫統一香港粵語音譯：Vinewood → 維恩活、Blaine County → 布連郡。" }
+      ];
+
+      const PHONE_POSTS = [
+        {
+          handle: "@nevastopballin",
+          en: "@nevastopballin grove street got lit up 4 real old skool style - families motherfuckas blazin in here forgettin this is r house now",
+          tw: "*nevastopballin @就是要耍寶 葛羅夫街那邊出事柳，超老派的，就幫派家族的混蛋在這裡亂搞，完全忘記這是偶們的地盤",
+          hk: "*nevastopballin @就是要耍寶 格羅夫街真開片了 老派駁火那種 血盟那班仆街來亂開槍 忘了這是我們的地頭",
+          note: "原譯台灣注音火星文「出事柳／偶們」改寫為地道港式街頭社交口吻「開片／駁火／地頭」。"
+        },
+        {
+          handle: "@brianaleatherDD",
+          en: "@brianaleatherDD To the asshole at work who keeps stealing my sandwiches, today's wasn't peanut butter.",
+          tw: "*brianaleatherDD @皮衣布萊安納DD 給那個每天偷我三明治的混蛋同事，今天塗的可不是花生醬喔。",
+          hk: "*brianaleatherDD @皮衣布萊安納DD 公司那個日日偷我三文治的仆街，今日那份塗的可不是花生醬",
+          note: "「三明治→三文治」、刪除尾隨語氣助詞「喔」，港味打工仔怨氣即現。"
+        },
+        {
+          handle: "LS Daily News",
+          en: "Rough ride for LS Transport as public transportation deemed for losers.",
+          tw: "一般認為只有窩囊廢才搭大眾運輸，洛聖都大眾運輸股價因此低迷。",
+          hk: "搭巴士被指是廢柴專利，洛聖都公共運輸股價跌穿底",
+          note: "財經諷刺新聞標題化：「窩囊廢→廢柴專利」、「股價因此低迷→股價跌穿底」。"
+        },
+        {
+          handle: "Lifeinvader / Eyefind",
+          en: "The search engine that knows everything about you, mostly because it drives around in cars collecting all your private data.",
+          tw: "這支搜尋引擎知道你的一切，因為他們開著工作車，四處收集你的私人秘密。",
+          hk: "天下事未必全知，你的事它就樣樣知。畢竟它有車隊周街收集你的私隱",
+          note: "重寫美式諷刺廣告梗，順口又有節奏，並統一「隱私→私隱」。"
+        },
+        {
+          handle: "Michael SMS",
+          en: "Amanda! Are you fucking kidding me? You whore! How are there enough hours in the day for you to fuck this many guys?",
+          tw: "亞曼達！開什麼玩笑？你這爛貨！你哪來那麼多時間跟這麼多人亂搞呀？",
+          hk: "阿曼達！搞錯啊？你這個臭四！一日得那麼多個鐘，你哪來那麼多時間跟這麼多人亂搞？",
+          note: "「亞曼達→阿曼達」、「爛貨→臭四」、「一日得那麼多個鐘」完全貼合港式吵架語氣。"
+        }
+      ];
+
+      const QUIZ_DATA = [
+        {
+          en: "Max Renda sponsoring child pageant.",
+          tw: "密斯蘭達支持未成年人懷孕。",
+          hk: "密斯蘭達贊助兒童選美",
+          options: [
+            "把 pageant（選美）誤看成 pregnant（懷孕）",
+            "把 Max Renda 人名性別譯反",
+            "把 sponsoring 漏譯成負面詞"
+          ],
+          correct: 0,
+          explain: "官方把 child pageant（兒童選美比賽）誤看成 pregnant（懷孕），整句意思完全走樣。"
+        },
+        {
+          en: "HAL stick to their guns and see shares rise.",
+          tw: "霍克與立德堅持槍枝生意，股價看漲。",
+          hk: "霍克與立德咬住原來的立場，這回股價開了好頭",
+          options: [
+            "把 rise（上升）錯譯成下跌",
+            "把慣用語 stick to their guns（堅持立場）望文生義死譯為「堅持槍枝生意」",
+            "漏譯了投資人對股價的憂慮"
+          ],
+          correct: 1,
+          explain: "「stick to one's guns」是慣用語，指「堅持原則立場」，和賣槍毫無關係。"
+        },
+        {
+          en: "This Challenge cannot run while your boss is test driving.",
+          tw: "您的老大在賭博時，無法進行這項挑戰。",
+          hk: "你的老大正在試駕，無法開始挑戰",
+          options: [
+            "把 Challenge 錯譯成「比賽」",
+            "把主詞「老大」與「隊員」對調",
+            "把 test driving（試駕載具）誤譯為「賭博」"
+          ],
+          correct: 2,
+          explain: "原譯誤把 test driving 譯作賭博，令玩家在遊戲內搞錯無法開局的觸發條件。"
+        },
+        {
+          en: "Are you sure you want to quit to the Creator Menu?",
+          tw: "您確定要退出製作器選單嗎？",
+          hk: "確定退出並返回製作器選單？",
+          options: [
+            "把「退出並前往／返回（quit to）」譯反成「離開製作器選單」",
+            "漏譯了「存檔警告」",
+            "把「製作器」誤譯為遊戲主頁"
+          ],
+          correct: 0,
+          explain: "quit to X 是「退出當前活動並前往 X」，原譯寫成離開 X，方向正反顛倒。"
+        },
+        {
+          en: "Thinking the guns will be safe under the dumpster behind the precinct.",
+          tw: "我想把槍械放在警局後面的垃圾箱裡面應該是安全的。",
+          hk: "槍放在警署後面，垃圾箱底下，應該沒人發現",
+          options: [
+            "把 precinct 錯譯成軍營",
+            "把 under the dumpster（垃圾箱底下）錯譯成「垃圾箱裏面」",
+            "漏譯了「應該沒人發現」的敵人數量"
+          ],
+          correct: 1,
+          explain: "道具實際藏在垃圾箱「底下」而非「裏面」，原譯會直接誤導玩家搜尋位置。"
+        },
+        {
+          en: "Awesome job, cowboy. That was some solid gold shooting.",
+          tw: "做得好，牛仔。不愧是你，真金不怕火煉。",
+          hk: "靚！牛仔，這手槍法夠晒準",
+          options: [
+            "把 cowboy 誤譯成西部牧場主人",
+            "把 solid gold 錯解成「真金不怕火煉」並漏譯關鍵詞 shooting（槍法）",
+            "把讚賞語氣譯成反話諷刺"
+          ],
+          correct: 1,
+          explain: "「solid gold shooting」是口語讚嘆「槍法一流」，原譯死套成語還弄丟了 shooting。"
+        }
+      ];
+
+      const EXPLORER_ITEMS = [
+        // 1. Semantic fixes (24)
+        { cat: "官方錯譯修正", en: "Max Renda sponsoring child pageant.", tw: "密斯蘭達支持未成年人懷孕。", hk: "密斯蘭達贊助兒童選美", note: "pageant（選美）誤看成 pregnant（懷孕）。" },
+        { cat: "官方錯譯修正", en: "What dwelling is worthy of Kraff? He is humble, yet we exalt him.", tw: "什麼樣的居所才配得上克萊夫？祂是如此謙遜，但我們因祂感到喜樂。", hk: "怎樣的居所才配得上克萊夫？祂謙卑，我們卻要奉祂為至高", note: "exalt（尊崇）誤作形近詞 exult（喜樂），破壞轉折。" },
+        { cat: "官方錯譯修正", en: "Select the aqua interior. A clean and refreshing look for your apartment.", tw: "選擇水彩風格的內裝。賦予您的公寓乾淨又清新的新面貌。", hk: "選擇水藍風格裝潢，給公寓換個清爽面貌", note: "aqua 是水藍色系，並非 watercolor（水彩）。" },
+        { cat: "官方錯譯修正", en: "This is a Weed Farm - you can raid it and steal their takings.", tw: "這是一座大麻製造廠，您可以發動突襲並且偷走他們的收成。", hk: "這是大麻種植場。你可以突襲種植場，搶走對方的收入", note: "takings 指現金收益，任務實為搶錢而非搶收成。" },
+        { cat: "官方錯譯修正", en: "LONGEST JUMP CHALLENGE START", tw: "最遠跳車挑戰開始", hk: "最遠飛車挑戰開始", note: "指飛躍距離挑戰，原譯「跳車」會誤導玩家跳出車外。" },
+        { cat: "官方錯譯修正", en: "HAL stick to their guns and see shares rise.", tw: "霍克與立德堅持槍枝生意，股價看漲。", hk: "霍克與立德咬住原來的立場，這回股價開了好頭", note: "stick to their guns 意指堅持立場，不是賣槍生意。" },
+        { cat: "官方錯譯修正", en: "GruppeSechs not all it's cracked up to be.", tw: "雙保科技並不如大家所想那樣完全淪陷。", hk: "雙保科技吹得天花龍鳳，做起來不過如此", note: "not all it's cracked up to be 指名過其實。" },
+        { cat: "官方錯譯修正", en: "YOU AIN'T SEEN THE LAST OF ME!!!", tw: "你還沒看過我的真本事！！！", hk: "我一定會回來找你算帳！！！", note: "慣用語指「這還沒完／回來算帳」。" },
+        { cat: "官方錯譯修正", en: "Things are getting real in Grain of Truth parking lot.", tw: "真理種籽停車場發生的事似乎是真的。", hk: "真理種籽停車場那邊打真了", note: "getting real 指事態升級動真格。" },
+        { cat: "官方錯譯修正", en: "Are you sure you want to quit to the Creator Menu?", tw: "您確定要退出製作器選單嗎？", hk: "確定退出並返回製作器選單？", note: "quit to 是退出當前活動並前往／返回，方向寫反。" },
+        { cat: "官方錯譯修正", en: "Player exits to Custom Auto Shop.", tw: "玩家離開載具改裝鋪。", hk: "玩家離開後前往改裝店", note: "exits to 指離開現處前往改裝店。" },
+        { cat: "官方錯譯修正", en: "They're moving! And the next shipment is ready to collect, so come on back.", tw: "他們來了！下一批貨物已等待取得，所以快去吧。", hk: "他們出發了！下一批貨也準備好了，回來取貨吧", note: "come on back 是回來，原譯寫成「快去吧」。" },
+        { cat: "官方錯譯修正", en: "Thinking the guns will be safe under the dumpster behind the precinct.", tw: "我想把槍械放在警局後面的垃圾箱裡面應該是安全的。", hk: "槍放在警署後面，垃圾箱底下，應該沒人發現", note: "under the dumpster 在垃圾箱底下，不是裏面。" },
+        { cat: "官方錯譯修正", en: "This Challenge cannot run while your boss is test driving.", tw: "您的老大在賭博時，無法進行這項挑戰。", hk: "你的老大正在試駕，無法開始挑戰", note: "test driving（試駕）誤譯為賭博。" },
+        { cat: "官方錯譯修正", en: "Now outside the Epsilonism pilgrimage zone.", tw: "現在離開埃普西隆朝聖區。", hk: "已離開艾普西隆朝聖區", note: "狀態提示已走出區外，非叫玩家立即離開。" },
+        { cat: "官方錯譯修正", en: "Get in with other players to share the reward.", tw: "與其他玩家一起遊戲即可分享獎勵。", hk: "與其他玩家一起上車，即可分享獎勵", note: "Get in 指坐上目標載具，並非一般一起遊戲。" },
+        { cat: "官方錯譯修正", en: "You cannot move to another seat or enter the turret camera while moving to another seat.", tw: "您不能移動到另一個座位，或在更換座位時切換武器塔攝影機。", hk: "換位期間無法再次換位，亦無法切換至炮塔鏡頭", note: "原譯斷句錯置，誤導載具換位機制。" },
+        { cat: "官方錯譯修正", en: "Awesome job, cowboy. That was some solid gold shooting.", tw: "做得好，牛仔。不愧是你，真金不怕火煉。", hk: "靚！牛仔，這手槍法夠晒準", note: "讚賞槍法一流，原譯套錯成語並漏譯槍法。" },
+        { cat: "官方錯譯修正", en: "HVY: investor confidence rattled after combine accident kills supermodel.", tw: "HVY：投資人的信心因為超模遇害事件而動搖。", hk: "聯合收割機意外釀成超模死亡，HVY 投資者信心動搖", note: "補回聯合收割機（combine）事故因果，修正他殺含義「遇害」。" },
+        { cat: "官方錯譯修正", en: "Go nomad and abandon your Motorcycle Club. Leaving the MC may automatically mark you for death.", tw: "恢復自由身並拋棄您的摩托幫。離開摩托幫會自動被發出絕殺令。", hk: "退出電單車幫，回復自由身。離幫後，可能會自動收到絕殺令", note: "補回條件詞 may（可能）。" },
+        { cat: "官方錯譯修正", en: "Meet a member of The Epsilon Program", tw: "埃普西隆計劃的成員", hk: "與艾普西隆計劃成員見面", note: "補回核心動作動詞 Meet（見面）。" },
+        { cat: "官方錯譯修正", en: "You can't trade in this Hangar as it is larger than the one you have selected.", tw: "您無法換購此機庫，因為此機庫比您所選擇的還要大。", hk: "此機庫比你選的新機庫大，無法折價換購", note: "trade in 是拿現有機庫折抵換購新機庫，對象寫反。" },
+        { cat: "官方錯譯修正", en: "Convenience stores are not available while a key player in a Freemode Event.", tw: "當有關鍵玩家在一個自由模式活動時，商店將無法使用。", hk: "自由模式活動的關鍵玩家無法使用便利店", note: "受限對象為玩家本人，非場上任何關鍵玩家。" },
+        { cat: "官方錯譯修正", en: "i guess us someone elses bitch now homie. hope he treats u right.", tw: "我猜現在我們之間有人已經變成其他人的婊子了，兄弟。希望他會對你好。", hk: "看來你現在是別人的臭四了，老友。希望他對你好吧", note: "美式俚語 us（u's / you're）指你，非我們之間有人。" },
+
+        // 2. Dialogue & Slang (10)
+        { cat: "劇情對白與語氣", en: "Corrupt-ass bitch!", tw: "王八的腐敗婊子！", hk: "貪到出汁，臭四！", note: "「貪到出汁」配「臭四」，傳神港式對罵。" },
+        { cat: "劇情對白與語氣", en: "What the fuck you talking about? You a psychotic motherfucker.", tw: "你他媽的在說些什麼屁話？操你媽的你瘋啦？", hk: "仆街，你講甚麼鬼？你這個痴線佬！", note: "去除台式重複髒話，改為港片火氣節奏。" },
+        { cat: "劇情對白與語氣", en: "Keep your mouth shut! I fucking saw him!", tw: "你給我閉嘴！我他媽的看到他了！", hk: "收聲！我親眼見到他的！", note: "「收聲！」短促有力。" },
+        { cat: "劇情對白與語氣", en: "Trust you to cheat, Dad. Great example.", tw: "就知道你會作弊，老爸。好個以身作則啊。", hk: "就知你會出術，爸。真是好榜樣", note: "「出術」貼近香港家庭日常互串。" },
+        { cat: "劇情對白與語氣", en: "You come into my house, take my money, and nail my wife? Are you fucking kiddin' me?", tw: "誰叫你進我的家、拿我的錢、上我的老婆？你他媽的在玩我嗎？", hk: "入我屋，收我錢，還搞我老婆？你玩我啊？", note: "三拍短句壓縮，保留衝突爆發力。" },
+        { cat: "劇情對白與語氣", en: "Man, ain't nobody controlling Lamar. Not me, not you. Man, you know what, fuck the Ballas.", tw: "沒人管得了拉瑪，兄弟。我管不了，你也管不了。兄弟，我跟你講......去他的巴勒幫。", hk: "拉瑪誰也管不了。我管不了，你也管不了。巴拉斯幫？叫他們收皮吧", note: "「叫他們收皮吧」代替死譯「去他的」。" },
+        { cat: "劇情對白與語氣", en: "My brother from another mother.", tw: "你是我異父異母的哥哥。", hk: "老母不同，一樣是兄弟", note: "擺脫歐化長句，貼近街頭兄弟口吻。" },
+        { cat: "劇情對白與語氣", en: "Tracey, I love you, but you don't know what the fuck you're talking about.", tw: "我愛妳，崔西，但妳完全不知道妳自己他媽的在說什麼。", hk: "翠絲，我愛你，但你連自己在講甚麼鬼都不知道", note: "統一「翠絲」譯名與簡潔港式書面語氣。" },
+        { cat: "劇情對白與語氣", en: "What the fuck ever happened to burying the past, huh?", tw: "如果把過去一筆勾銷會怎麼樣呢？", hk: "頂，不是說好舊事一筆勾銷嗎？", note: "補回質問與憤懣語氣。" },
+        { cat: "劇情對白與語氣", en: "Fuck you!", tw: "去你的！", hk: "去死啦，仆街！", note: "直接有力的港式街頭對罵。" },
+
+        // 3. Satire & Cultural Jokes (4)
+        { cat: "諷刺廣告與文化梗", en: "The search engine that knows everything about you, mostly because it drives around in cars collecting all your private data.", tw: "這支搜尋引擎知道你的一切，因為他們開著工作車，四處收集你的私人秘密。", hk: "天下事未必全知，你的事它就樣樣知。畢竟它有車隊周街收集你的私隱", note: "「天下事未必全知…」＋「周街收集你的私隱」重現黑色幽默。" },
+        { cat: "諷刺廣告與文化梗", en: "Rough ride for LS Transport as public transportation deemed for losers.", tw: "一般認為只有窩囊廢才搭大眾運輸，洛聖都大眾運輸股價因此低迷。", hk: "搭巴士被指是廢柴專利，洛聖都公共運輸股價跌穿底", note: "新聞口吻貼近港媒財經版。" },
+        { cat: "諷刺廣告與文化梗", en: "Benefit for Liberty City storm victims is a gas.", tw: "自由城風暴受害者慈善晚會樂翻天", hk: "自由城災民晚會有食有玩，煤氣就未有", note: "還原雙關語（is a gas 雙關「好玩」與「煤氣」）。" },
+        { cat: "諷刺廣告與文化梗", en: "Purveyor of white shiny internet-surfing devices. The world's largest religion.", tw: "這裝置是漫遊無垠網路的首選，同時也是世界最大的「宗教團體」。", hk: "專賣閃閃發亮的白色上網裝置，信眾遍佈全球", note: "修正主詞為供應商，同時保留諷刺意味。" },
+
+        // 4. UI & Terms (5)
+        { cat: "系統介面與詞彙", en: "Sets the output resolution of the game.", tw: "設定遊戲的解析度。", hk: "設定遊戲的輸出解像度", note: "解析度 → 解像度。" },
+        { cat: "系統介面與詞彙", en: "Synchronizes rendering frame rate with monitor refresh rate. This can help to reduce screen tearing.", tw: "讓畫面播放速率與顯示器更新頻率同步。此選項可以幫助減少畫面撕裂。", hk: "讓渲染幀率與顯示器的更新頻率同步，減少畫面撕裂", note: "畫面播放速率 → 幀率。" },
+        { cat: "系統介面與詞彙", en: "Gamepad", tw: "控制器", hk: "手掣", note: "遊戲手掣專用譯法。" },
+        { cat: "系統介面與詞彙", en: "You no longer have access to the Nightclub as you became the Beast.", tw: "因為您已成為野獸，因此無法再進入此夜總會。", hk: "你已化身「野獸」，無法再進入夜總會", note: "統一使用「你」與「夜總會」。" },
+        { cat: "系統介面與詞彙", en: "Use the image sent by Franklin to identify the lawyer among the guests.", tw: "利用富蘭克林提供的照片，從賓客中辨認出律師。", hk: "用法蘭克林提供的相片，從賓客中認出律師", note: "富蘭克林 → 法蘭克林；照片 → 相片。" },
+
+        // 5. Names & Places (5)
+        { cat: "人物與地名", en: "Too dark now Trevor leave it for tomorrow", tw: "現在太暗了，崔佛，明天再繼續吧。", hk: "崔利華，天黑得看不清了，明天再做吧", note: "Trevor 全庫統一譯作「崔利華／老崔」。" },
+        { cat: "人物與地名", en: "Utilize the weaponry on the Kurtz 31 Patrol Boat to take out the Merryweather reinforcements.", tw: "使用克特茲µ31µ巡邏船上的武器，幹掉前來增援的梅利威瑟士兵。", hk: "用克特茲µ31µ巡邏船的武器除掉梅利韋瑟援軍", note: "幹掉 → 除掉；Merryweather → 梅利韋瑟。" },
+        { cat: "人物與地名", en: "Travel to Vespucci Beach to find Moodymann and drive him back to The Music Locker.", tw: "前往威斯普奇海灘找穆迪曼，並載他回「天籟寶盒」。", hk: "前往威斯普奇海灘找到穆迪曼，再載他回「天籟寶盒」", note: "鎖定威斯普奇海灘地名與自然動賓連接。" },
+        { cat: "人物與地名", en: "Vinewood Hills", tw: "好麥塢山", hk: "維恩活山", note: "Vinewood 港式粵音譯名「維恩活」。" },
+        { cat: "人物與地名", en: "Ghosts sighted in Blaine County!", tw: "布雷恩郡有鬼魂出沒！", hk: "布連郡有鬼出沒！", note: "Blaine County 譯作「布連郡」。" }
+      ];
+
+      // State
+      let currentTab = "cinema";
+      let currentLang = "hk";
+      let currentScene = 0;
+      let currentMenu = 0;
+      let currentPhone = 0;
+      let mildMode = false;
+      let quizIdx = 0;
+      let quizScore = 0;
+      let quizAnswered = false;
+      let explorerCat = "全部";
+      let explorerQuery = "";
+
+      const PROFANITY_RE = /(仆街|臭四|收皮|死八婆|婊子|他媽的|操你媽|motherfucker|fuck(?:ing|in')?|bitch|whore|asshole|dick|prick|shit)/gi;
+      function sanitize(str) {
+        if (!mildMode || !str) return str;
+        return str.replace(PROFANITY_RE, (m) => m[0] + "*".repeat(Math.max(1, m.length - 1)));
+      }
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function fmt(s) { return esc(sanitize(s)); }
+
+      // Mild toggle
+      const mildBtn = document.getElementById("mildToggle");
+      const mildLbl = document.getElementById("mildLabel");
+      mildBtn.addEventListener("click", () => {
+        mildMode = !mildMode;
+        mildBtn.classList.toggle("active", mildMode);
+        mildLbl.textContent = mildMode ? "尺度：溫和顯示" : "尺度：原汁原味";
+        renderAll();
+      });
+
+      // Tabs & Lang
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentTab = btn.dataset.tab;
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".tab-pane").forEach((p) => p.classList.add("hidden"));
+          document.getElementById("tab-" + currentTab).classList.remove("hidden");
+          renderSimulator();
+        });
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentLang = btn.dataset.lang;
+          document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+          renderSimulator();
+        });
+      });
+
+      // Cinema render
+      function renderCinema() {
+        const sc = SCENES[currentScene];
+        document.getElementById("cinemaSceneBadge").textContent = `場景 ${currentScene + 1} / ${SCENES.length} · ${sc.title.replace(/^\d+\.\s*/, "")}`;
+        const langNames = { en: "英文原文 (EN)", tw: "官方繁中 (ZHTW)", hk: "v1.0 香港化 (ZHHK)", all: "三語同屏對照" };
+        document.getElementById("cinemaLangBadge").textContent = "目前顯示：" + langNames[currentLang];
+
+        const subBox = document.getElementById("cinemaSubBox");
+        if (currentLang === "all") {
+          subBox.innerHTML = `
+            <div class="sub-stack">
+              <div><span class="tag-pill tag-en">EN</span>${fmt(sc.en)}</div>
+              <div><span class="tag-pill tag-tw">ZHTW</span>${fmt(sc.tw)}</div>
+              <div><span class="tag-pill tag-hk">ZHHK</span>${fmt(sc.hk)}</div>
+            </div>`;
+        } else {
+          subBox.innerHTML = `<div class="sub-line">${fmt(sc[currentLang])}</div>`;
+        }
+
+        const pills = document.getElementById("cinemaPills");
+        pills.innerHTML = SCENES.map((item, idx) =>
+          `<button class="scene-pill ${idx === currentScene ? "active" : ""}" data-idx="${idx}" type="button">${esc(item.title)}</button>`
+        ).join("");
+        pills.querySelectorAll(".scene-pill").forEach((b) => {
+          b.addEventListener("click", () => { currentScene = Number(b.dataset.idx); renderCinema(); });
+        });
+
+        document.getElementById("cinemaBreakdown").innerHTML = `
+          <div class="lang-card">
+            <div class="lang-card-label">🇬🇧 英文原文 (EN)</div>
+            <div>${fmt(sc.en)}</div>
+          </div>
+          <div class="lang-card is-tw">
+            <div class="lang-card-label">🇹🇼 官方繁中 (ZHTW)</div>
+            <div>${fmt(sc.tw)}</div>
+          </div>
+          <div class="lang-card is-hk">
+            <div class="lang-card-label">🇭🇰 v1.0 香港化 (ZHHK)</div>
+            <div><strong>${fmt(sc.hk)}</strong></div>
+          </div>`;
+        document.getElementById("cinemaNote").innerHTML = `<strong>譯法亮點：</strong>${esc(sc.note)}`;
+      }
+
+      document.getElementById("prevSceneBtn").addEventListener("click", () => {
+        currentScene = (currentScene - 1 + SCENES.length) % SCENES.length;
+        renderCinema();
+      });
+      document.getElementById("nextSceneBtn").addEventListener("click", () => {
+        currentScene = (currentScene + 1) % SCENES.length;
+        renderCinema();
+      });
+
+      // Menu render
+      function renderMenu() {
+        const titles = { en: "SETTINGS / TERMS", tw: "設定與常用詞彙（官方繁中）", hk: "設定與常用詞彙（香港化 v1.0）", all: "設定與常用詞彙（三語對照）" };
+        document.getElementById("menuHeaderTitle").textContent = titles[currentLang];
+        document.getElementById("menuHeaderLang").textContent = currentLang.toUpperCase();
+
+        const rowsEl = document.getElementById("menuRows");
+        rowsEl.innerHTML = MENU_ITEMS.map((m, idx) => {
+          const label = currentLang === "all" ? `${m.en} · ${m.tw} → ${m.hk}` : m[currentLang];
+          const valKey = currentLang === "en" ? "enVal" : (currentLang === "tw" ? "twVal" : "hkVal");
+          return `<div class="gta-row ${idx === currentMenu ? "active" : ""}" data-idx="${idx}">
+            <span>${esc(label)}</span>
+            <span class="val">${esc(m[valKey])}</span>
+          </div>`;
+        }).join("");
+        rowsEl.querySelectorAll(".gta-row").forEach((r) => {
+          r.addEventListener("click", () => { currentMenu = Number(r.dataset.idx); renderMenu(); });
+        });
+
+        const cur = MENU_ITEMS[currentMenu];
+        document.getElementById("menuDetail").innerHTML = `
+          <div style="display:grid;gap:8px;margin-top:6px;">
+            <div><strong>🇬🇧 EN：</strong>${esc(cur.en)} <span style="color:var(--muted);">(${esc(cur.enVal)})</span></div>
+            <div><strong>🇹🇼 ZHTW：</strong>${esc(cur.tw)} <span style="color:var(--muted);">(${esc(cur.twVal)})</span></div>
+            <div><strong>🇭🇰 ZHHK：</strong><strong style="color:#ff9c9c;">${esc(cur.hk)}</strong> <span style="color:var(--muted);">(${esc(cur.hkVal)})</span></div>
+          </div>`;
+        document.getElementById("menuNote").innerHTML = `<strong>港式介面標準：</strong>${esc(cur.note)}`;
+      }
+
+      // Phone render
+      function renderPhone() {
+        document.getElementById("phoneLangTag").textContent = currentLang.toUpperCase();
+        const feedEl = document.getElementById("phoneFeed");
+        feedEl.innerHTML = PHONE_POSTS.map((p, idx) => {
+          const body = currentLang === "all" ? p.hk : p[currentLang];
+          return `<div class="bleet-item ${idx === currentPhone ? "active" : ""}" data-idx="${idx}">
+            <div class="bleet-meta"><span>${esc(p.handle)}</span><span>#${idx + 1}</span></div>
+            <div class="bleet-body">${fmt(body)}</div>
+          </div>`;
+        }).join("");
+        feedEl.querySelectorAll(".bleet-item").forEach((el) => {
+          el.addEventListener("click", () => { currentPhone = Number(el.dataset.idx); renderPhone(); });
+        });
+
+        const cur = PHONE_POSTS[currentPhone];
+        document.getElementById("phoneDetail").innerHTML = `
+          <div style="display:grid;gap:10px;margin-top:6px;">
+            <div><strong>🇬🇧 英文原文：</strong><br />${fmt(cur.en)}</div>
+            <div><strong>🇹🇼 官方繁中：</strong><br />${fmt(cur.tw)}</div>
+            <div><strong>🇭🇰 v1.0 香港化：</strong><br /><strong style="color:#ff9c9c;">${fmt(cur.hk)}</strong></div>
+          </div>`;
+        document.getElementById("phoneNote").innerHTML = `<strong>重譯重點：</strong>${esc(cur.note)}`;
+      }
+
+      function renderSimulator() {
+        if (currentTab === "cinema") renderCinema();
+        else if (currentTab === "menu") renderMenu();
+        else renderPhone();
+      }
+
+      // Quiz
+      function renderQuiz() {
+        const q = QUIZ_DATA[quizIdx];
+        document.getElementById("quizCounter").textContent = `第 ${quizIdx + 1} / ${QUIZ_DATA.length} 題`;
+        document.getElementById("quizScore").textContent = `目前得分：${quizScore} / ${QUIZ_DATA.length}`;
+        document.getElementById("quizPrompt").innerHTML = `
+          <div><strong style="color:var(--muted);">英文原文：</strong>${fmt(q.en)}</div>
+          <div><strong style="color:#7ce3e8;">官方原繁中：</strong>${fmt(q.tw)}</div>
+          <div style="color:var(--gold);font-weight:700;margin-top:4px;">請問官方原繁中邊度譯錯咗？</div>`;
+
+        const optsEl = document.getElementById("quizOptions");
+        optsEl.innerHTML = q.options.map((opt, i) =>
+          `<button class="quiz-opt" data-opt="${i}" type="button">${String.fromCharCode(65 + i)}. ${esc(opt)}</button>`
+        ).join("");
+        document.getElementById("quizFeedback").classList.add("hidden");
+        document.getElementById("quizNextBtn").classList.add("hidden");
+        document.getElementById("quizRestartBtn").classList.add("hidden");
+        quizAnswered = false;
+
+        optsEl.querySelectorAll(".quiz-opt").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (quizAnswered) return;
+            quizAnswered = true;
+            const chosen = Number(btn.dataset.opt);
+            const ok = chosen === q.correct;
+            if (ok) quizScore += 1;
+            optsEl.querySelectorAll(".quiz-opt").forEach((b, idx) => {
+              b.disabled = true;
+              if (idx === q.correct) b.classList.add("correct");
+              else if (idx === chosen) b.classList.add("wrong");
+            });
+            document.getElementById("quizScore").textContent = `目前得分：${quizScore} / ${QUIZ_DATA.length}`;
+            const fb = document.getElementById("quizFeedback");
+            fb.classList.remove("hidden");
+            const isLast = quizIdx === QUIZ_DATA.length - 1;
+            const summary = isLast ? `<div style="margin-top:8px;color:var(--gold);font-weight:700;">完成全部 6 題！你總共答中 ${quizScore} / ${QUIZ_DATA.length} 題。</div>` : "";
+            fb.innerHTML = `
+              <div style="font-weight:700;color:${ok ? "var(--green)" : "#ff9c9c"};margin-bottom:6px;">
+                ${ok ? "答中！" : "差少少！"} ${esc(q.explain)}
+              </div>
+              <div><strong>🇭🇰 v1.0 正確香港化譯文：</strong><span style="color:var(--gold);font-weight:700;">${fmt(q.hk)}</span></div>
+              ${summary}`;
+            if (!isLast) document.getElementById("quizNextBtn").classList.remove("hidden");
+            else document.getElementById("quizRestartBtn").classList.remove("hidden");
+          });
+        });
+      }
+
+      document.getElementById("quizNextBtn").addEventListener("click", () => {
+        if (quizIdx < QUIZ_DATA.length - 1) { quizIdx += 1; renderQuiz(); }
+      });
+      document.getElementById("quizRestartBtn").addEventListener("click", () => {
+        quizIdx = 0; quizScore = 0; renderQuiz();
+      });
+
+      // Explorer
+      const CATS = ["全部", "官方錯譯修正", "劇情對白與語氣", "諷刺廣告與文化梗", "系統介面與詞彙", "人物與地名"];
+      function renderExplorer() {
+        const catsEl = document.getElementById("explorerCats");
+        catsEl.innerHTML = CATS.map((c) =>
+          `<button class="pill-btn ${c === explorerCat ? "active" : ""}" data-cat="${esc(c)}" type="button">${esc(c)}</button>`
+        ).join("");
+        catsEl.querySelectorAll(".pill-btn").forEach((b) => {
+          b.addEventListener("click", () => { explorerCat = b.dataset.cat; renderExplorer(); });
+        });
+
+        const q = explorerQuery.trim().toLowerCase();
+        const filtered = EXPLORER_ITEMS.filter((it) => {
+          if (explorerCat !== "全部" && it.cat !== explorerCat) return false;
+          if (!q) return true;
+          return (it.en + " " + it.tw + " " + it.hk + " " + it.note).toLowerCase().includes(q);
+        });
+
+        document.getElementById("explorerCount").textContent = `顯示 ${filtered.length} / ${EXPLORER_ITEMS.length} 條精選語料`;
+        const grid = document.getElementById("explorerGrid");
+        if (!filtered.length) {
+          grid.innerHTML = `<div style="color:var(--muted);padding:12px 0;">搵唔到符合關鍵字嘅語料，試下其他字眼。</div>`;
+          return;
+        }
+        grid.innerHTML = filtered.map((it, idx) => `
+          <article class="ex-card">
+            <div class="ex-top">
+              <span class="cat-badge">${esc(it.cat)}</span>
+              <button class="copy-btn" data-idx="${idx}" type="button">複製對比</button>
+            </div>
+            <div class="ex-row"><strong>🇬🇧 英文：</strong><span>${fmt(it.en)}</span></div>
+            <div class="ex-row"><strong>🇹🇼 原繁中：</strong><span>${fmt(it.tw)}</span></div>
+            <div class="ex-row hk"><strong>🇭🇰 v1.0：</strong><span>${fmt(it.hk)}</span></div>
+            <div class="ex-note">${esc(it.note)}</div>
+          </article>
+        `).join("");
+
+        grid.querySelectorAll(".copy-btn").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const it = filtered[Number(btn.dataset.idx)];
+            const txt = `EN: ${sanitize(it.en)}\nZHTW: ${sanitize(it.tw)}\nZHHK v1.0: ${sanitize(it.hk)}`;
+            try {
+              await navigator.clipboard.writeText(txt);
+              btn.textContent = "已複製 ✓";
+              setTimeout(() => { btn.textContent = "複製對比"; }, 1400);
+            } catch {
+              btn.textContent = "請手動複製";
+            }
+          });
+        });
+      }
+
+      document.getElementById("explorerSearch").addEventListener("input", (e) => {
+        explorerQuery = e.target.value;
+        renderExplorer();
+      });
+
+      function renderAll() {
+        renderSimulator();
+        renderQuiz();
+        renderExplorer();
+      }
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
