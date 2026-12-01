@@ -132,6 +132,15 @@ class Localizer:
         else:
             self.full_corpus_overrides = {}
 
+        v100_path = config_dir / "overrides_v100.json"
+        if v100_path.is_file():
+            v100_cfg = json.loads(v100_path.read_text(encoding="utf-8"))
+            self.v100_entries: dict[str, dict[str, Any]] = v100_cfg.get("entries", {})
+            self.v100_manual_overrides: dict[str, dict[str, Any]] = v100_cfg.get("manual_overrides", {})
+        else:
+            self.v100_entries = {}
+            self.v100_manual_overrides = {}
+
         # Precompile anchors/patterns for rules
         for rule_list in (self.plain_name_rules, self.mu_name_rules, self.ortho_rules, self.term_rules):
             for r in rule_list:
@@ -302,9 +311,31 @@ class Localizer:
         *,
         strict_override: bool = True,
         mismatch_log: list[dict[str, Any]] | None = None,
+        loc_rel: str | None = None,
     ) -> tuple[str, Counter[str], str | None]:
         """Localize a single entry. Returns (localized_text, rule_counts, override_category)."""
         stats: Counter[str] = Counter()
+
+        if is_cjk(tw_text) and (self.v100_manual_overrides or self.v100_entries):
+            en_clean = en_text.strip() if en_text else ""
+            v100_key = hashlib.sha256((tw_text + "\0" + en_clean).encode("utf-8")).hexdigest()
+            if loc_rel is not None:
+                loc = f"{loc_rel}:{hash_u32:08X}"
+                v100_man = self.v100_manual_overrides.get(loc)
+                if v100_man is not None and v100_man.get("key") == v100_key:
+                    stats["v100_manual_override"] += 1
+                    return v100_man["hk"], stats, "v100_manual"
+                v100_hit = self.v100_entries.get(v100_key)
+                if v100_hit is not None:
+                    positions = v100_hit.get("positions")
+                    if positions is None or loc in positions:
+                        stats["v100_override"] += 1
+                        return v100_hit["hk"], stats, "v100"
+            else:
+                v100_hit = self.v100_entries.get(v100_key)
+                if v100_hit is not None and "positions" not in v100_hit:
+                    stats["v100_override"] += 1
+                    return v100_hit["hk"], stats, "v100"
 
         exact_candidates = self.overrides.get((fname, hash_u32), [])
         stem_candidates = self.overrides_by_stem.get((Path(fname).stem.lower(), hash_u32), [])
@@ -456,6 +487,9 @@ def localize_corpus(localizer: Localizer) -> None:
                     and st.get("orthography", 0) == 0
                     and st.get("particles", 0) == 0
                     and st.get("manual_override", 0) == 0
+                    and st.get("v100_manual_override", 0) == 0
+                    and st.get("v100_override", 0) == 0
+                    and st.get("register_override", 0) == 0
                     and st.get("semantic_override", 0) == 0
                     and st.get("full_corpus_override", 0) == 0
                 )
@@ -616,6 +650,10 @@ def localize_directory(
                 and st.get("orthography", 0) == 0
                 and st.get("particles", 0) == 0
                 and st.get("manual_override", 0) == 0
+                and st.get("v100_manual_override", 0) == 0
+                and st.get("v100_override", 0) == 0
+                and st.get("register_override", 0) == 0
+                and st.get("semantic_override", 0) == 0
                 and st.get("full_corpus_override", 0) == 0
             )
             if only_punct:
@@ -648,7 +686,7 @@ def localize_directory(
         for h, txt in entries.items():
             en_txt = en_map.get(h) if en_map else None
             res, st, _ = localizer.localize_entry(
-                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches
+                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches, loc_rel=rel.as_posix()
             )
             _record_entry_stats(f_cnt, txt, res, st)
             out_entries[h] = res
@@ -669,7 +707,7 @@ def localize_directory(
         for raw_k, h, txt in ordered:
             en_txt = en_map.get(h) if en_map else None
             res, st, _ = localizer.localize_entry(
-                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches
+                p.name, h, txt, en_txt, strict_override=False, mismatch_log=mismatches, loc_rel=rel.as_posix()
             )
             _record_entry_stats(f_cnt, txt, res, st)
             out_items.append((raw_k, res))

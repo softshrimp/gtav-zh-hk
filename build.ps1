@@ -1,5 +1,5 @@
 ﻿param(
-    [string]$Version = '0.20',
+    [string]$Version = '1.0',
     [string]$PayloadDir = ''
 )
 
@@ -9,14 +9,18 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $repo = $PSScriptRoot
 if ([string]::IsNullOrWhiteSpace($PayloadDir)) {
-    $PayloadDir = Join-Path $repo 'work\release_020\payload'
+    $PayloadDir = Join-Path $repo 'work\release_100\payload'
 }
 if (-not (Test-Path -LiteralPath (Join-Path $PayloadDir 'manifest.json'))) {
     throw "Missing payload manifest in $PayloadDir. Run python tools\build_hkp_patch.py first."
 }
+$iconPath = Join-Path $repo 'installer\app.ico'
+if (-not (Test-Path -LiteralPath $iconPath)) {
+    throw "Missing installer icon: $iconPath"
+}
 
 $dist = Join-Path $repo 'dist'
-$work = Join-Path $repo ('work\build_020_' + [Guid]::NewGuid().ToString('N'))
+$work = Join-Path $repo ('work\build_100_' + [Guid]::NewGuid().ToString('N'))
 $package = Join-Path $work 'package'
 New-Item -ItemType Directory -Path (Join-Path $package 'payload'), (Join-Path $package 'installer'), $dist -Force | Out-Null
 
@@ -56,7 +60,7 @@ try {
     foreach ($file in (Get-ChildItem -LiteralPath $package -Recurse -File | Sort-Object FullName)) {
         $rel = $file.FullName.Substring($package.Length + 1).Replace('\', '/')
         $entry = $zip.CreateEntry($rel, [IO.Compression.CompressionLevel]::Optimal)
-        $entry.LastWriteTime = [DateTimeOffset]::new(2026, 11, 30, 0, 0, 0, [TimeSpan]::Zero)
+        $entry.LastWriteTime = [DateTimeOffset]::new(2026, 12, 1, 0, 0, 0, [TimeSpan]::Zero)
         $input = [IO.File]::OpenRead($file.FullName)
         $output = $entry.Open()
         try { $input.CopyTo($output) } finally { $input.Dispose(); $output.Dispose() }
@@ -76,7 +80,7 @@ if (-not (Test-Path -LiteralPath $compiler)) { throw '找不到 .NET Framework x
 
 $exePath = Join-Path $dist ("GTAV-Enhanced-zhHK-Setup-$Version.exe")
 if (Test-Path -LiteralPath $exePath) { Remove-Item -LiteralPath $exePath -Force }
-& $compiler /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$exePath" "/win32manifest:$(Join-Path $repo 'installer\app.manifest')" "/resource:$zipPath,GTAVHK.Package" /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll $genSrc
+& $compiler /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$exePath" "/win32icon:$iconPath" "/win32manifest:$(Join-Path $repo 'installer\app.manifest')" "/resource:$zipPath,GTAVHK.Package" /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll $genSrc
 if ($LASTEXITCODE -ne 0) { throw "Setup.exe 編譯失敗，exit code $LASTEXITCODE" }
 
 $proc = Start-Process -FilePath $exePath -ArgumentList '--verify-payload' -WindowStyle Hidden -Wait -PassThru
@@ -93,11 +97,13 @@ $qa = [IO.File]::ReadAllText((Join-Path $repo 'data\ledger\enhanced_1158_16_qa.j
 $manifest = [IO.File]::ReadAllText((Join-Path $PayloadDir 'manifest.json'), [Text.Encoding]::UTF8) | ConvertFrom-Json
 $verif = [ordered]@{
     version = $Version
-    checkpoint_type = 'full_lexical_register_and_semantic_checkpoint'
+    checkpoint_type = 'v1.0_full_hong_kong_retranslation'
     author = '柔軟的蝦'
     game = 'Grand Theft Auto V Enhanced'
     game_version = '1.0.1158.16'
     build_id = '25971420'
+    tos_gate = $true
+    icon_sha256 = (Get-FileHash -LiteralPath $iconPath -Algorithm SHA256).Hash.ToLowerInvariant()
     qa_files_verified = $qa.files_verified
     qa_total_entries = $qa.total_entries
     qa_all_passed = $qa.all_passed

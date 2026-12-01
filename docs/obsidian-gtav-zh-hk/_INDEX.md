@@ -1,6 +1,6 @@
 ---
 date: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-01
 tags:
   - moc
   - gtav
@@ -10,15 +10,30 @@ tags:
   - enhanced
 project: gtav-zh-hk
 author: 柔軟的蝦
-version: 0.20
-status: v0.20-public-release-and-local-deployed
+version: 1.0
+status: v1.0-local-deployed-and-packaged-pending-release
 ---
 
 # GTA V 繁體中文（香港書面語）語言包 (`GTAV-zh-HK`) — MOC 與跨機進度總覽
 
-> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.10`（公開純詞彙初版）及 **`v0.20`（詞彙級全面本地化表述檢查點，已公開發布並部署至本機 `mods\`）**。
+> 為《Grand Theft Auto V》單機故事模式製作繁體中文（香港書面語）語言包。Mac 端已完成初版 `v0.1.0`（Legacy Gen 8）；Windows 端已完成 `v0.10`（公開純詞彙初版）、`v0.20`（公開詞彙級本地化表述檢查點）及 **`v1.0`（全面重譯正式版，已完成全庫整合、本機 `mods\` 部署與 EXE／BAT 封裝，待實機複檢與授權發布）**。
 
-## 最新進度（2026-11-30）— 公開檢查點 `0.20`（詞彙級全面本地化表述，EXE + BAT + 本機已部署）
+## 最新進度（2026-12-01）— `v1.0` 全面重譯完成、本機已部署及 EXE（含 ICO＋TOS）／BAT 封裝就緒（未推 GitHub）
+
+- **定位**：全面繁中香港化重譯正式版（Core 3 故事對白＋Core 3 UI／系統＋全數 DLC 獨有文本），將句構全面轉為香港版、文化梗與粗口地道港式化（如 `爛貨→臭四`、`收聲`、`出術`、`痴線`、`仆街`、`頂`，嚴禁「屌」及 `撚／柒／鳩`），同時嚴格鎖定專名／詞彙零漂移與 `MHeiHK-Bold` `0` 缺字。
+- **三階段覆蓋與全庫整合（`config/overrides_v100.json`、`tools/localize.py`）**：
+  - **Phase 1（Core 3 故事對白）**：`1,695 / 1,695` 批（`61,310` 對：`59,274` 重譯＋`2,036` 保留）。
+  - **Phase 2（Core 3 UI／系統）**：`1,615 / 1,615` 批（`494` 張 UI 表、`86,301` 對：`52,548` 重譯＋`33,753` 保留）。
+  - **Phase 3（DLC 獨有文本）**：`1,394 / 1,394` 批（`332` 檔、`75,087` 對：`60,223` 重譯＋`14,864` 保留）。
+  - 合併共 **`171,107` 條覆寫**＋`19` 處手動覆寫，覆蓋全遊戲 **`277,199` 處實際位置**；`tools/localize.py` 重建 `1,547` 檔（`706,980` 條，異動 `300,427` 條）與隔離預覽 `100%` 逐位元組吻合（`diffs=0`），`test_gxt2.py`＋`test_pipeline.py` 與 `tools/verify.py` **7-Gate QA 全數 PASS**（`0` 缺字）。
+- **安裝程式 `1.0` 升級（ICO＋TOS）與發布產物（未推 GitHub）**：
+  - 新增原創多解像度圖示 [app.ico](D:/GameLocalization/gtav-zh-hk/installer/app.ico)（`256/128/64/48/32/16`）並內嵌至 EXE 視窗與檔案圖示；`installer/Setup.cs` 新增強制閱讀並勾選同意之**使用條款及免責聲明（TOS）**閘門（未勾選前停用「安裝 1.0」按鈕）。
+  - `GTAV-Enhanced-zhHK-Setup-1.0.exe`（`10,078,208` bytes，SHA-256 `e21f34af5ff8d20de34f581f7e6dac045c8bb73622559bfde09b48da57783740`）
+  - `GTAV-Enhanced-zhHK-1.0-portable.zip`（`9,999,490` bytes，SHA-256 `974693e5c679ed9781fdb87339d0d129f33dbb3c8076e28823e92d4e7c90d28`）
+  - 經 `--verify-payload`、`FileVersionInfo` (`1.0.0.0`)、Win32 圖示提取及 `zipfile.testzip()` 驗證通過。
+- **本機 `mods\` 部署與驗證**：已透過 `1.0` 官方 `InstallCore.ps1` 部署至本機 `mods\`（`mods\.gtav_zhhk_installed.json` = `1.0`），`CwRpfCli verify-rpf` `1,215` 檔 `scan_errors=0, mismatches=0`，原版 Core 3 RPF SHA-256 不變。**尚未 `git commit`／`push`、未發布 GitHub Release、未啟動遊戲實機複檢**。
+
+## 歷史檢查點（2026-11-30）— 公開檢查點 `0.20`（詞彙級全面本地化表述，EXE + BAT + 本機已部署）
 
 - **定位**：在 `0.10` 純詞彙轉換初版基礎上，完成**詞彙級全面香港本地化表述**與**全庫英中錯譯修正**（`5,315` 項實質錯譯修正＋編輯 `y.sunnylai` 251 項與 AI 24,994 項港式對白／用語追蹤修訂無損匯入）。
 - **GitHub 公開倉庫**：`https://github.com/softshrimp/gtav-zh-hk`（**PUBLIC**，`main` 分支，tag `v0.20`）。
@@ -29,6 +44,12 @@ status: v0.20-public-release-and-local-deployed
 - **驗證與本機部署**：
   - `1,547` 檔／`706,980` 條（異動 `214,058` 條；`register_override=40,152`、`semantic_override=7,717`）**Gate 1–7 全數 PASS**（`MHeiHK-Bold` 0 缺字，`枱燈` 自動維持 `檯燈`）。
   - 本機 `GTA V Enhanced` 已透過 `0.20` 官方 `InstallCore.ps1` 部署至 `mods\`（`mods\.gtav_zhhk_installed.json` = `0.20`），`CwRpfCli verify-rpf` `1,215` 檔 `scan_errors=0, mismatches=0`，原版 RPF SHA-256 不變，待自行啟動單機故事模式實機複檢。
+
+## 下一階段（`v1.0` 全面重譯啟動 — ChatGPT Codex 對線）
+
+- **版本定位**：從 `0.20` 的「詞彙級全面本地化表述」升級至 **`1.0` 全面重譯以尋求全面繁中香港化**，包括把句構全面轉成香港版、文化梗與粗口全面轉為港式（例如 `爛貨→臭四`、`收聲`、`出術`、`痴線佬`、`仆街`、`頂`，**避用「屌」及露骨性器官粗口字**），同時嚴格鎖定專名與詞彙表不漂移。
+- **分工模式**：由 **ChatGPT（Codex）** 執行全面重譯，**Antigravity** 提供詞表、字庫紅線與對線規格（[[v1.0-full-retranslation-brief]]／`docs/v1.0-chatgpt-brief.md`）並負責 QA 與封裝；`2026-11-30` 已完成首輪 20 句對線校準（`20/20` PASS）及 **Phase 1（Core 3 故事對白 `1,695/1,695` 批、`59,274` 條重譯）**；`2026-12-01` 已完成 **Phase 2（Core 3 UI／系統 `1,615/1,615` 批、`86,301` 對：`52,548` 條重譯＋`33,753` 條保留）**，**Core 3 全部 `1,215` 檔（`147,611` 對）已 100% 完成**，合併 [overrides_v100.json](D:/GameLocalization/gtav-zh-hk/config/overrides_v100.json) 共 `111,822` 條覆寫，隔離預覽 `1,215` 檔（`509,412` 條）7-Gate QA 及獨立全庫審核全數 PASS（`MHeiHK-Bold` 缺字 `0`、禁字／詞表漂移 `0`）；現已透過 CUA 授權 ChatGPT 開跑 **Phase 3（DLC 獨有 `332` 檔）**，待全庫完成再統一整合封裝 `v1.0`。
+- **字庫核實（`MHeiHK-Bold` 13,485 碼位）**：`頂`、`仆街`、`臭四`、`賤格`、`死八婆`、`廢柴`、`傻仔`、`白癡`、`痴線` 皆在字庫內且核准可用（`屌／撚／柒／鳩` 雖在字庫但按尺度避用）；`噏`、`冚`、`嘅`、`咗`、`啲`、`嘢`、`啱`、`嚟`、`枱`、`着` 缺字嚴禁使用。
 
 ## 最新進度（2026-11-28 後段）— 官方錯譯全量雙階段審核完成（待發布檢視）
 

@@ -3,8 +3,8 @@
   "total_entries": 706980,
   "cjk_checked": 376867,
   "non_cjk_locked": 330113,
-  "internal_periods_retained": 38728,
-  "newline_period_retained": 3567,
+  "internal_periods_retained": 36455,
+  "newline_period_retained": 3031,
   "all_passed": true,
   "gates": {
     "Gate 1 (GXT2/OXT structure & parity)": {

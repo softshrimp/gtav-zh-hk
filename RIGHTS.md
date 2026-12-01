@@ -4,7 +4,7 @@ Copyright (c) 2026 **柔軟的蝦**
 
 ## 原創程式碼與本地化修訂
 
-本專案之原創工具程式碼（`tools/gxt2.py`、`tools/localize.py`、`tools/verify.py`、`tools/build_pack.py`、`tools/build_enhanced_pack.py`、`tools/build_hkp_patch.py`、`tools/parse_gfx_fonts.py`、`tools/audit_corpus.py`、`tools/fetch_corpus.py`、`tools/extract_from_game.ps1`、`tools/uninstall_enhanced_mods.ps1`、`installer/InstallCore.ps1`、`installer/Setup.cs`、`build.ps1`）、詞彙與譯名規則設定（`config/*.json`）、翻譯修訂與說明文件均由「柔軟的蝦」製作，現階段保留所有權利；公開展示程式碼與規格不代表授予 MIT 或其他廣泛再分發授權。
+本專案之原創工具程式碼（`tools/gxt2.py`、`tools/localize.py`、`tools/verify.py`、`tools/build_pack.py`、`tools/build_enhanced_pack.py`、`tools/build_hkp_patch.py`、`tools/make_installer_icon.py`、`tools/make_readme_assets.py`、`tools/parse_gfx_fonts.py`、`tools/audit_corpus.py`、`tools/fetch_corpus.py`、`tools/extract_from_game.ps1`、`tools/uninstall_enhanced_mods.ps1`、`installer/InstallCore.ps1`、`installer/Setup.cs`、`installer/app.ico`、`build.ps1`）、視覺素材（`assets/`）、詞彙與譯名規則設定（`config/*.json`）、翻譯修訂與說明文件均由「柔軟的蝦」製作，現階段保留所有權利；公開展示程式碼與規格不代表授予 MIT 或其他廣泛再分發授權。
 
 ## 遊戲原權利與免責聲明
 

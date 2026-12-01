@@ -476,6 +476,81 @@ def test_register_020_overrides_precedence() -> None:
     print("PASS: overrides_register_020.json precedence over semantic_overrides")
 
 
+def test_v100_overrides_precedence() -> None:
+    real_loc = Localizer()
+    assert len(real_loc.v100_entries) == 171107, len(real_loc.v100_entries)
+    assert len(real_loc.v100_manual_overrides) == 19, len(real_loc.v100_manual_overrides)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        cfg_dir = Path(tmp) / "config"
+        shutil.copytree(ROOT / "config", cfg_dir)
+
+        man_tw = "~z~媽的，我不知道。兩邊都不是啊。"
+        man_en = "~z~Shit, I dunno. They both look hard."
+        man_key = hashlib.sha256((man_tw + "\0" + man_en).encode("utf-8")).hexdigest()
+        man_loc_rel = "arm1aud.gxt2"
+        man_loc = f"{man_loc_rel}:2DAB8969"
+
+        ent_tw = "前往夜店。"
+        ent_en = "Go to the Nightclub."
+        ent_key = hashlib.sha256((ent_tw + "\0" + ent_en).encode("utf-8")).hexdigest()
+        ent_loc_rel = "sample.gxt2"
+        ent_loc = f"{ent_loc_rel}:00000001"
+
+        ncjk_tw = "~INPUT_CONTEXT~"
+        ncjk_en = "Context"
+        ncjk_key = hashlib.sha256((ncjk_tw + "\0" + ncjk_en).encode("utf-8")).hexdigest()
+        ncjk_loc_rel = "any.gxt2"
+        ncjk_loc = f"{ncjk_loc_rel}:00000002"
+
+        (cfg_dir / "overrides_register_020.json").write_text(
+            json.dumps({"entries": {ent_key: {"hk": "前往夜總會（0.20）"}}}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        (cfg_dir / "overrides_semantic.json").write_text(
+            json.dumps({"entries": {ent_key: {"hk": "前往夜店（語義）"}}}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        (cfg_dir / "overrides_full_corpus.json").write_text(
+            json.dumps({
+                "entries": {hashlib.sha256(ent_tw.encode("utf-8")).hexdigest(): {"hk": "前往夜店（全庫）"}}
+            }, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        (cfg_dir / "overrides_v100.json").write_text(
+            json.dumps({
+                "schema": 1,
+                "manual_overrides": {man_loc: {"key": man_key, "hk": "~z~頂，我點知，兩部都好型"}},
+                "entries": {
+                    man_key: {"hk": "不應覆蓋 v100 manual", "positions": [man_loc]},
+                    ent_key: {"hk": "過夜總會睇下", "positions": [ent_loc]},
+                    ncjk_key: {"hk": "不應改動非CJK", "positions": [ncjk_loc]},
+                },
+            }, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+        loc = Localizer(config_dir=cfg_dir)
+
+        got_man, st_man, cat_man = loc.localize_entry(
+            "arm1aud.gxt2", 0x2DAB8969, man_tw, man_en, strict_override=True, loc_rel=man_loc_rel
+        )
+        assert got_man == "~z~頂，我點知，兩部都好型", got_man
+        assert st_man["v100_manual_override"] == 1 and cat_man == "v100_manual"
+
+        got_ent, st_ent, cat_ent = loc.localize_entry(
+            "sample.gxt2", 0x1, ent_tw, ent_en, loc_rel=ent_loc_rel
+        )
+        assert got_ent == "過夜總會睇下", got_ent
+        assert st_ent["v100_override"] == 1 and cat_ent == "v100"
+
+        got_ncjk, st_ncjk, cat_ncjk = loc.localize_entry(
+            "any.gxt2", 0x2, ncjk_tw, ncjk_en, loc_rel=ncjk_loc_rel
+        )
+        assert got_ncjk == ncjk_tw and not st_ncjk and cat_ncjk is None
+    print("PASS: overrides_v100.json manual & entry precedence over legacy layers and non-CJK lock")
+
+
 def main() -> int:
     test_protected_spans_preserved()
     test_trailing_period_rules()
@@ -491,6 +566,7 @@ def main() -> int:
     test_full_corpus_overrides_sha256()
     test_semantic_overrides_composite_key()
     test_register_020_overrides_precedence()
+    test_v100_overrides_precedence()
     print("ALL PHASE 4 PIPELINE TESTS PASSED")
     return 0
 
