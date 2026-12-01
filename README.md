@@ -4,7 +4,7 @@
 
 作者：**柔軟的蝦** · 語言：香港繁體中文（`zh-Hant-HK`） · 版本：**1.0 正式版** · 支援：**Steam `Grand Theft Auto V Enhanced` (`1.0.1158.16`, BuildID `25971420`)**
 
-從 `0.10`（純詞彙初版）與 `0.20`（詞彙級本地化檢查點）全面升級為 **`1.0` 全面繁中香港化重譯正式版**：涵蓋 **Core 3 故事對白、Core 3 UI／系統及全數 DLC 獨有文本**，徹底改寫台灣官譯腔調與英文直譯長句，轉為地道香港電影字幕／遊戲對白句構、港式文化梗與市井語氣（嚴格鎖定專名／詞彙零漂移、`MHeiHK-Bold` `0` 缺字，並避用「屌」及露骨性器官字眼）。
+以香港繁體中文全面重譯《Grand Theft Auto V Enhanced》故事對白、系統介面及 DLC 文本，改寫原有台式官譯與英文直譯句式，統一香港詞彙、人名地名及地道對白，並對照英文原文修正 `5,315` 項原譯錯漏。
 
 ## 下載正式版（v1.0）
 
@@ -19,12 +19,12 @@
 | 項目 | 實測結果 | 說明 |
 | :--- | :--- | :--- |
 | 目標遊戲版本 | `1.0.1158.16` (BuildID `25971420`) | Steam `Grand Theft Auto V Enhanced` (Gen 9) |
-| 全庫驗證規模（`tools/verify.py`） | **`1,547` 檔 · `706,980` 條** | CJK `376,867` 條（53.3%）＋非 CJK 原樣鎖定 `330,113` 條（46.7%） |
-| 實機異動條目 | **`300,427` 條** | `tools/localize.py` 全庫重建，與隔離預覽逐位元組 `diffs=0` |
-| 三階段覆寫總量（`config/overrides_v100.json`） | **`171,107` 條＋`19` 手動覆寫** | 覆蓋全遊戲 **`277,199` 處實際位置**（Phase 1 故事 `59,274`＋Phase 2 UI `52,548`＋Phase 3 DLC `60,223`） |
-| 英中實質錯譯修正 | **`5,315` 項**（見 [錯譯證據清冊](docs/semantic-corrections.json)） | 雙階段審核全庫 `219,374` 對語料，修正誤譯、立場顛倒、漏譯與主受詞錯置 |
-| 7-Gate QA 與字型安全 | **Gate 1–7 全數 `PASS`** | 直接核對 `font_lib_chinese_pc.gfx`（`MHeiHK-Bold` `13,485` 碼位），**`0` 缺字** |
-| Core 3 RPF 封裝與回讀 | **`1,215` 檔零錯誤** | `mods\update\update2.rpf` (`610`)、`mods\x64b.rpf` (`604`)、`mods\update\update.rpf` (`1`)，`scan_errors=0, mismatches=0` |
+| 全庫文本規模 | **`1,547` 檔 · `706,980` 條** | 中文條目 `376,867` 條（53.3%）；英文識別碼與非中文條目 `330,113` 條原樣保留 |
+| 實機修訂條目 | **`300,427` 條** | 全庫重建並通過 7 項自動化 QA 驗證 |
+| 全面重譯覆蓋 | **`171,126` 條規則 → `277,199` 處文本** | 涵蓋故事對白（`59,274`）、系統介面（`52,548`）及 DLC 文本（`60,223`） |
+| 英中實質錯譯修正 | **`5,315` 項**（見 [錯譯證據清冊](docs/semantic-corrections.json)） | 逐條對照英文原文，修正詞義誤譯、立場顛倒、漏譯與主受詞錯置 |
+| 字型安全稽核 | **`0` 缺字** | 核對遊戲內建 `MHeiHK-Bold`（`13,485` 碼位）字庫，確保無方格缺字 |
+| Core 3 RPF 封裝驗證 | **`1,215` 檔零錯誤** | `mods\update\update2.rpf` (`610`)、`mods\x64b.rpf` (`604`)、`mods\update\update.rpf` (`1`) 回讀通過 |
 
 ![GTA V Enhanced v1.0 全庫重譯與質檢統計](assets/statistics-v1.0-overview.png)
 
@@ -97,14 +97,14 @@
 
 ## 全面香港化優化對比（對白、文化梗與系統詞彙）
 
-以下為 `v1.0` 實際打包輸出字串（對白欄已略去前置說話者標籤 `~z~` 以便閱讀）。
+以下摘錄實際遊戲內輸出對照（已略去系統控制標籤以便閱讀）。
 
 ### 1. 劇情對白、市井粗口與文化梗重譯（12 例，含劇情與粗口）
 
 | 英文原文 | 官方原繁中 | `v1.0` 全面香港化重譯 | 優化重點 |
 | :--- | :--- | :--- | :--- |
-| `Corrupt-ass bitch!` | 王八的腐敗婊子！ | **貪到出汁，臭四！** | 「貪到出汁」＋「臭四」地道港式對罵，字庫零缺字 |
-| `What the fuck you talking about? You a psychotic motherfucker.` | 你他媽的在說些什麼屁話？操你媽的你瘋啦？ | **仆街，你講甚麼鬼？你這個痴線佬！** | 掃除「他媽的／操你媽」，轉為自然港片火氣語氣（避用「屌」） |
+| `Corrupt-ass bitch!` | 王八的腐敗婊子！ | **貪到出汁，臭四！** | 「貪到出汁」配「臭四」，地道港式對罵 |
+| `What the fuck you talking about? You a psychotic motherfucker.` | 你他媽的在說些什麼屁話？操你媽的你瘋啦？ | **仆街，你講甚麼鬼？你這個痴線佬！** | 去除「他媽的／操你媽」，改為地道港片對罵語氣 |
 | `What the fuck ever happened to burying the past, huh?` | 如果把過去一筆勾銷會怎麼樣呢？ | **頂，不是說好舊事一筆勾銷嗎？** | 還原質問與憤懣語氣，修正官方漏譯的強語氣 |
 | `Keep your mouth shut! I fucking saw him!` | 你給我閉嘴！我他媽的看到他了！ | **收聲！我親眼見到他的！** | 「收聲！」短促俐落，省去冗長主語與台式「閉嘴」 |
 | `Trust you to cheat, Dad. Great example.` | 就知道你會作弊，老爸。好個以身作則啊。 | **就知你會出術，爸。真是好榜樣** | `cheat` →「出術」，節奏貼近香港家庭互串對白 |
@@ -114,7 +114,7 @@
 | `What's cracking, homie?` | 怎樣，兄弟？ | **喂，老友，最近怎樣？** | 「老友」＋自然港式招呼語 |
 | `Tracey, I love you, but you don't know what the fuck you're talking about.` | 我愛妳，崔西，但妳完全不知道妳自己他媽的在說什麼。 | **翠絲，我愛你，但你連自己在講甚麼鬼都不知道** | 統一「翠絲」與「你」，掃除歐化重複主語 |
 | `The search engine that knows everything about you, mostly because it drives around in cars collecting all your private data.` | 這支搜尋引擎知道你的一切，因為他們開著工作車，四處收集你的私人秘密。 | **天下事未必全知，你的事它就樣樣知。畢竟它有車隊周街收集你的私隱** | 文化梗重寫：「天下事未必全知……」＋「周街收集你的私隱」 |
-| `Fuck you!` | 去你的！ | **去死啦，仆街！** | 高火氣對罵轉化，嚴格避用「屌」及露骨性器官字眼 |
+| `Fuck you!` | 去你的！ | **去死啦，仆街！** | 轉為直接有力的港式街頭對罵 |
 
 ### 2. 系統介面、港式詞彙與專名統一（14 例）
 
@@ -122,7 +122,7 @@
 | :--- | :--- | :--- | :--- |
 | 圖像設定 | `Sets the output resolution of the game.` | 設定遊戲的解析度。 | **設定遊戲的輸出解像度** |
 | 幀率設定 | `Synchronizes rendering frame rate...` | 讓畫面播放速率與顯示器更新頻率同步…… | **讓渲染幀率與顯示器的更新頻率同步，減少畫面撕裂** |
-| 操作裝置 | `Controller` | 控制器 | **手掣**（保留魚雷／號誌／警報控制器等世界物件不誤傷） |
+| 操作裝置 | `Controller` | 控制器 | **手掣**（僅套用於遊戲手掣，保留場景器材之「控制器」） |
 | 場所詞彙 | `Nightclub` | 夜店 | **夜總會** |
 | 物件／動作 | `photo` / `take out` | 照片 / 幹掉 | **相片** / **除掉** |
 | 主角譯名 | `Trevor` / `Franklin` / `Michael` | 崔佛 / 富蘭克林 / 麥可 | **崔利華（老崔）** / **法蘭克林（小法）** / **米高** |
@@ -135,23 +135,23 @@
 
 請先從 [GitHub Releases (`v1.0`)](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.0) 下載，並確認已完全退出遊戲：
 
-1. **前置需求（本語言包不含第三方載入器，須自行放置於遊戲根目錄 `GTA5_Enhanced.exe` 同層）**：
+1. **前置需求（請自行下載並放置於遊戲根目錄 `GTA5_Enhanced.exe` 同層）**：
    - 支援 GTA V Enhanced 的 ASI Loader（例如 `xinput1_4.dll`）。
    - 開源 [`RageOpenV.asi`](https://github.com/Chiheb-Bacha/RageOpenV)（建議選用 `RageOpenV_MoreLogs\RageOpenV.asi`）。
 2. **選擇安裝檔（二選一）**：
-   - **EXE 圖形安裝版（推薦）**：執行 `GTAV-Enhanced-zhHK-Setup-1.0.exe`（內建原創港式圖示與使用條款確認介面），確認遊戲目錄、**閱讀並勾選同意使用條款及免責聲明（TOS）**後按「**安裝 1.0**」（隨時可按「**還原原版／移除補丁**」一鍵還原）。
+   - **EXE 圖形安裝版（推薦）**：執行 `GTAV-Enhanced-zhHK-Setup-1.0.exe`，確認遊戲目錄、**閱讀並勾選同意使用條款（TOS）**後按「**安裝 1.0**」（隨時可按「**還原原版／移除補丁**」一鍵還原）。
    - **BAT 腳本便攜版**：解壓 `GTAV-Enhanced-zhHK-1.0-portable.zip` 後執行 `Install.bat`（還原請執行 `Uninstall.bat`）。
-3. **運作原理與原版保護**：
-   - 內附 `GTAVHKP1` 512-byte 區塊差量補丁（合計約 `9.97 MB`），安裝時以**唯讀模式**驗證本機原版 Core 3 RPF（`update\update2.rpf`、`x64b.rpf`、`update\update.rpf`）SHA-256，僅將成品寫入 `mods\` 並設定 `args.txt` 與 `RageOpenV.ini`；**絕不修改原版 RPF，亦不會自動啟動遊戲**。
+3. **運作原理**：
+   - 內附 `GTAVHKP1` 512-byte 區塊差量補丁（合計約 `9.97 MB`），安裝時唯讀核對本機原版 Core 3 RPF（`update\update2.rpf`、`x64b.rpf`、`update\update.rpf`）雜湊，僅將修改寫入 `mods\` 並設定 `args.txt` 與 `RageOpenV.ini`，原版遊戲檔案維持不變。
 
 ---
 
 ## 儲存庫主要目錄結構
 
 - `assets/`：`README` 封面圖（`readme-cover-zh-hk.png`）與統計圖表（`statistics-v1.0-overview.png`）。
-- `config/`：本地化規則與覆寫表（`overrides_v100.json`、`overrides_register_020.json`、`overrides_semantic.json`、`overrides_full_corpus.json`、`overrides_manual.json`、`glossary_names.json`、`glossary_terms.json`、`particle_rules.json`、`punctuation_rules.json`）。
-- `installer/` & `build.ps1`：安裝程式原始碼（`Setup.cs`、`InstallCore.ps1`、`app.ico`、`app.manifest` 與一鍵建置腳本）。
+- `config/`：本地化規則與覆寫表（`overrides_v100.json`、`glossary_names.json`、`glossary_terms.json`、`particle_rules.json`、`punctuation_rules.json` 等）。
+- `installer/` & `build.ps1`：安裝程式原始碼（`Setup.cs`、`InstallCore.ps1`、`app.ico`、`app.manifest` 與建置腳本）。
 - `tools/`：`.gxt2`/`.oxt` 編解碼（`gxt2.py`）、本地化引擎（`localize.py`）、7-Gate QA（`verify.py`）、字型碼位解析（`parse_gfx_fonts.py`）、差量補丁建置（`build_hkp_patch.py`）、圖示／封面產生器（`make_installer_icon.py`、`make_readme_assets.py`）及還原腳本（`uninstall_enhanced_mods.ps1`）。
 - `tests/`：`test_gxt2.py` 與 `test_pipeline.py` 單元測試。
-- `data/`：`real_font_glyphs.json`、`glyph_inventory.json` 與各階段 QA 帳冊（不含原版遊戲文本或金鑰）。
+- `data/`：`real_font_glyphs.json`、`glyph_inventory.json` 與各階段 QA 帳冊。
 - 詳見 [`COMPATIBILITY.md`](COMPATIBILITY.md)、[`VALIDATION.md`](VALIDATION.md)、[`CHANGELOG.md`](CHANGELOG.md) 與 [`RIGHTS.md`](RIGHTS.md)。
