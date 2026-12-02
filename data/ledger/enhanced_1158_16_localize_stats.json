@@ -8,22 +8,22 @@
     "cjk": 376867,
     "non_cjk": 330113,
     "changed": 300427,
-    "changed_content": 292807,
-    "changed_punct_only": 7620,
+    "changed_content": 292787,
+    "changed_punct_only": 7640,
     "unchanged": 406553
   },
   "rule_applications": {
-    "trailing_period_removed": 9891,
-    "v100_override": 277180,
-    "semantic_override": 753,
-    "full_corpus_override": 4730,
-    "names": 3895,
-    "register_override": 2507,
-    "terms": 3661,
-    "orthography": 658,
+    "trailing_period_removed": 9909,
+    "v100_override": 277247,
+    "semantic_override": 702,
+    "full_corpus_override": 4734,
+    "names": 3897,
+    "register_override": 2512,
+    "terms": 3633,
+    "orthography": 660,
     "particles": 184,
     "manual_override": 5,
-    "v100_manual_override": 19
+    "v100_manual_override": 21
   },
   "override_mismatches_count": 0,
   "override_mismatches": [],
@@ -804,8 +804,8 @@
       "cjk": 249,
       "non_cjk": 317,
       "changed": 239,
-      "changed_content": 235,
-      "changed_punct_only": 4,
+      "changed_content": 234,
+      "changed_punct_only": 5,
       "unchanged": 327
     },
     {
@@ -1903,10 +1903,10 @@
       "total": 2044,
       "cjk": 817,
       "non_cjk": 1227,
-      "changed": 802,
-      "changed_content": 787,
+      "changed": 800,
+      "changed_content": 785,
       "changed_punct_only": 15,
-      "unchanged": 1242
+      "unchanged": 1244
     },
     {
       "file": "update_update2__x64_data_lang_chinese_rel/fbiint.gxt2",
@@ -2244,8 +2244,8 @@
       "cjk": 909,
       "non_cjk": 1317,
       "changed": 889,
-      "changed_content": 878,
-      "changed_punct_only": 11,
+      "changed_content": 877,
+      "changed_punct_only": 12,
       "unchanged": 1337
     },
     {
@@ -2394,8 +2394,8 @@
       "cjk": 815,
       "non_cjk": 1441,
       "changed": 806,
-      "changed_content": 801,
-      "changed_punct_only": 5,
+      "changed_content": 800,
+      "changed_punct_only": 6,
       "unchanged": 1450
     },
     {
@@ -2403,10 +2403,10 @@
       "total": 10721,
       "cjk": 10288,
       "non_cjk": 433,
-      "changed": 4637,
-      "changed_content": 4342,
+      "changed": 4638,
+      "changed_content": 4343,
       "changed_punct_only": 295,
-      "unchanged": 6084
+      "unchanged": 6083
     },
     {
       "file": "update_update2__x64_data_lang_chinese_rel/fmram.gxt2",
@@ -2683,10 +2683,10 @@
       "total": 74144,
       "cjk": 71685,
       "non_cjk": 2459,
-      "changed": 46259,
-      "changed_content": 43903,
+      "changed": 46272,
+      "changed_content": 43916,
       "changed_punct_only": 2356,
-      "unchanged": 27885
+      "unchanged": 27872
     },
     {
       "file": "update_update2__x64_data_lang_chinese_rel/gun_mnu.gxt2",
@@ -3194,8 +3194,8 @@
       "cjk": 546,
       "non_cjk": 876,
       "changed": 544,
-      "changed_content": 542,
-      "changed_punct_only": 2,
+      "changed_content": 541,
+      "changed_punct_only": 3,
       "unchanged": 878
     },
     {
@@ -3364,8 +3364,8 @@
       "cjk": 38,
       "non_cjk": 0,
       "changed": 37,
-      "changed_content": 31,
-      "changed_punct_only": 6,
+      "changed_content": 29,
+      "changed_punct_only": 8,
       "unchanged": 1
     },
     {
@@ -3394,8 +3394,8 @@
       "cjk": 471,
       "non_cjk": 666,
       "changed": 465,
-      "changed_content": 463,
-      "changed_punct_only": 2,
+      "changed_content": 462,
+      "changed_punct_only": 3,
       "unchanged": 672
     },
     {
@@ -3684,8 +3684,8 @@
       "cjk": 200,
       "non_cjk": 121,
       "changed": 200,
-      "changed_content": 189,
-      "changed_punct_only": 11,
+      "changed_content": 188,
+      "changed_punct_only": 12,
       "unchanged": 121
     },
     {
@@ -3804,8 +3804,8 @@
       "cjk": 69,
       "non_cjk": 91,
       "changed": 68,
-      "changed_content": 67,
-      "changed_punct_only": 1,
+      "changed_content": 66,
+      "changed_punct_only": 2,
       "unchanged": 92
     },
     {
@@ -5813,10 +5813,10 @@
       "total": 1626,
       "cjk": 625,
       "non_cjk": 1001,
-      "changed": 623,
-      "changed_content": 618,
+      "changed": 622,
+      "changed_content": 617,
       "changed_punct_only": 5,
-      "unchanged": 1003
+      "unchanged": 1004
     },
     {
       "file": "update_update2__x64_data_lang_chinese_rel/tat_mnu.gxt2",
@@ -6133,10 +6133,10 @@
       "total": 698,
       "cjk": 697,
       "non_cjk": 1,
-      "changed": 516,
-      "changed_content": 516,
+      "changed": 515,
+      "changed_content": 515,
       "changed_punct_only": 0,
-      "unchanged": 182
+      "unchanged": 183
     },
     {
       "file": "update_x64_dlcpacks_mp2023_01_dlc__x64_data_lang_chinesedlc/global.gxt2",
@@ -7083,10 +7083,10 @@
       "total": 638,
       "cjk": 633,
       "non_cjk": 5,
-      "changed": 430,
-      "changed_content": 430,
+      "changed": 431,
+      "changed_content": 431,
       "changed_punct_only": 0,
-      "unchanged": 208
+      "unchanged": 207
     },
     {
       "file": "update_x64_dlcpacks_mpbattle_dlc1__x64_data_lang_chinesedlc/batfmau.gxt2",
@@ -7094,8 +7094,8 @@
       "cjk": 1276,
       "non_cjk": 3333,
       "changed": 1274,
-      "changed_content": 1269,
-      "changed_punct_only": 5,
+      "changed_content": 1268,
+      "changed_punct_only": 6,
       "unchanged": 3335
     },
     {
@@ -7114,8 +7114,8 @@
       "cjk": 1486,
       "non_cjk": 5,
       "changed": 975,
-      "changed_content": 974,
-      "changed_punct_only": 1,
+      "changed_content": 973,
+      "changed_punct_only": 2,
       "unchanged": 516
     },
     {
@@ -7383,10 +7383,10 @@
       "total": 2487,
       "cjk": 2474,
       "non_cjk": 13,
-      "changed": 1316,
-      "changed_content": 1315,
+      "changed": 1312,
+      "changed_content": 1311,
       "changed_punct_only": 1,
-      "unchanged": 1171
+      "unchanged": 1175
     },
     {
       "file": "update_x64_dlcpacks_mpchristmas2_dlc__x64_data_lang_chinesedlc/global.gxt2",
@@ -7793,10 +7793,10 @@
       "total": 2462,
       "cjk": 2452,
       "non_cjk": 10,
-      "changed": 1379,
-      "changed_content": 1379,
+      "changed": 1378,
+      "changed_content": 1378,
       "changed_punct_only": 0,
-      "unchanged": 1083
+      "unchanged": 1084
     },
     {
       "file": "update_x64_dlcpacks_mpheist3_dlc__x64_data_lang_chinesedlc/hs3ceau.gxt2",
@@ -8013,10 +8013,10 @@
       "total": 1473,
       "cjk": 1468,
       "non_cjk": 5,
-      "changed": 678,
-      "changed_content": 677,
+      "changed": 676,
+      "changed_content": 675,
       "changed_punct_only": 1,
-      "unchanged": 795
+      "unchanged": 797
     },
     {
       "file": "update_x64_dlcpacks_mpheist_dlc__x64_data_lang_chinesedlc/hecutau.gxt2",
@@ -8223,10 +8223,10 @@
       "total": 1344,
       "cjk": 450,
       "non_cjk": 894,
-      "changed": 438,
-      "changed_content": 423,
+      "changed": 437,
+      "changed_content": 422,
       "changed_punct_only": 15,
-      "unchanged": 906
+      "unchanged": 907
     },
     {
       "file": "update_x64_dlcpacks_mpheist_dlc__x64_data_lang_chinesedlc/obhp3au.gxt2",
@@ -8493,20 +8493,20 @@
       "total": 503,
       "cjk": 501,
       "non_cjk": 2,
-      "changed": 322,
-      "changed_content": 322,
+      "changed": 323,
+      "changed_content": 323,
       "changed_punct_only": 0,
-      "unchanged": 181
+      "unchanged": 180
     },
     {
       "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/global.gxt2",
       "total": 951,
       "cjk": 945,
       "non_cjk": 6,
-      "changed": 526,
-      "changed_content": 515,
+      "changed": 525,
+      "changed_content": 514,
       "changed_punct_only": 11,
-      "unchanged": 425
+      "unchanged": 426
     },
     {
       "file": "update_x64_dlcpacks_mplowrider_dlc__x64_data_lang_chinesedlc/lowasau.gxt2",
@@ -8623,10 +8623,10 @@
       "total": 488,
       "cjk": 485,
       "non_cjk": 3,
-      "changed": 288,
-      "changed_content": 288,
+      "changed": 287,
+      "changed_content": 287,
       "changed_punct_only": 0,
-      "unchanged": 200
+      "unchanged": 201
     },
     {
       "file": "update_x64_dlcpacks_mpluxe_dlc__x64_data_lang_chinesedlc/global.gxt2",
@@ -8793,10 +8793,10 @@
       "total": 1681,
       "cjk": 1675,
       "non_cjk": 6,
-      "changed": 999,
-      "changed_content": 999,
+      "changed": 1000,
+      "changed_content": 1000,
       "changed_punct_only": 0,
-      "unchanged": 682
+      "unchanged": 681
     },
     {
       "file": "update_x64_dlcpacks_mpsmuggler_dlc__x64_data_lang_chinesedlc/smgcaud.gxt2",
@@ -10124,8 +10124,8 @@
       "cjk": 249,
       "non_cjk": 317,
       "changed": 239,
-      "changed_content": 235,
-      "changed_punct_only": 4,
+      "changed_content": 234,
+      "changed_punct_only": 5,
       "unchanged": 327
     },
     {
@@ -11213,10 +11213,10 @@
       "total": 2044,
       "cjk": 817,
       "non_cjk": 1227,
-      "changed": 802,
-      "changed_content": 787,
+      "changed": 800,
+      "changed_content": 785,
       "changed_punct_only": 15,
-      "unchanged": 1242
+      "unchanged": 1244
     },
     {
       "file": "x64b__data_lang_chinese_rel/fbiint.gxt2",
@@ -11554,8 +11554,8 @@
       "cjk": 909,
       "non_cjk": 1317,
       "changed": 889,
-      "changed_content": 878,
-      "changed_punct_only": 11,
+      "changed_content": 877,
+      "changed_punct_only": 12,
       "unchanged": 1337
     },
     {
@@ -11704,8 +11704,8 @@
       "cjk": 815,
       "non_cjk": 1441,
       "changed": 806,
-      "changed_content": 801,
-      "changed_punct_only": 5,
+      "changed_content": 800,
+      "changed_punct_only": 6,
       "unchanged": 1450
     },
     {
@@ -11713,10 +11713,10 @@
       "total": 5340,
       "cjk": 5032,
       "non_cjk": 308,
-      "changed": 2244,
-      "changed_content": 2119,
+      "changed": 2243,
+      "changed_content": 2118,
       "changed_punct_only": 125,
-      "unchanged": 3096
+      "unchanged": 3097
     },
     {
       "file": "x64b__data_lang_chinese_rel/fmram.gxt2",
@@ -11983,10 +11983,10 @@
       "total": 27513,
       "cjk": 25848,
       "non_cjk": 1665,
-      "changed": 14968,
-      "changed_content": 14640,
+      "changed": 14969,
+      "changed_content": 14641,
       "changed_punct_only": 328,
-      "unchanged": 12545
+      "unchanged": 12544
     },
     {
       "file": "x64b__data_lang_chinese_rel/gun_mnu.gxt2",
@@ -12484,8 +12484,8 @@
       "cjk": 546,
       "non_cjk": 876,
       "changed": 544,
-      "changed_content": 542,
-      "changed_punct_only": 2,
+      "changed_content": 541,
+      "changed_punct_only": 3,
       "unchanged": 878
     },
     {
@@ -12644,8 +12644,8 @@
       "cjk": 38,
       "non_cjk": 0,
       "changed": 37,
-      "changed_content": 31,
-      "changed_punct_only": 6,
+      "changed_content": 29,
+      "changed_punct_only": 8,
       "unchanged": 1
     },
     {
@@ -12674,8 +12674,8 @@
       "cjk": 471,
       "non_cjk": 666,
       "changed": 465,
-      "changed_content": 463,
-      "changed_punct_only": 2,
+      "changed_content": 462,
+      "changed_punct_only": 3,
       "unchanged": 672
     },
     {
@@ -12964,8 +12964,8 @@
       "cjk": 200,
       "non_cjk": 121,
       "changed": 200,
-      "changed_content": 189,
-      "changed_punct_only": 11,
+      "changed_content": 188,
+      "changed_punct_only": 12,
       "unchanged": 121
     },
     {
@@ -13084,8 +13084,8 @@
       "cjk": 69,
       "non_cjk": 91,
       "changed": 68,
-      "changed_content": 67,
-      "changed_punct_only": 1,
+      "changed_content": 66,
+      "changed_punct_only": 2,
       "unchanged": 92
     },
     {
@@ -15073,10 +15073,10 @@
       "total": 1626,
       "cjk": 625,
       "non_cjk": 1001,
-      "changed": 623,
-      "changed_content": 618,
+      "changed": 622,
+      "changed_content": 617,
       "changed_punct_only": 5,
-      "unchanged": 1003
+      "unchanged": 1004
     },
     {
       "file": "x64b__data_lang_chinese_rel/tat_mnu.gxt2",

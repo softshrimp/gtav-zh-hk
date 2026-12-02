@@ -478,8 +478,8 @@ def test_register_020_overrides_precedence() -> None:
 
 def test_v100_overrides_precedence() -> None:
     real_loc = Localizer()
-    assert len(real_loc.v100_entries) == 171107, len(real_loc.v100_entries)
-    assert len(real_loc.v100_manual_overrides) == 19, len(real_loc.v100_manual_overrides)
+    assert len(real_loc.v100_entries) == 171137, len(real_loc.v100_entries)
+    assert len(real_loc.v100_manual_overrides) == 21, len(real_loc.v100_manual_overrides)
 
     with tempfile.TemporaryDirectory() as tmp:
         cfg_dir = Path(tmp) / "config"

@@ -1,5 +1,5 @@
 ﻿param(
-    [string]$Version = '1.0',
+    [string]$Version = '1.1',
     [string]$PayloadDir = ''
 )
 
@@ -9,7 +9,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $repo = $PSScriptRoot
 if ([string]::IsNullOrWhiteSpace($PayloadDir)) {
-    $PayloadDir = Join-Path $repo 'work\release_100\payload'
+    $PayloadDir = Join-Path $repo 'work\release_110\payload'
 }
 if (-not (Test-Path -LiteralPath (Join-Path $PayloadDir 'manifest.json'))) {
     throw "Missing payload manifest in $PayloadDir. Run python tools\build_hkp_patch.py first."
@@ -20,7 +20,7 @@ if (-not (Test-Path -LiteralPath $iconPath)) {
 }
 
 $dist = Join-Path $repo 'dist'
-$work = Join-Path $repo ('work\build_100_' + [Guid]::NewGuid().ToString('N'))
+$work = Join-Path $repo ('work\build_110_' + [Guid]::NewGuid().ToString('N'))
 $package = Join-Path $work 'package'
 New-Item -ItemType Directory -Path (Join-Path $package 'payload'), (Join-Path $package 'installer'), $dist -Force | Out-Null
 
@@ -60,7 +60,7 @@ try {
     foreach ($file in (Get-ChildItem -LiteralPath $package -Recurse -File | Sort-Object FullName)) {
         $rel = $file.FullName.Substring($package.Length + 1).Replace('\', '/')
         $entry = $zip.CreateEntry($rel, [IO.Compression.CompressionLevel]::Optimal)
-        $entry.LastWriteTime = [DateTimeOffset]::new(2026, 12, 1, 0, 0, 0, [TimeSpan]::Zero)
+        $entry.LastWriteTime = [DateTimeOffset]::new(2026, 12, 2, 0, 0, 0, [TimeSpan]::Zero)
         $input = [IO.File]::OpenRead($file.FullName)
         $output = $entry.Open()
         try { $input.CopyTo($output) } finally { $input.Dispose(); $output.Dispose() }
@@ -97,7 +97,7 @@ $qa = [IO.File]::ReadAllText((Join-Path $repo 'data\ledger\enhanced_1158_16_qa.j
 $manifest = [IO.File]::ReadAllText((Join-Path $PayloadDir 'manifest.json'), [Text.Encoding]::UTF8) | ConvertFrom-Json
 $verif = [ordered]@{
     version = $Version
-    checkpoint_type = 'v1.0_full_hong_kong_retranslation'
+    checkpoint_type = 'v1.1_live_qa_fixes_and_restoration'
     author = '柔軟的蝦'
     game = 'Grand Theft Auto V Enhanced'
     game_version = '1.0.1158.16'
