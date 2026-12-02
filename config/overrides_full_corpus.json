@@ -1584,11 +1584,11 @@
       "reason": "「保全」為台灣用語，香港應改為「保安」"
     },
     "9b6bbd02f3c0ed70e6ce746d035e03a84d091106230d2aaac7112ee151006c79": {
-      "hk": "肺活量：決定法蘭克林在生命值開始減少前可以在水下閉氣多久。可以延長潛水時間。使用法蘭克林潛水及在水下游泳即可提升此數據",
+      "hk": "肺活量：決定富蘭克林在生命值開始減少前可以在水下閉氣多久。可以延長潛水時間。使用富蘭克林潛水及在水下游泳即可提升此數據",
       "reason": "「憋氣」及「拉長」偏台灣口語，香港書面語用「閉氣」及「延長」"
     },
     "cfd5780ef971479cd097550c3314216c0e0a3d8264cd8689362aa71638169db0": {
-      "hk": "法蘭克林，這份差事應該會很棘手。如果你沒有重型火力和護甲，就先去一趟武裝國度吧。你絕對需要全副武裝！",
+      "hk": "富蘭克林，這份差事應該會很棘手。如果你沒有重型火力和護甲，就先去一趟武裝國度吧。你絕對需要全副武裝！",
       "reason": "「好搞」及「跟」為台灣口語，「護具」應改為「護甲」"
     },
     "a54c07501b0316dac56042bd1979357f5c48f0187dc46adacf5f976967797b83": {
@@ -2340,7 +2340,7 @@
       "reason": "垂降工具組 is Taiwanese; HK uses 游繩裝備"
     },
     "a7d57d3942ac67ffcfe177488ba73c87acbdfdbd6038053f428dc24ae4fac87f": {
-      "hk": "拖車差事現僅開放給法蘭克林，可在~BLIP_TOW_TRUCK~開始進行第一份差事",
+      "hk": "拖車差事現僅開放給富蘭克林，可在~BLIP_TOW_TRUCK~開始進行第一份差事",
       "reason": "拖吊 is Taiwanese; HK uses 拖車"
     },
     "0191beae39c969f5fc3028e7527725ba241729cd8d911e2937ce78aa6220a181": {
@@ -2944,7 +2944,7 @@
       "reason": "「窄管褲」屬台式用語，香港用「窄腳褲」"
     },
     "24a2c9007a87e9a194eac2df75abed8aeb55a15e53b9a067a01b16b1c0a232a2": {
-      "hk": "你現在可以致電法蘭克林要求電話殺機任務。如果法蘭克林有差事要指派給你，雷達上就會顯示正在響鈴的公眾電話µ~HUD_COLOUR_BLUE~~BLIP_PAYPHONE~~s~",
+      "hk": "你現在可以致電富蘭克林要求電話殺機任務。如果富蘭克林有差事要指派給你，雷達上就會顯示正在響鈴的公眾電話µ~HUD_COLOUR_BLUE~~BLIP_PAYPHONE~~s~",
       "reason": "「打給」及「公共電話」偏台式，改為香港用語"
     },
     "bb46290dd7ed78a89ddf499171effde9c1685daabd0f0feba4475628a26a431d": {
@@ -4564,7 +4564,7 @@
       "reason": "「點點」偏台式或口語，香港書面語用「圓點」"
     },
     "70661e9baef5605eafc170de9ba43bf835f65467d5035eade99802b8ba285af7": {
-      "hk": "接聽附近的公共電話µ~HUD_COLOUR_BLUE~~BLIP_PAYPHONE~~s~，開始進行法蘭克林的電話殺機任務",
+      "hk": "接聽附近的公共電話µ~HUD_COLOUR_BLUE~~BLIP_PAYPHONE~~s~，開始進行富蘭克林的電話殺機任務",
       "reason": "「接起」偏台式國語，香港用「接聽」"
     },
     "af2e90a93573da85c4846684d23352e9af8e87487c444c31468f72ad06043ea0": {
@@ -5308,7 +5308,7 @@
       "reason": "「平板」「最佳化」「以及更多」偏台式及翻譯腔"
     },
     "058d669f4bdfbabac42b9e79a3d88c86f73b013f128e0a849c5dffd1f3942205": {
-      "hk": "法蘭克林很快就會與你聯絡，討論µVIPµ客戶的事宜。你可以趁這段時間完成保安合約賺取現金，並為公司增加每日收入",
+      "hk": "富蘭克林很快就會與你聯絡，討論µVIPµ客戶的事宜。你可以趁這段時間完成保安合約賺取現金，並為公司增加每日收入",
       "reason": "「保全」為台灣用語，香港用「保安」"
     },
     "126e41c816f162fee8d2b8e278835d74103f5e54a7bf5aa12f22a5f7b233130a": {
@@ -5396,7 +5396,7 @@
       "reason": "'內裝' is Taiwanese; '這個公寓' should use '這間'"
     },
     "3795ceab4b353844f0e1d788207cc146023b21dae7407c0dec99d61a3c4bd953": {
-      "hk": "~BLIP_INFO_ICON~µ法蘭克林帶小查散步時，可使用物品清單中的球與小查玩拋接遊戲",
+      "hk": "~BLIP_INFO_ICON~µ富蘭克林帶小查散步時，可使用物品清單中的球與小查玩拋接遊戲",
       "reason": "'你丟我撿' is Taiwanese phrasing; use '拋接遊戲'"
     },
     "f29eb54bd21e053823f4deb004ac5d42df1ab08877ae0a7f543184b3ed8aeb29": {
@@ -5428,7 +5428,7 @@
       "reason": "'怎麼了嗎' and '抽大了' sound TW/Mainland"
     },
     "37b1282431cd2419a61a588083f3203568950cabc9cb5a2fc8a7f4b6693a5667": {
-      "hk": "法蘭克林帶小查散步時，可以使用武器選單中的球，與小查玩撿球遊戲",
+      "hk": "富蘭克林帶小查散步時，可以使用武器選單中的球，與小查玩撿球遊戲",
       "reason": "'你丟我撿' is Taiwanese phrasing for fetch"
     },
     "cdbb2429a3ea8a16f3ea2fc7ded2130c8caca417c421a02c7d0e48ae743c8d86": {
@@ -7808,7 +7808,7 @@
       "reason": "v2_per_line_qa"
     },
     "98dc8f18fb90f7629778798718905c02c4ee4e17a9e15223e60fb12e8e128435": {
-      "hk": "親愛的阿姨，請你不要對我擁有一半業權的房子做任何事。不要在那裏開班授課，不要在那裏做盆底肌運動，甚麼都不要做。還有，不要說我母親的壞話。她這輩子唯一真正做錯的事，就是給了你一個家。祝你那個盆底肌甚麼的好運吧。人們向來都說你下面很鬆，是因為你年輕時有很多男人試過你，然後一走了之。祝你身體健康，並且離我遠一點。法蘭克林",
+      "hk": "親愛的阿姨，請你不要對我擁有一半業權的房子做任何事。不要在那裏開班授課，不要在那裏做盆底肌運動，甚麼都不要做。還有，不要說我母親的壞話。她這輩子唯一真正做錯的事，就是給了你一個家。祝你那個盆底肌甚麼的好運吧。人們向來都說你下面很鬆，是因為你年輕時有很多男人試過你，然後一走了之。祝你身體健康，並且離我遠一點。富蘭克林",
       "reason": "Use HK '業權'/'盆底肌', written '說', and accurate meaning | v0.2.1 HK profanity rewrite"
     },
     "fff89ed9317eb15652ad5c22300f66111fb1d573e539c57915f5f28fea1fc479": {
@@ -11248,7 +11248,7 @@
       "reason": "「黑盒子」屬台灣用語，香港稱「黑盒」"
     },
     "a208dd69602ecd8a5a614444f94a32db7a865d8984347f36452a6f1e7b503018": {
-      "hk": "你好，法蘭克林：~n~我想代表拖車公司的全體員工向你表示，我們真的很高興由你擔任新老闆！你對這門生意瞭若指掌，我們也相信你不介意親力親為。我們目前人手有點短缺µ(正如你所知，我們有幾名司機實在不太可靠！)，所以如果你能幫忙的話，我們會非常感激。~n~管理層µ(羅德尼)~n~敬上",
+      "hk": "你好，富蘭克林：~n~我想代表拖車公司的全體員工向你表示，我們真的很高興由你擔任新老闆！你對這門生意瞭若指掌，我們也相信你不介意親力親為。我們目前人手有點短缺µ(正如你所知，我們有幾名司機實在不太可靠！)，所以如果你能幫忙的話，我們會非常感激。~n~管理層µ(羅德尼)~n~敬上",
       "reason": "修正重複「也」、台語「哈囉」及「拖吊公司」"
     },
     "074339342b3e4c0e027c5d58ff65c41889ec84a7cbcc13fc5579df0b03985f0f": {
@@ -13728,7 +13728,7 @@
       "reason": "保全 is TW for 保安; smoother HK phrasing 將…送到…"
     },
     "96a485371ab6064b17083812ffb4930fea395b3b1902bf5a3ecfac02f23ee68f": {
-      "hk": "法蘭克林，你需要加強射擊技巧。可以的話多到靶場練習",
+      "hk": "富蘭克林，你需要加強射擊技巧。可以的話多到靶場練習",
       "reason": "你得 and 練練 sound Northern/TW; use HK written style"
     },
     "deb65a8e99902359e46b0f5550ee7ff2490199b454736ee88282265c36840af3": {
@@ -22128,7 +22128,7 @@
       "reason": "'駕照' is Taiwanese/Mainland; HK uses '駕駛執照'."
     },
     "4638917b55975a1d26b3b5e9eaf850096c1ec7a384a0d31a3fbba16b0d8aad42": {
-      "hk": "~z~根本就沒有這回事。法蘭克林？你那邊鋼纜綁得怎樣了？",
+      "hk": "~z~根本就沒有這回事。富蘭克林？你那邊鋼纜綁得怎樣了？",
       "reason": "'協調' mistranslates 'deal'; '繩子' should be '鋼纜'. | v0.2.1 HK profanity rewrite"
     },
     "4f32dafaa388ae1c7ff139327e1ab1bc73c28e4a50c5ec2b05127ea843656878": {
@@ -23504,7 +23504,7 @@
       "reason": "「媽的你冷靜點」語序及粗口偏台式，改為香港書面語 | v0.2.1 HK profanity rewrite"
     },
     "ec618ff845b3ad107282d0e2615c2bb35e85519932da1893e8ec9f87887272d7": {
-      "hk": "~z~法蘭克林，有敵機朝你飛過去了",
+      "hk": "~z~富蘭克林，有敵機朝你飛過去了",
       "reason": "「東西」未準確譯出軍事術語 bogey，改為「敵機」"
     },
     "d30fbd12ce9b024670fff8cbed07d2b05cddeb785ee9770cb99c17458a734e90": {
@@ -23964,7 +23964,7 @@
       "reason": "改用香港書面語「直行」"
     },
     "742188fd8e737a66e5848c9a4651870e7d31501fe73ab7c2f5d3fb6507e76c42": {
-      "hk": "~z~法蘭克林在哪裏？",
+      "hk": "~z~富蘭克林在哪裏？",
       "reason": "改用香港書面語「在哪裏」"
     },
     "db61d1a9708b3f734492862ec627e9c53c1b6fba71bf4f164fdf3382aa2d2340": {
@@ -24068,7 +24068,7 @@
       "reason": "語序及「吧」削弱語氣，未達原文程度 | v0.2.1 HK profanity rewrite"
     },
     "fafe979bf043bc75c477460b084f43ace94dea8ce9847c36d1292f744faeadf8": {
-      "hk": "~z~法蘭克林，你在哪裏？",
+      "hk": "~z~富蘭克林，你在哪裏？",
       "reason": "「在哪」欠完整，香港書面語用「在哪裏」"
     },
     "0bbbec8370526e47336cfad768ebd17eacb7c50ffb8c54c4772f6241dbe278ed": {
@@ -24172,7 +24172,7 @@
       "reason": "v2_per_line_qa | v0.2.1 HK profanity rewrite"
     },
     "8a292fd7fab9c1faae659500b8bc0dd9b2af6ae648832a71e86a5295002fb950": {
-      "hk": "~z~法蘭克林出現在我倒後鏡裏了",
+      "hk": "~z~富蘭克林出現在我倒後鏡裏了",
       "reason": "v2_per_line_qa"
     },
     "a4b99d0235ebeb564edeb74190382eac02a905aff0e644078b4a3ab810d25e67": {
@@ -24224,7 +24224,7 @@
       "reason": "「酷」為台式借詞且錯解「not cool」語意 | v0.2.1 HK profanity rewrite"
     },
     "362a8f84fff15fc3ab01546114a377e40937b0bf3805ddbb1ab08a11a7cde2a1": {
-      "hk": "~z~滾開，法蘭克林",
+      "hk": "~z~滾開，富蘭克林",
       "reason": "v2_per_line_qa"
     },
     "f5d1e0245d3e95b9056fcc04b99d5c111fa70ef9a2c756e3f2c84d4b5dee0cbc": {
@@ -24512,7 +24512,7 @@
       "reason": "「幹掉的」偏台式且帶冗贅「的」，漏譯 Man | v0.2.1 HK profanity rewrite"
     },
     "e50bb5c28d276c26038058bbfa39b69d4d28b58581a2fe4886671dcbc6410984": {
-      "hk": "~z~法蘭克林，快點了結這該死的事",
+      "hk": "~z~富蘭克林，快點了結這該死的事",
       "reason": "「趕快」偏台陸用語，漏譯髒話且語氣過弱 | v0.2.1 HK profanity rewrite"
     },
     "f8abbaa341a010933eacf2aed7738fbf2b7496f14d3d2d47f6d852e58dd58a15": {
@@ -24524,7 +24524,7 @@
       "reason": "漏譯主語且「搞得」不自然，改用「令我毛骨悚然」 | v0.2.1 HK profanity rewrite"
     },
     "68ac99ab9dca9e738d4f42ab473196d7bde499bac251f381c71a1ef68153de8e": {
-      "hk": "~z~法蘭克林！快動手！",
+      "hk": "~z~富蘭克林！快動手！",
       "reason": "「動作快」偏台式且未能準確表達「Do it」"
     },
     "babdbf8157147e61aaf5d802e69bb75fb8a83c91f1358ae88fa788f6bf96fd43": {
@@ -24592,7 +24592,7 @@
       "reason": "Awkward word order around '他媽的' | v0.2.1 HK profanity rewrite"
     },
     "a01f9a25dca365d530980c82a850f83883f2afa95fbc1d8112be0d884e1186cf": {
-      "hk": "~z~去死吧，法蘭克林",
+      "hk": "~z~去死吧，富蘭克林",
       "reason": "Awkward Mandarin '我他媽去你的'; use natural HK phrasing | v0.2.1 HK profanity rewrite"
     },
     "51d3374b65ef0f85f1df27a4b4bde4083ce95b4b5674c4025351e3c17184c5b3": {
@@ -25284,7 +25284,7 @@
       "reason": "「媽的」「很好玩啊」偏台式口語"
     },
     "1e69ab2f3e47cf8e1025b08e431c65ff61b184609b7e73889afe906de34ed607": {
-      "hk": "~z~法蘭克林說得沒錯，你真差勁，我的朋友",
+      "hk": "~z~富蘭克林說得沒錯，你真差勁，我的朋友",
       "reason": "v2_per_line_qa"
     },
     "2caa95f8979d67fe5c9f6b8fa0a86d571c0eb41cf74cb3b74f088fdf5745f864": {
@@ -25716,7 +25716,7 @@
       "reason": "「老是」「鍋子」「用的太兇」偏台式及誤用「的」"
     },
     "2fa42bdec8ab7f5a6fce7d27c9a8e33071f688bd3de24ee833a7e3aa6a0f644e": {
-      "hk": "~z~法蘭克林在這裏",
+      "hk": "~z~富蘭克林在這裏",
       "reason": "「在這呢」偏國語口語，宜用「在這裏」"
     },
     "a8ea1ce74c6c60cc2b3cd6b8b347c49e2487b451650e55adc3996c9b50c63c7f": {
@@ -27944,7 +27944,7 @@
       "reason": "\"幹他媽他最好的朋友\" is unnatural and ungrammatical | v0.2.1 HK profanity rewrite"
     },
     "16cdbd58a48e19eab4a7bd6e2a6a7f2084b8297a858207284296c7aef475373f": {
-      "hk": "~z~那至少再幫忙一次吧，法蘭克林，看在我的面子上",
+      "hk": "~z~那至少再幫忙一次吧，富蘭克林，看在我的面子上",
       "reason": "\"罩\" is Taiwanese slang; use natural HK written Chinese"
     },
     "adf98e19328534c657cdca9618e784973f231a77ead02a527a94881a0234d612": {
@@ -28264,7 +28264,7 @@
       "reason": "漏譯複數主語\"we\"，誤作\"我\" | v0.2.1 HK profanity rewrite"
     },
     "a8c252edf555e818886cbd0090373680dd09cc41409f4a92460c439c84a66f75": {
-      "hk": "~z~拉馬！是我，法蘭克林！",
+      "hk": "~z~拉馬！是我，富蘭克林！",
       "reason": "\"我富蘭克林啦\"屬台灣口語省略與語氣詞"
     },
     "3af029fe5a69a9b155446b0ebebaaf3c734af9b00423679537f368e8609c3b58": {
@@ -28988,7 +28988,7 @@
       "reason": "Mistranslated 'last of them cars'; dropped profanity; stiff '做投資' | v0.2.1 HK profanity rewrite"
     },
     "10c453944992094cbf4469e1d53930b5566b704f2eb663a1b4f0cf1e2fe45d24": {
-      "hk": "~z~法蘭克林？見鬼，是你嗎？",
+      "hk": "~z~富蘭克林？見鬼，是你嗎？",
       "reason": "v2_per_line_qa | v0.2.1 HK profanity rewrite"
     },
     "cd87cf63332fd0292f70c2728d146d5e2408c820405fcd6a9b0c9bb003bae047": {
@@ -29024,7 +29024,7 @@
       "reason": "漏譯「Right? Yeah」，「耍到你了」偏台式 | v0.2.1 HK profanity rewrite"
     },
     "8a99ca5a84d6284b8f6652122a0293a4d229e480f0b29a47da56d1f286a897c0": {
-      "hk": "~z~好吧，如果他想做個了斷，法蘭克林，我告訴你，他絕對知道去哪裏找我",
+      "hk": "~z~好吧，如果他想做個了斷，富蘭克林，我告訴你，他絕對知道去哪裏找我",
       "reason": "「have it out」誤譯為發洩，「哪邊」偏台式 | v0.2.1 HK profanity rewrite"
     },
     "ef2b543b0a3e60ab275262c7c3722b1cd4caedccaa3cb96eaecd594dfff2689d": {
@@ -31996,7 +31996,7 @@
       "reason": "Mainland/TW '犯蠢'; use natural HK written Chinese"
     },
     "b8c8a4435e958982dd8dd3fe4bafafe6e222643b9b38c4407bb54f85049723e9": {
-      "hk": "~z~法蘭克林，你有沒有搶過銀行？",
+      "hk": "~z~富蘭克林，你有沒有搶過銀行？",
       "reason": "Northern Mandarin '...沒？'; use HK '...有沒有...'"
     },
     "5fff8f99a3a6d7bf9b887dbb7fa16b3527dc7d6f4679b0f473beda6cb5164c34": {
@@ -32328,7 +32328,7 @@
       "reason": "Omitted 'what I did' from EN source | v0.2.1 HK profanity rewrite"
     },
     "14a4604d4039aba98482a582ea3584f629f3c7751fafd1862d8aca39a63b379a": {
-      "hk": "~z~法蘭克林？你在哪裏？",
+      "hk": "~z~富蘭克林？你在哪裏？",
       "reason": "Missing '裏' in '你在哪' (Taiwanese/Mandarin style)"
     },
     "ea981f5ae4e878b50643b344c5f9c69038068140656fec2d41a26b834dfa9df5": {
@@ -32972,7 +32972,7 @@
       "reason": "Taiwanese \"妳\" (wrong gender); vulgar \"爽\"."
     },
     "6ac3601d7a6d38247563c20824f998b1af8c63856c904612d57ec2d3c5678490": {
-      "hk": "~z~嘿，法蘭克林，要帶個女郎去後面嗎？",
+      "hk": "~z~嘿，富蘭克林，要帶個女郎去後面嗎？",
       "reason": "Mainland/TW slang \"妞\"; use \"女郎\""
     },
     "4d4f7ed7ed496fe44ad64bd28444ef50da7fdd66c4dd62f34bfdc9f01a99e1f1": {
@@ -34336,7 +34336,7 @@
       "reason": "「發狂了」屬誤譯，「wild」指局面瘋狂 | v0.2.1 HK profanity rewrite"
     },
     "185f787b1a25a7315bde6fa2b59bf3b029e27a2470b6c9f4f5c49e84433174cd": {
-      "hk": "~z~快點，我們去幫法蘭克林",
+      "hk": "~z~快點，我們去幫富蘭克林",
       "reason": "「幫忙＋人」為台灣用法，香港書面語作「幫」"
     },
     "68b672de0e94148eb1a37ee93109830ae70b7f95661911f20fa682190b458794": {
@@ -34568,7 +34568,7 @@
       "reason": "v2_per_line_qa"
     },
     "3063529e330387e80ea727527fd9382c8db976c33f1e64550e582e4582b8ccd6": {
-      "hk": "~z~好了，法蘭克林，這趟應該很簡單，聽說有輛被棄置的車",
+      "hk": "~z~好了，富蘭克林，這趟應該很簡單，聽說有輛被棄置的車",
       "reason": "Clipped \"棄置車\" and awkward \"這件差事\""
     },
     "b8ff4d9aeef7a4ae8ae407c5d5858724761243b125b9f10938376a538513a15b": {
@@ -36716,7 +36716,7 @@
       "reason": "Inaccurate '這樣' for 'This is'; TW '很酷' | v0.2.1 HK profanity rewrite"
     },
     "173ed9036725a0a8077879f036dfc6f5aa3a1565dae7ff378b1081ae1178a955": {
-      "hk": "~z~法蘭克林，你做了甚麼？",
+      "hk": "~z~富蘭克林，你做了甚麼？",
       "reason": "Mandarin/TW phrasing '幹甚麼了' instead of '做了甚麼'"
     },
     "12fe6ef399fd0cf3fdd6a4bf3ad6c0a19da9a6fafcc685c109fd0a5e9f36009a": {
@@ -36836,7 +36836,7 @@
       "reason": "TW/Mainland term 車子; use 車"
     },
     "2133803f81a02ce8434c065ed27fe9046e606212280e02cc699984b69ba8abc9": {
-      "hk": "~s~法蘭克林跟失了拉馬~s~",
+      "hk": "~s~富蘭克林跟失了拉馬~s~",
       "reason": "TW/Mainland term 跟丟; use 跟失了"
     },
     "137e0494a9edcb47de100034ec99c6d340e08ee6bce7dd72d5da7d339152f3e0": {
@@ -37592,7 +37592,7 @@
       "reason": "「監視器」屬台灣用法，香港書面語宜用「鏡頭」"
     },
     "9045d30b624e0025663c10bff2704a04c0f6888eb6bda1df1728bac132549504": {
-      "hk": "等法蘭克林從查特手上搶走那輛車",
+      "hk": "等富蘭克林從查特手上搶走那輛車",
       "reason": "「車子」及「把車子搶過來」偏台灣口吻"
     },
     "affcdd54749833b63e4b91e9e3938c9248973b52ab19a9a2c410f90d4c7c264d": {
@@ -38056,7 +38056,7 @@
       "reason": "Avoid Taiwanese classifier '台' for cars; use '輛'"
     },
     "e71a6ad62c09fd46fa2ef7503be33590236c0ec1b3a72de2b07d4656df536d8a": {
-      "hk": "迪雲和他的律師在車庫。~n~下一輛車的車主是個與世隔絕的音樂監製。~n~利用他駕駛執照上的晶片把他找出來。~n~迪雲的警方聯絡人有一架可掃描晶片訊號的直升機，~n~但需要有人在地面執行操作。~n~崔利華駕駛直升機，法蘭克林留在地面。~n~迪雲告訴他們除非完成所有偷車任務，否則不會付錢~s~",
+      "hk": "迪雲和他的律師在車庫。~n~下一輛車的車主是個與世隔絕的音樂監製。~n~利用他駕駛執照上的晶片把他找出來。~n~迪雲的警方聯絡人有一架可掃描晶片訊號的直升機，~n~但需要有人在地面執行操作。~n~崔利華駕駛直升機，富蘭克林留在地面。~n~迪雲告訴他們除非完成所有偷車任務，否則不會付錢~s~",
       "reason": "TW terms '製作人'/'駕照'/'簽章', missing '所有'"
     },
     "ad3215618b668d2e8c7795b02cc9cbdc6346a69fae576afd3d1cc186933b5e24": {
@@ -38196,11 +38196,11 @@
       "reason": "「堆高機」屬台灣用語，香港書面語應作「鏟車」"
     },
     "f7bc7e82e7ceae846ea07ed8dd730635e23af5b513a18e2fea2f9f4d515ee3f9": {
-      "hk": "~s~法蘭克林的汽車毀壞了~s~",
+      "hk": "~s~富蘭克林的汽車毀壞了~s~",
       "reason": "「車子」屬台式翻譯腔，香港書面語宜用「汽車」"
     },
     "6b2ffb3ae446d30b8f4e31a633319122657bbb9f3389fcd6b7f3b555ac7df498": {
-      "hk": "調整運兵直升機的位置，讓法蘭克林可以消滅~r~梅里韋瑟~s~",
+      "hk": "調整運兵直升機的位置，讓富蘭克林可以消滅~r~梅里韋瑟~s~",
       "reason": "Replace Taiwanese/Mandarin slang 幹掉 with HK written Chinese"
     },
     "8c98fa88258f3d6b74ce931b9a2ba09d00ec5ba331603ded49e3becbdf389943": {
@@ -38392,7 +38392,7 @@
       "reason": "Replace Taiwanese classifier '一台' with '一架'"
     },
     "08c1d7730f365c9157d2ab73c040c451529ce4287560d9bd2d3c043818dfc3be": {
-      "hk": "~s~法蘭克林放棄了這場比賽",
+      "hk": "~s~富蘭克林放棄了這場比賽",
       "reason": "Replace Taiwanese '競速' with '比賽'"
     },
     "ba536dfa1fd7d87ff1017c10d22955616c141b708ec2c6c7a37cec90087805cf": {
@@ -38424,7 +38424,7 @@
       "reason": "\"真他媽\" and \"挺重要\" sound TW/Mainland | v0.2.1 HK profanity rewrite"
     },
     "bbfe4def3b5438051045a651d4d050cdb03235d0f0747f2e2471d6b1ab7ac06f": {
-      "hk": "~z~酒吧快要關門了，法蘭克林",
+      "hk": "~z~酒吧快要關門了，富蘭克林",
       "reason": "v2_per_line_qa"
     },
     "db2ec4d6309b2a6430ec2a51873d3097e8c76a91b455cdfc20dc76a8f168972d": {
@@ -38848,7 +38848,7 @@
       "reason": "Replace Taiwanese slang 靠 and 喝掛了 with HK phrasing."
     },
     "e9029cfa82c52f7b1f8f279ff32e2ecc54f0d0deccbeb3c68649e5190c4bd40c": {
-      "hk": "~z~喂，法蘭克林......你是從哪裏冒出來的？",
+      "hk": "~z~喂，富蘭克林......你是從哪裏冒出來的？",
       "reason": "Replace 哪 with standard HK 哪裏."
     },
     "f398819fdff028b3711d14196f84e78e3e7114cf12556016158d03e90ff4191e": {
@@ -38868,7 +38868,7 @@
       "reason": "「真酷」偏台式用語，改用自然香港書面語"
     },
     "77520bada6f0b6139a09922b608861f4158b5ba1f903d2619dc93a82e87aa25e": {
-      "hk": "~z~這件事遲些再辦吧，法蘭克林。我正要去處理些事情",
+      "hk": "~z~這件事遲些再辦吧，富蘭克林。我正要去處理些事情",
       "reason": "「晚點」為陸台用語，香港書面語用「遲些」"
     },
     "93980b8dd7344f4241493ff5951b6fc24c523cc8ab6a018673d17fa8733bdfa6": {
@@ -39224,7 +39224,7 @@
       "reason": "\"跟丟\" is TW/ML; HK uses 失去蹤影"
     },
     "7282db4cf8c6a97ab8b14fd9925e22cd1fd54c95196e144306cba362dde2daf5": {
-      "hk": "~s~保持車輛平穩，好讓法蘭克林跳上去",
+      "hk": "~s~保持車輛平穩，好讓富蘭克林跳上去",
       "reason": "\"車子\" is TW/ML; \"保持車輛平穩\" matches EN"
     },
     "a3a5bc8e64a0b7c246d265fdb51bde1306110786d81c32da380d8baad26dcb45": {
@@ -40176,7 +40176,7 @@
       "reason": "v2_per_line_qa"
     },
     "e392a1c2b873c74b4f88f100d495072817f6c4600dd2bc74abc2603cd3230045": {
-      "hk": "~z~法蘭克林，去看看能不能扶威爾斯站起來",
+      "hk": "~z~富蘭克林，去看看能不能扶威爾斯站起來",
       "reason": "Missed helping Welsh up ('get Welsh up')"
     },
     "e64f8f3f243bb2c6713084cf4db01fa6d50b2e3eb234e799872d7bab13376062": {
@@ -40240,7 +40240,7 @@
       "reason": "Replace bare '這' with HK written '這裏'"
     },
     "b8f0d773350425b77c0e7741daf2f0fba16f738fae185430c3c24db6b331ea1e": {
-      "hk": "~z~法蘭克林，快點",
+      "hk": "~z~富蘭克林，快點",
       "reason": "Replace TW '動作快' with natural HK '快點'"
     },
     "a996149f3340dadddcd73f4de55ec04a3e5d4e1f252478043f49c4ecc4612816": {
@@ -40296,7 +40296,7 @@
       "reason": "「操」屬陸台髒話且「該死的」語氣生硬，改寫更道地 | v0.2.1 HK profanity rewrite"
     },
     "7f1de3e6b4e8bf7e643a8296aea6873728d13ef8793cee9c68269f7204b8f5e3": {
-      "hk": "~z~走吧，法蘭克林",
+      "hk": "~z~走吧，富蘭克林",
       "reason": "v2_per_line_qa"
     },
     "19b5ddfb1e69624f4cb8a2b7e7799c80d26880bee149611d6f4eabb0398cf526": {
@@ -40452,7 +40452,7 @@
       "reason": "「他媽的那輛車」語序生硬，mark宜譯肥羊 | v0.2.1 HK profanity rewrite"
     },
     "046735048008153c8edc42a224e09e293278f1c2c3ba6ac7d71eafe145b809fa": {
-      "hk": "~z~你的可以紋「占美」，我的就可以紋「法蘭克林」",
+      "hk": "~z~你的可以紋「占美」，我的就可以紋「富蘭克林」",
       "reason": "「刺」偏台式「刺青」，港式宜用「紋」"
     },
     "ae2af7dcd25b410c5bfd7205254703d2f3091d547f8c9db382617d3cdfa99fac": {
@@ -41032,7 +41032,7 @@
       "reason": "鬼混 carries wrong negative sense for 'hanging with me' | v0.2.1 HK profanity rewrite"
     },
     "46c878295a37a8c9b660c405a54e595d5e5cb7309c8e8e08f3d044f405256416": {
-      "hk": "~z~喲喲，法蘭克林",
+      "hk": "~z~喲喲，富蘭克林",
       "reason": "v2_per_line_qa"
     },
     "33a73951d5d905e16c4fd92ef3bbd4333847525b3b7aa5d831da611a2d7a6be2": {
@@ -41152,7 +41152,7 @@
       "reason": "「Well」誤譯為「或者」，並補回語氣與粗口 | v0.2.1 HK profanity rewrite"
     },
     "6dc80929716302a547752b975bb57f0b48cde667e5c05ce4125cc81953996fa5": {
-      "hk": "~z~說真的......去死吧，法蘭克林。我們志趣相投，說得好，老崔，我的好兄弟！",
+      "hk": "~z~說真的......去死吧，富蘭克林。我們志趣相投，說得好，老崔，我的好兄弟！",
       "reason": "「Give it up」誤譯為「放棄吧」，此處指讚好致意 | v0.2.1 HK profanity rewrite"
     },
     "d3cd10e26ede8e6776bdeff0b3d7cd18d6c2fd0b145ab71815bcd1e1c311f163": {
@@ -41880,7 +41880,7 @@
       "reason": "Taiwanese term 「保全」; HK uses 「保安」"
     },
     "63e628e37e16d5fb9fa7b7370c1420677491a32ac5347c73fea0d13dc6e41ec2": {
-      "hk": "~s~法蘭克林失去了米高和崔利華的蹤影~s~",
+      "hk": "~s~富蘭克林失去了米高和崔利華的蹤影~s~",
       "reason": "Non-HK Mandarin 「跟丟了」"
     },
     "2ffd757f9dec9d25d6173c3ae6a3a1e101d340539a9c8bb29b3ef01a3104fec2": {
@@ -41964,7 +41964,7 @@
       "reason": "'沒了' is spoken Mandarin/TW; use '已用完'."
     },
     "18f18929c7667cdd1c093885ae1b81be83b785b47700fda74d6c62525bfd87ca": {
-      "hk": "~w~法蘭克林的汽車毀壞了",
+      "hk": "~w~富蘭克林的汽車毀壞了",
       "reason": "'車子' is TW/Mandarin phrasing; use '汽車'."
     },
     "891cced2bcbecc39f1399d5ad5b0a185f30155658b0d7d0ccb8f3733ed5b22bb": {
@@ -42308,7 +42308,7 @@
       "reason": "「掛了」屬台式／內地用語"
     },
     "1380b8962d365c35232e86b6f713d433dc1d9a3787b392051e0e11deb1d67f7f": {
-      "hk": "~z~看，法蘭克林在這裏",
+      "hk": "~z~看，富蘭克林在這裏",
       "reason": "「在這呢」偏北方／台式語氣"
     },
     "9eb4f1cbb87e1aeff5806228ccc80e46c1ca73f05cc69e3f18494de970d76d6e": {
@@ -42360,7 +42360,7 @@
       "reason": "Mainland erhua \"一會兒\"; unnatural HK written Chinese"
     },
     "09db2b912a75c0913b0ab4d6b6b4a57aaaeafddf2501342bc87485a0a7bcfde6": {
-      "hk": "~z~啊，法蘭克林在這裏",
+      "hk": "~z~啊，富蘭克林在這裏",
       "reason": "「在這」偏口語，改為「在這裏」更自然"
     },
     "961322bc79c554780d913da2663b349a6d9b1c01998e48ef8d81953a4bc0b294": {
@@ -43496,7 +43496,7 @@
       "reason": "Taiwanese phrasing '很棒' and '隨便啦'"
     },
     "a03a954374241d3d065f682d095cb37c63d2ef78068951bba83cb6b8316ba852": {
-      "hk": "~z~占美．迪聖達，兄弟，最近怎樣？我是法蘭克林",
+      "hk": "~z~占美．迪聖達，兄弟，最近怎樣？我是富蘭克林",
       "reason": "Taiwanese colloquial syntax and particle '我富蘭克林啦'"
     },
     "1907327687a991400818d6eb01bf223f2672601b3eb739ce6546de96c0bbb347": {
@@ -43524,7 +43524,7 @@
       "reason": "Bizarre '喂' for 'like'; '工會' means labor union | v0.2.1 HK profanity rewrite"
     },
     "c64fb794443eba406768addaf06bb7f2dac53dc4af35541c87fd6fa08adf96dd": {
-      "hk": "~z~占美，最近怎樣，兄弟？我是法蘭克林",
+      "hk": "~z~占美，最近怎樣，兄弟？我是富蘭克林",
       "reason": "Taiwanese dropped '是' and '啦' particle"
     },
     "3c29f231bec1728555b9d053259099c36e216e0ef3b43894b175d5ef0ec88431": {
@@ -43800,7 +43800,7 @@
       "reason": "Mainland/TW '弄丟' unnatural for people in HK"
     },
     "a9273872d688cceabfff1c05fe1ce986f25df5a8bb17bb2a8de0bd1050e30ca7": {
-      "hk": "~s~不要與~b~拉馬~s~和~b~法蘭克林~s~走散",
+      "hk": "~s~不要與~b~拉馬~s~和~b~富蘭克林~s~走散",
       "reason": "「弄丟」為台灣/內地用語且不適用於人，改用「走散」"
     },
     "bb7b93d67154f9f02876eb4627c2b6ba10a0a4e05059d35119a85e0168e2b306": {
@@ -43808,7 +43808,7 @@
       "reason": "「當做」非香港標準寫法，改為「當作」"
     },
     "ea1f6ee76c9cf9a7df64c63d9407f9a3b1dd2f735173e4d7baab68fb7476e82b": {
-      "hk": "這輛車是法蘭克林的，所以不能當作逃亡車輛使用",
+      "hk": "這輛車是富蘭克林的，所以不能當作逃亡車輛使用",
       "reason": "「當做」非香港標準寫法，改為「當作」"
     },
     "cfeceb9d56f5cccbab335b439e8fd0d2e75e232c07d37b4d53bb357fa82f6caf": {
@@ -43816,7 +43816,7 @@
       "reason": "「當做」「車子」「隱密」屬台灣用法或錯別字"
     },
     "4a599b98e9e738762c475b0dfeaa1a4c8932c282f120fc2fd5cf2cfc5184493e": {
-      "hk": "逃亡車輛不能停放在此，這個位置太接近法蘭克林的家",
+      "hk": "逃亡車輛不能停放在此，這個位置太接近富蘭克林的家",
       "reason": "「屋子了」具台灣／國語口吻，改用「家」"
     },
     "a92b5234ba429c61810f81ca6ec53a1440ab9edfedf8a4de4b1b33b8bd2a4e38": {
@@ -44088,7 +44088,7 @@
       "reason": "\"丟\" is TW/Mandarin for throw; use \"擲\""
     },
     "46ccec4a5f62d584577866ae20b3a38030d0c92fe12ffc6416d32af379d698d7": {
-      "hk": "~s~法蘭克林的毒氣彈已用完",
+      "hk": "~s~富蘭克林的毒氣彈已用完",
       "reason": "\"沒了\" sounds Mandarin; use \"已用完\""
     },
     "9793d72f328a3ffc0aa950d0b04043be04a4dc4a7f66b2ea73358038d04279f5": {
@@ -44100,7 +44100,7 @@
       "reason": "\"丟入\" is TW/Mandarin; use \"將...擲入\""
     },
     "b6642c6644d443dc8a3e23afe921005bbe425a9a08857fbc34b742379deddf33": {
-      "hk": "~s~法蘭克林失去隊員的蹤影了~s~",
+      "hk": "~s~富蘭克林失去隊員的蹤影了~s~",
       "reason": "v2_per_line_qa"
     },
     "86bedfcb9a0738239e72c8da202bb3d0f3587be30777994bce555975fec13e30": {
@@ -44116,11 +44116,11 @@
       "reason": "TW/Mainland '車子'; use HK '車輛'"
     },
     "63c6ed320413b881b4c1df7b8d79f87ecfcf075cac0409259fd00f4003baac42": {
-      "hk": "~s~法蘭克林從貨車上跌了下來~s~",
+      "hk": "~s~富蘭克林從貨車上跌了下來~s~",
       "reason": "\"掉了下來\" sounds Mandarin for a person; use \"跌了下來\"."
     },
     "ccda9a36119b591a15c860a87b3b06d5ed5446d6ba1f6c3992ef0c1d2336e704": {
-      "hk": "~w~法蘭克林的狙擊槍彈藥已用盡~s~",
+      "hk": "~w~富蘭克林的狙擊槍彈藥已用盡~s~",
       "reason": "沒子彈了 is colloquial Mandarin; use 彈藥已用盡"
     },
     "0c5a2b655159b3b43bc0482079a9259870cb925f5eef046fdf35368288cac343": {
@@ -47128,7 +47128,7 @@
       "reason": "TW '臉部辨識'; HK uses '面部識別'"
     },
     "d531f58b600b4a616ea435b4eee9a381bc39e00bc993c1761585e3f21c3658e0": {
-      "hk": "法蘭克林還未拍到任何影片，波比就受到驚嚇",
+      "hk": "富蘭克林還未拍到任何影片，波比就受到驚嚇",
       "reason": "TW/Mandarin '還沒'; HK written Chinese uses '還未'"
     },
     "095bcf6653c7e58c9fd5e24f6c81c64f687ceb598a9d2e09544845680e4c426a": {
@@ -47140,7 +47140,7 @@
       "reason": "Taiwanese term \"保全\"; HK uses \"保安\"."
     },
     "de6ee41289a420a8b78173b42ef471c0a407da823180514c60c3e572b2168c35": {
-      "hk": "法蘭克林跟失了波比",
+      "hk": "富蘭克林跟失了波比",
       "reason": "Taiwanese/Mainland \"跟丟\"; HK uses \"跟失\"."
     },
     "664952d1d3776a1cfaa90708048bcc254631569ddeb711fb5a0569a2a332e260": {
@@ -58768,7 +58768,7 @@
       "reason": "Fix TW term 臨檢 to 截查"
     },
     "222de25c8c5bdf25bbfdc48a6ddb5fce6f19f6ccb766fdf2cab7f6693de6965b": {
-      "hk": "~z~你就會變成街區裏的暴躁老頭法蘭克林，萬聖節還會拿磚頭扔上門要糖果的小朋友",
+      "hk": "~z~你就會變成街區裏的暴躁老頭富蘭克林，萬聖節還會拿磚頭扔上門要糖果的小朋友",
       "reason": "Fix TW verb 丟 to 扔"
     },
     "621a1c4ccfd0f21ffa27f6daab4edcbb48e84a10a355af7262da4bb4c245e59b": {
@@ -61572,7 +61572,7 @@
       "reason": "v0.2.1 HK profanity rewrite"
     },
     "1e7514ee4c2aec796bf90943c8c09427bf18a5542dd760ebe69c3ee13daabb54": {
-      "hk": "~z~該死，法蘭克林，我很抱歉",
+      "hk": "~z~該死，富蘭克林，我很抱歉",
       "reason": "v0.2.1 HK profanity rewrite"
     },
     "834f922fa4d22932d4a77e664387627b402e88a504d924891dbf81e85f286a47": {
@@ -62408,7 +62408,7 @@
       "reason": "v0.2.1 HK profanity rewrite"
     },
     "9fb9b97d071c5e3848255409400daf995c3386313bc327002849d17c8a134197": {
-      "hk": "~z~噢，見鬼，你是法蘭克林的「老」朋友！",
+      "hk": "~z~噢，見鬼，你是富蘭克林的「老」朋友！",
       "reason": "v0.2.1 HK profanity rewrite"
     },
     "79b22264fa0b53741154f9b750de974a04a340fce1e40bf998cd37a8715e53e3": {
@@ -66716,7 +66716,7 @@
       "reason": "Invented profanity, TW '好啦', mistranslates idiom"
     },
     "9fd745691bedcec1d63d6d5bd51c450278d4a693125fbe1abb141ba340d2f2de": {
-      "hk": "~z~該死！法蘭克林！",
+      "hk": "~z~該死！富蘭克林！",
       "reason": "TW/Mandarin profanity '媽的' for 'Damn!'"
     },
     "96bc830355fd69c36f9573a416a1baf65fa5f2d12519b03dffeb37275df863a9": {

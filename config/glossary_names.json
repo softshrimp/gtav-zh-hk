@@ -189,7 +189,6 @@
     {"source": "遊艇俱樂部", "target": "遊艇會", "category": "place"},
     {"source": "脫衣舞俱樂部", "target": "脫衣舞夜店", "category": "place"},
     {"source": "俱樂部", "target": "會所", "category": "place"},
-    {"source": "富蘭克林", "target": "法蘭克林", "category": "character"},
     {"source": "傑克森", "target": "積遜", "category": "character"},
     {"source": "佛斯特", "target": "福斯特", "category": "character"},
     {"source": "艾佛瑞", "target": "艾弗里", "category": "character"},

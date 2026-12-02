@@ -1,14 +1,14 @@
 ![GTA V Enhanced 繁體中文・香港 — 柔軟的蝦](assets/readme-cover-zh-hk.png)
 
-# GTA V Enhanced 繁體中文（香港化）語言包（v1.1 全面重譯修訂版）
+# GTA V Enhanced 繁體中文（香港化）語言包（v1.2 港味深度升級版）
 
-作者：**柔軟的蝦** · 語言：香港繁體中文（`zh-Hant-HK`） · 版本：**1.1 正式版** · 支援：**Steam `Grand Theft Auto V Enhanced` (`1.0.1158.16`, BuildID `25971420`)**
+作者：**柔軟的蝦** · 語言：香港繁體中文（`zh-Hant-HK`） · 版本：**1.2 正式版** · 支援：**Steam `Grand Theft Auto V Enhanced` (`1.0.1158.16`, BuildID `25971420`)**
 
-以香港繁體中文全面重譯《Grand Theft Auto V Enhanced》故事對白、系統介面及 DLC 文本，改寫原有台式官譯與英文直譯句式，統一香港詞彙、人名地名及地道對白，並對照英文原文修正 `5,315` 項原譯錯漏；`v1.1` 進一步修正實機回饋之條目錯位、語境偏離與 115 條任務／對白完整度。
+以香港繁體中文全面重譯《Grand Theft Auto V Enhanced》故事對白、系統介面及 DLC 文本，改寫原有台式官譯與英文直譯句式，統一香港詞彙、人名地名及地道對白，並對照英文原文修正 `5,315` 項原譯錯漏；`v1.2` 還原「**富蘭克林（小富）**」並完成故事模式及網站短訊 `65,552` 條「一句一處港味」深度精修（`27,348` 條升級）。
 
-## 下載正式版（v1.1）
+## 下載正式版（v1.2）
 
-[線上互動體驗（EN → 官方繁中 vs 香港化模擬）](https://softshrimp.github.io/gtav-zh-hk/) · [前往 v1.1 正式版發佈頁](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.1) · [下載 EXE 圖形安裝版（推薦）](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.1/GTAV-Enhanced-zhHK-Setup-1.1.exe) · [下載 BAT 便攜版 ZIP](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.1/GTAV-Enhanced-zhHK-1.1-portable.zip) · [SHA256 校驗碼](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.1/SHA256SUMS.txt)
+[線上互動體驗（EN → 官方繁中 vs 香港化模擬）](https://softshrimp.github.io/gtav-zh-hk/) · [前往 v1.2 正式版發佈頁](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.2) · [下載 EXE 圖形安裝版（推薦）](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.2/GTAV-Enhanced-zhHK-Setup-1.2.exe) · [下載 BAT 便攜版 ZIP](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.2/GTAV-Enhanced-zhHK-1.2-portable.zip) · [SHA256 校驗碼](https://github.com/softshrimp/gtav-zh-hk/releases/download/v1.2/SHA256SUMS.txt)
 
 > **安全警示**：本語言包**僅限單機故事模式（Story Mode）**搭配 `mods\` 資料夾使用。安裝程式會自動為 `args.txt` 加上 `-nobattleye -noBE`；絕對不可在載入 `mods\` 或 ASI 模組的狀態下進入 GTA Online，進入線上模式前請先還原原版並移除第三方載入器。
 
@@ -20,8 +20,8 @@
 | :--- | :--- | :--- |
 | 目標遊戲版本 | `1.0.1158.16` (BuildID `25971420`) | Steam `Grand Theft Auto V Enhanced` (Gen 9) |
 | 全庫文本規模 | **`1,547` 檔 · `706,980` 條** | 中文條目 `376,867` 條（53.3%）；英文識別碼與非中文條目 `330,113` 條原樣保留 |
-| 實機修訂條目 | **`300,427` 條** | 全庫重建並通過 7 項自動化 QA 驗證 |
-| 全面重譯覆蓋 | **`171,158` 條規則 → `277,268` 處文本** | 涵蓋故事對白（`59,274`）、系統介面（`52,548`）及 DLC 文本（`60,223`），並於 `v1.1` 完成全庫對齊與 115 條任務指示補完 |
+| 實機修訂條目 | **`300,285` 條** | 全庫重建並通過 7 項自動化 QA 驗證 |
+| 全面重譯覆蓋 | **`171,158` 條規則 → `277,268` 處文本** | 涵蓋故事對白（`59,274`）、系統介面（`52,548`）及 DLC 文本（`60,223`），並於 `v1.2` 完成 `27,348` 條「一句一處港味」精修 |
 | 英中實質錯譯修正 | **`5,315` 項**（見 [錯譯證據清冊](docs/semantic-corrections.json)） | 逐條對照英文原文，修正詞義誤譯、立場顛倒、漏譯與主受詞錯置 |
 | 字型安全稽核 | **`0` 缺字** | 核對遊戲內建 `MHeiHK-Bold`（`13,485` 碼位）字庫，確保無方格缺字 |
 | Core 3 RPF 封裝驗證 | **`1,215` 檔零錯誤** | `mods\update\update2.rpf` (`610`)、`mods\x64b.rpf` (`604`)、`mods\update\update.rpf` (`1`) 回讀通過 |
@@ -125,7 +125,7 @@
 | 操作裝置 | `Controller` | 控制器 | **手掣**（僅套用於遊戲手掣，保留場景器材之「控制器」） |
 | 場所詞彙 | `Nightclub` | 夜店 | **夜總會** |
 | 物件／動作 | `photo` / `take out` | 照片 / 幹掉 | **相片** / **除掉** |
-| 主角譯名 | `Trevor` / `Franklin` / `Michael` | 崔佛 / 富蘭克林 / 麥可 | **崔利華（老崔）** / **法蘭克林（小法）** / **米高** |
+| 主角譯名 | `Trevor` / `Franklin` / `Michael` | 崔佛 / 富蘭克林 / 麥可 | **崔利華（老崔）** / **富蘭克林（小富）** / **米高** |
 | 配角／組織 | `Lamar` / `Merryweather` | 拉瑪 / 梅利威瑟 | **拉瑪** / **梅利韋瑟** |
 | 地標地名 | `Vinewood Hills` / `Blaine County` / `Vespucci Beach` | 好麥塢山 / 布雷恩郡 / 威斯普奇海灘 | **維恩活山** / **布連郡** / **威斯普奇海灘** |
 
@@ -133,16 +133,16 @@
 
 ## 安裝與還原（EXE / BAT 兩種版本擇一即可）
 
-請先從 [GitHub Releases (`v1.1`)](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.1) 下載，並確認已完全退出遊戲：
+請先從 [GitHub Releases (`v1.2`)](https://github.com/softshrimp/gtav-zh-hk/releases/tag/v1.2) 下載，並確認已完全退出遊戲：
 
 1. **前置需求（請自行下載並放置於遊戲根目錄 `GTA5_Enhanced.exe` 同層）**：
    - 支援 GTA V Enhanced 的 ASI Loader（例如 `xinput1_4.dll`）。
    - 開源 [`RageOpenV.asi`](https://github.com/Chiheb-Bacha/RageOpenV)（建議選用 `RageOpenV_MoreLogs\RageOpenV.asi`）。
 2. **選擇安裝檔（二選一）**：
-   - **EXE 圖形安裝版（推薦）**：執行 `GTAV-Enhanced-zhHK-Setup-1.1.exe`，確認遊戲目錄、**閱讀並勾選同意使用條款（TOS）**後按「**安裝 1.1**」（隨時可按「**還原原版／移除補丁**」一鍵還原）。
-   - **BAT 腳本便攜版**：解壓 `GTAV-Enhanced-zhHK-1.1-portable.zip` 後執行 `Install.bat`（還原請執行 `Uninstall.bat`）。
+   - **EXE 圖形安裝版（推薦）**：執行 `GTAV-Enhanced-zhHK-Setup-1.2.exe`，確認遊戲目錄、**閱讀並勾選同意使用條款（TOS）**後按「**安裝 1.2**」（隨時可按「**還原原版／移除補丁**」一鍵還原）。
+   - **BAT 腳本便攜版**：解壓 `GTAV-Enhanced-zhHK-1.2-portable.zip` 後執行 `Install.bat`（還原請執行 `Uninstall.bat`）。
 3. **運作原理**：
-   - 內附 `GTAVHKP1` 512-byte 區塊差量補丁（合計約 `9.98 MB`），安裝時唯讀核對本機原版 Core 3 RPF（`update\update2.rpf`、`x64b.rpf`、`update\update.rpf`）雜湊，僅將修改寫入 `mods\` 並設定 `args.txt` 與 `RageOpenV.ini`，原版遊戲檔案維持不變。
+   - 內附 `GTAVHKP1` 512-byte 區塊差量補丁（合計約 `10.08 MB`），安裝時唯讀核對本機原版 Core 3 RPF（`update\update2.rpf`、`x64b.rpf`、`update\update.rpf`）雜湊，僅將修改寫入 `mods\` 並設定 `args.txt` 與 `RageOpenV.ini`，原版遊戲檔案維持不變。
 
 ---
 
