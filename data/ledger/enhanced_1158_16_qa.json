@@ -3,7 +3,7 @@
   "total_entries": 706980,
   "cjk_checked": 376867,
   "non_cjk_locked": 330113,
-  "internal_periods_retained": 35696,
+  "internal_periods_retained": 35690,
   "newline_period_retained": 3029,
   "all_passed": true,
   "gates": {

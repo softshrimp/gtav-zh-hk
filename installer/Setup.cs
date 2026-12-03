@@ -10,9 +10,9 @@ using System.Windows.Forms;
 using System.Threading.Tasks;
 
 [assembly: AssemblyTitle("GTA V Enhanced 繁體中文（香港化）語言包安裝程式")]
-[assembly: AssemblyDescription("GTA V Enhanced zh-Hant-HK 1.2 full Hong Kong retranslation installer")]
-[assembly: AssemblyVersion("1.2.0.0")]
-[assembly: AssemblyFileVersion("1.2.0.0")]
+[assembly: AssemblyDescription("GTA V Enhanced zh-Hant-HK 1.2.1 full Hong Kong retranslation installer")]
+[assembly: AssemblyVersion("1.2.1.0")]
+[assembly: AssemblyFileVersion("1.2.1.0")]
 
 internal static class Package {
     internal static string DirectoryPath;
@@ -121,7 +121,7 @@ internal sealed class InstallerForm : Form {
     bool busy;
 
     internal InstallerForm() {
-        Text = "GTA V Enhanced 繁體中文（香港化）語言包 1.2";
+        Text = "GTA V Enhanced 繁體中文（香港化）語言包 1.2.1";
         ClientSize = new Size(800, 700);
         MinimumSize = new Size(816, 739);
         Font = new Font("Microsoft JhengHei UI", 10F);
@@ -132,13 +132,13 @@ internal sealed class InstallerForm : Form {
         } catch {}
 
         var title = new Label {
-            Text = "GTA V Enhanced 繁體中文（香港化）語言包 1.2",
+            Text = "GTA V Enhanced 繁體中文（香港化）語言包 1.2.1",
             Font = new Font(Font.FontFamily, 16F, FontStyle.Bold),
             AutoSize = true,
             Location = new Point(24, 20)
         };
         var description = new Label {
-            Text = "1.2 港味深度升級版（還原「富蘭克林／小富」，並完成 65,552 條故事對白及網站短訊港味升級，0 缺字）\r\n僅限單機故事模式使用；安裝程式絕不修改原版 RPF，亦不會自動啟動遊戲。",
+            Text = "1.2.1 對齊熱修正式版（清零 v1.2 跨批回聲與跨行子句錯配，保留富蘭克林／小富與港味升級）\r\n僅限單機故事模式使用；安裝程式絕不修改原版 RPF，亦不會自動啟動遊戲。",
             AutoSize = true,
             Location = new Point(26, 62)
         };
@@ -192,7 +192,7 @@ internal sealed class InstallerForm : Form {
             if (!busy) install.Enabled = tosAccept.Checked;
         };
 
-        install.Text = "安裝 1.2";
+        install.Text = "安裝 1.2.1";
         install.Enabled = false;
         install.SetBounds(28, 396, 180, 40);
         install.Click += async (sender, e) => await Execute("Install");
@@ -279,7 +279,7 @@ internal static class Program {
                 Console.Error.WriteLine(error.Message);
                 return 1;
             }
-            MessageBox.Show(error.Message, "GTA V Enhanced 香港繁中語言包 1.2", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(error.Message, "GTA V Enhanced 香港繁中語言包 1.2.1", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         } finally {
             Package.Cleanup();
